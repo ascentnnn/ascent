@@ -1021,5 +1021,101 @@
   "tier": "grey",
   "score": 3,
   "found": "2026-12-06T11:44:41.042317+00:00"
+ },
+ {
+  "source": "Above the Law",
+  "region": "USA",
+  "title": "Merger On The Rocks? Cahill Says It’s ‘Incredibly Financially Strong,’ But DLA Piper Has Questions.",
+  "url": "https://abovethelaw.com/2026/12/merger-on-the-rocks-cahill-says-its-incredibly-financially-strong-but-dla-piper-has-questions/",
+  "summary": "",
+  "date": null,
+  "image": "",
+  "tier": "grey",
+  "score": 5,
+  "found": "2026-12-06T11:51:26.074256+00:00"
+ },
+ {
+  "source": "Above the Law",
+  "region": "USA",
+  "title": "Cahill Beats Cravath On Special Bonuses, Offers $200K ‘Super Bonuses’ On Top",
+  "url": "https://abovethelaw.com/2026/12/cahill-beats-cravath-on-special-bonuses-offers-200k-super-bonuses-on-top/",
+  "summary": "",
+  "date": null,
+  "image": "",
+  "tier": "grey",
+  "score": 5,
+  "found": "2026-12-06T11:51:26.074256+00:00"
+ },
+ {
+  "source": "Above the Law",
+  "region": "USA",
+  "title": "Your Contract Is Ready To Send. What Is Hiding In The File?",
+  "url": "https://abovethelaw.com/2026/12/your-contract-is-ready-to-send-what-is-hiding-in-the-file/",
+  "summary": "",
+  "date": null,
+  "image": "",
+  "tier": "grey",
+  "score": 4,
+  "found": "2026-12-06T11:51:26.074256+00:00"
+ },
+ {
+  "source": "Ziarul de Gardă",
+  "region": "Moldova",
+  "title": "INSIDE MOLDOVA/ Moldova secures European financial support | Former PM Leancă sentenced to prison | Gagauzia elects new governor",
+  "url": "https://www.zdg.md/en/inside-moldova-moldova-secures-european-financial-support-former-pm-leanca-sentenced-to-prison-gagauzia-elects-new-governor/",
+  "summary": "",
+  "date": null,
+  "image": "",
+  "tier": "yellow",
+  "score": 6,
+  "found": "2026-12-06T11:51:26.074256+00:00"
+ },
+ {
+  "source": "Ziarul de Gardă",
+  "region": "Moldova",
+  "title": "INSIDE MOLDOVA/ Moldova prepares to align with EU sanctions against Russia | Parliament advances 2027 state budget | ZdG exposes Russian military recruitment scheme",
+  "url": "https://www.zdg.md/en/inside-moldova-moldova-prepares-to-align-with-eu-sanctions-against-russia-parliament-advances-2027-state-budget-zdg-exposes-russian-military-recruitment-scheme/",
+  "summary": "",
+  "date": null,
+  "image": "",
+  "tier": "grey",
+  "score": 3,
+  "found": "2026-12-06T11:51:26.074256+00:00"
+ },
+ {
+  "source": "Ziarul de Gardă",
+  "region": "Moldova",
+  "title": "INSIDE MOLDOVA/ Moldova prepares for opening final two EU accession clusters | Trade union chief detained in bribery case | Gagauzia heads to elections runoffs",
+  "url": "https://www.zdg.md/en/inside-moldova-moldova-close-to-opening-two-new-eu-clusters-public-sector-salaries-set-to-rise-trade-union-chief-detained-in-bribery-case/",
+  "summary": "",
+  "date": null,
+  "image": "",
+  "tier": "grey",
+  "score": 3,
+  "found": "2026-12-06T11:51:26.074256+00:00"
+ },
+ {
+  "source": "Ziarul de Gardă",
+  "region": "Moldova",
+  "title": "INSIDE MOLDOVA/ Moldova could conclude EU talks by 2028 | Citizens attracted by Russian online recruitment networks | Fatal Chișinău crash exposes driver’s criminal past",
+  "url": "https://www.zdg.md/en/inside-moldova-moldova-could-conclude-eu-talks-by-2028-citizens-attracted-by-russian-online-recruitment-networks-fatal-chisinau-crash-exposes-drivers-criminal-past/",
+  "summary": "",
+  "date": null,
+  "image": "",
+  "tier": "grey",
+  "score": 3,
+  "found": "2026-12-06T11:51:26.074256+00:00"
+ },
+ {
+  "source": "Ziarul de Gardă",
+  "region": "Moldova",
+  "title": "INSIDE MOLDOVA/ Moldova strengthens EU ties | Cyberattack exposes 750,000 IDs | Sandu revokes citizenship of three Transnistrian figures",
+  "url": "https://www.zdg.md/en/inside-moldova-moldova-strengthens-eu-ties-cyberattack-exposes-750000-ids-sandu-revokes-citizenship-of-three-transnistrian-figures-investigation-reveals-questionable-chisinau-city-hall-contrac/",
+  "summary": "",
+  "date": null,
+  "image": "",
+  "tier": "yellow",
+  "score": 6,
+  "found": "2026-12-06T11:51:26.074256+00:00"
  }
 ]
