@@ -162,7 +162,8 @@ WRITE_SCHEMA = {
 
 def triage(client, settings, candidates):
     """Sort every new story into red / yellow / grey / skip, with a score 1-10."""
-    lines = [f"[{i}] ({c['source']}) {c['title']} — {c['summary'][:300]}" for i, c in enumerate(candidates)]
+    lines = [f"[{i}] ({c['source']}, {c['date']:%d %b %Y}) {c['title']} — {c['summary'][:300]}" if c["date"] else
+             f"[{i}] ({c['source']}) {c['title']} — {c['summary'][:300]}" for i, c in enumerate(candidates)]
     prompt = (
         "You are the news editor of 'Ascent', a personal publication about law. "
         f"Readers: {settings['audience']}. Scope: {settings['focus']}.\n\n"
