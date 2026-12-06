@@ -35,7 +35,7 @@
             <h1 class="hero__title" id="article-title"><span class="line"><span>{{TITLE}}</span></span></h1>
             <p class="news-hero__dek">{{DEK}}</p>
           </div>
-          <figure class="hero__cover" style="margin:0"><img src="../{{COVER}}" alt="" fetchpriority="high" /></figure>
+          <figure class="hero__cover" style="margin:0"><img src="{{COVER}}" alt="" fetchpriority="high" referrerpolicy="no-referrer" onerror="this.onerror=null;this.src='../images/news.jpg'" /></figure>
         </div>
         <div class="hero__rule" aria-hidden="true"></div>
       </div>
@@ -44,10 +44,10 @@
     <article class="news-body">
 {{BODY}}
       <div class="news-source">
-        <span>Source: <strong>{{SOURCE}}</strong></span>
+        <span>{{SOURCE_LABEL}}: <strong>{{SOURCE}}</strong></span>
         <a class="tool-btn" href="{{SOURCE_URL}}" target="_blank" rel="noopener noreferrer">Read the original<span class="pill__icon" aria-hidden="true"><svg width="10" height="10" viewBox="0 0 10 10" fill="none"><path d="M1 9L9 1M9 1H3M9 1V7" stroke="currentColor" stroke-width="1.2"/></svg></span></a>
       </div>
-      <p class="news-note">This is a short summary written in our own words. All rights to the original report belong to its publisher.</p>
+      <p class="news-note">This is a short summary written in our own words. All rights to the original report and photo belong to its publisher.</p>
     </article>
 
     <section class="article-end" aria-labelledby="next-label">

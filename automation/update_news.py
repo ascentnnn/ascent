@@ -82,6 +82,14 @@ def read_feed(feed):
         url = (link.get("href") if link is not None and link.get("href") else (link.text if link is not None else "")) or ""
         summary = get("description") or get("summary") or get("content")
         date = get("pubDate") or get("published") or get("updated") or get("date")
+        image = ""
+        for c in el:
+            t = c.tag.split("}")[-1]
+            if t in ("content", "thumbnail", "enclosure") and (c.get("url") or "").startswith("http") \
+                    and (c.get("medium") == "image" or "image" in (c.get("type") or "") or t == "thumbnail"
+                         or re.search(r"\.(jpe?g|png|webp)(\?|$)", c.get("url"), re.I)):
+                image = c.get("url")
+                break
         items.append({
             "source": feed["name"],
             "region": feed.get("region", ""),
@@ -89,6 +97,7 @@ def read_feed(feed):
             "url": url.strip(),
             "summary": strip_tags(summary.text if summary is not None else "")[:500],
             "date": parse_date(date.text if date is not None else None),
+            "image": image,
         })
     return items
 
@@ -182,9 +191,26 @@ def triage(client, settings, candidates):
     return {x["n"]: x for x in out["items"] if 0 <= x["n"] < len(candidates)}
 
 
+def find_image(raw_html):
+    """The picture the publisher itself chose for sharing this article (og:image / twitter:image)."""
+    for prop in ("og:image:secure_url", "og:image", "twitter:image", "twitter:image:src"):
+        for pattern in (rf'<meta[^>]+(?:property|name)=["\']{prop}["\'][^>]*content=["\']([^"\']+)',
+                        rf'<meta[^>]+content=["\']([^"\']+)["\'][^>]*(?:property|name)=["\']{prop}["\']'):
+            m = re.search(pattern, raw_html, re.I)
+            if m:
+                url = html.unescape(m.group(1)).strip()
+                if url.startswith("//"):
+                    url = "https:" + url
+                if url.startswith("https://") and not re.search(r"logo|placeholder|default", url, re.I):
+                    return url
+    return ""
+
+
 def write_story(client, settings, cand):
     try:
-        page = strip_tags(fetch(cand["url"]).decode("utf-8", "ignore"))
+        raw = fetch(cand["url"]).decode("utf-8", "ignore")
+        page = strip_tags(raw)
+        cand["image"] = find_image(raw) or cand.get("image", "")
     except Exception as e:
         print(f"[fetch] could not open article ({e}); using the feed summary only")
         page = ""
@@ -226,7 +252,8 @@ def render_page(item, all_items):
               .replace("{{DEK}}", esc(item["dek"]))
               .replace("{{KICKER}}", "Breaking" if item.get("tier") == "red" else "Interesting News")
               .replace("{{DATE_LABEL}}", esc(item["date_label"]))
-              .replace("{{COVER}}", esc(item["cover"]))
+              .replace("{{COVER}}", esc(item.get("image") or "../" + item["cover"]))
+              .replace("{{SOURCE_LABEL}}", "Source and photo" if item.get("image") else "Source")
               .replace("{{SOURCE}}", esc(item["source"]))
               .replace("{{SOURCE_URL}}", esc(item["source_url"]))
               .replace("{{BODY}}", body)
@@ -236,7 +263,7 @@ def render_page(item, all_items):
 
 def save_site(items):
     DATA_FILE.write_text(json.dumps(items, ensure_ascii=False, indent=2), encoding="utf-8")
-    public = [{k: x.get(k, "") for k in ("id", "title", "dek", "date_label", "source", "cover", "tier")} for x in items]
+    public = [{k: x.get(k, "") for k in ("id", "title", "dek", "date_label", "source", "cover", "image", "tier")} for x in items]
     JS_FILE.write_text("/* Generated automatically by automation/update_news.py — do not edit by hand */\n"
                        "window.ASCENT_NEWS = " + json.dumps(public, ensure_ascii=False, indent=2) + ";\n", encoding="utf-8")
     for x in items:  # refresh "More news" on every page
@@ -254,6 +281,8 @@ def make_item(story, cand, tier, n_items):
         "source": cand["source"],
         "source_url": cand["url"],
         "tier": tier,
+        "image": cand.get("image", "") if (cand.get("image", "").startswith("https://")) else "",
+        "image_checked": True,
         "cover": COVERS[n_items % len(COVERS)],
     }
 
@@ -329,11 +358,23 @@ def main():
 
     items = new_items + items
 
+    # older news without a photo: try once to take the publisher's picture
+    backfilled = 0
+    for x in items:
+        if x.get("image_checked"):
+            continue
+        x["image_checked"] = True
+        backfilled += 1
+        try:
+            x["image"] = find_image(fetch(x["source_url"]).decode("utf-8", "ignore"))
+        except Exception as e:
+            print(f"[image] {x['id']}: {e}")
+
     # 3. save
     SEEN_FILE.write_text(json.dumps(sorted(seen)[-5000:], indent=0), encoding="utf-8")
     QUEUE_FILE.write_text(json.dumps(queue, ensure_ascii=False, indent=1), encoding="utf-8")
     STATE_FILE.write_text(json.dumps(state, indent=1), encoding="utf-8")
-    if sum(published.values()):
+    if sum(published.values()) or backfilled:
         max_items = int(settings.get("max_news_on_site", 60))
         for old in items[max_items:]:
             (NEWS / f"{old['id']}.html").unlink(missing_ok=True)

@@ -142,7 +142,7 @@
   /* Interesting News: filled automatically from news/news-data.js */
   if (window.ASCENT_NEWS && window.ASCENT_NEWS.length) {
     ARTICLES['Interesting News'] = window.ASCENT_NEWS.map(function (n) {
-      return { href: 'news/' + n.id + '.html', author: (n.tier === 'red' ? 'Breaking · ' : '') + n.date_label + ' · ' + n.source, title: n.title, cover: n.cover || 'images/news.jpg' };
+      return { href: 'news/' + n.id + '.html', author: (n.tier === 'red' ? 'Breaking · ' : '') + n.date_label + ' · ' + n.source, title: n.title, cover: n.cover || 'images/news.jpg', image: n.image || '' };
     });
   }
   var overlay = $('#category-view');
@@ -159,7 +159,7 @@
     if (list && list.length) {
       overlayBody.innerHTML = '<div class="stories">' + list.map(function (a) {
         return '<a class="story" href="' + (a.href ? enc(a.href) : 'articles/' + a.id + '.html') + '">' +
-          '<span class="story__cover"><img src="' + enc(a.cover) + '" alt="" loading="lazy" decoding="async" /></span>' +
+          '<span class="story__cover"><img src="' + (a.image ? esc(a.image) + '" referrerpolicy="no-referrer" onerror="this.onerror=null;this.src=\'' + enc(a.cover) + '\'' : enc(a.cover)) + '" alt="" loading="lazy" decoding="async" /></span>' +
           '<span class="story__body">' +
             '<p class="story__author">' + esc(a.author) + '</p>' +
             '<h3 class="story__title">' + esc(a.title) + '</h3>' +
