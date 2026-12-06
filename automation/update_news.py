@@ -167,7 +167,7 @@ def triage(client, settings, candidates):
     prompt = (
         "You are the news editor of 'Ascent', a personal publication about law. "
         f"Readers: {settings['audience']}. Scope: {settings['focus']}.\n\n"
-        "Sort EVERY candidate story below into one tier:\n"
+        f"Today is {NOW:%d %B %Y}. Sort EVERY candidate story below into one tier:\n"
         "- red: urgent and major. A landmark ruling of a supreme/constitutional court or of the ECHR or EU Court, "
         "a major law adopted or entering into force, or a legal event of wide international significance happening now. "
         "Red must be rare: on a normal day zero or one story.\n"
