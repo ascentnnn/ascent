@@ -1,0 +1,13 @@
+{
+  "_help": "Список лент новостей. Чтобы добавить источник, скопируйте строку и поменяйте name и url. Чтобы убрать, удалите строку.",
+  "feeds": [
+    { "name": "JURIST", "url": "https://www.jurist.org/news/feed/", "region": "World" },
+    { "name": "The Guardian", "url": "https://www.theguardian.com/law/rss", "region": "World" },
+    { "name": "UN News", "url": "https://news.un.org/feed/subscribe/en/news/topic/law-and-crime-prevention/feed/rss.xml", "region": "World" },
+    { "name": "Courthouse News", "url": "https://www.courthousenews.com/feed/", "region": "USA" },
+    { "name": "SCOTUSblog", "url": "https://www.scotusblog.com/feed/", "region": "USA" },
+    { "name": "Above the Law", "url": "https://abovethelaw.com/feed/", "region": "USA" },
+    { "name": "EJIL: Talk!", "url": "https://www.ejiltalk.org/feed/", "region": "International law" },
+    { "name": "Ziarul de Gardă", "url": "https://www.zdg.md/en/feed/", "region": "Moldova" }
+  ]
+}

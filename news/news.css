@@ -1,0 +1,23 @@
+/* ASCENT — news page: adds only the reading text; everything else comes from article.css */
+.news-hero__meta { margin: 0 0 16px; font-size: 15px; color: rgba(238, 239, 234, 0.62); }
+.news-hero__dek { margin: -8px 0 0; max-width: 34em; font-size: clamp(17px, 1.4vw, 20px); line-height: 1.5; color: rgba(238, 239, 234, 0.78); animation: rise 1s 0.3s var(--ease-out) both; }
+.news-body { max-width: calc(680px + 48px); margin: 0 auto; padding: clamp(32px, 5vw, 72px) 24px 8px; }
+.news-body p { margin: 0 0 1.15em; font-family: var(--serif); font-weight: 300; font-size: clamp(19px, 1.5vw, 22px); line-height: 1.6; letter-spacing: -0.005em; color: rgba(238, 239, 234, 0.92); }
+.news-body h2 { margin: 1.6em 0 0.6em; font-family: var(--serif); font-weight: 300; font-size: clamp(24px, 2.2vw, 32px); line-height: 1.15; letter-spacing: -0.02em; }
+.news-source {
+  display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 14px;
+  margin: 36px 0 0; padding: 18px 20px; border-radius: 22px;
+  background: var(--moss-2); border: 1px solid var(--line-dark);
+  font-size: 15px; color: rgba(238, 239, 234, 0.7);
+}
+.news-source strong { font-weight: 400; color: var(--chalk); }
+.news-body .news-note { margin: 14px 4px 0; font-size: 13px; line-height: 1.5; color: rgba(238, 239, 234, 0.45); }
+.news-more { display: grid; gap: 12px; }
+.news-more a {
+  display: flex; justify-content: space-between; align-items: baseline; gap: 18px;
+  padding: 18px 20px; border-radius: 22px; background: var(--moss-2); border: 1px solid var(--line-dark);
+  transition: background-color 0.6s var(--ease), border-color 0.6s var(--ease);
+}
+.news-more a:hover { background: #2D3028; border-color: rgba(180, 183, 156, 0.3); }
+.news-more__title { font-family: var(--serif); font-weight: 300; font-size: clamp(20px, 1.8vw, 26px); line-height: 1.2; letter-spacing: -0.015em; }
+.news-more__date { flex: none; font-size: 14px; color: rgba(238, 239, 234, 0.5); }

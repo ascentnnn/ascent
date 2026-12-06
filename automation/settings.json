@@ -1,0 +1,14 @@
+{
+  "_help": "Настройки робота новостей. Меняйте только значения справа от двоеточия.",
+  "audience": "law students and young lawyers who read in English",
+  "focus": "legal news from around the world, from all areas of law: court rulings, new laws, human rights, criminal, civil, business, tech and international law, legal ethics, notable cases",
+  "tiers": {
+    "_help": "red = срочные, публикуются сразу; yellow = раз в N дней лучшая; grey = раз в N дней лучшая",
+    "max_red_per_run": 2,
+    "yellow_every_days": 2,
+    "grey_every_days": 7
+  },
+  "max_news_on_site": 60,
+  "model": "claude-opus-5-5",
+  "triage_model": "claude-opus-5-5"
+}

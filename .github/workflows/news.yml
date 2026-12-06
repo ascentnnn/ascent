@@ -1,0 +1,81 @@
+name: Legal news robot
+
+on:
+  schedule:
+    - cron: "17 * * * *"   # every hour: red (urgent) news goes out within an hour
+  workflow_dispatch:         # "Run workflow" button for a manual run
+
+permissions:
+  contents: write
+  pages: write
+  pull-requests: write
+
+concurrency:
+  group: news-robot
+  cancel-in-progress: false
+
+jobs:
+  news:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      # The robot's memory (which stories it has already seen, the waiting queue)
+      # lives on a separate branch "bot-state", so the site only changes when news is published.
+      - name: Load robot memory
+        run: |
+          git config --global user.name "ascent-news-bot"
+          git config --global user.email "actions@users.noreply.github.com"
+          if git ls-remote --exit-code --heads origin bot-state >/dev/null; then
+            git clone --quiet --depth 1 --branch bot-state "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" bot-state
+          else
+            mkdir bot-state && cd bot-state && git init --quiet -b bot-state && \
+            git remote add origin "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git"
+          fi
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - run: pip install --quiet anthropic
+
+      - name: Find, sort, rewrite and add news
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          STATE_DIR: bot-state
+        run: python automation/update_news.py
+
+      - name: Save robot memory
+        run: |
+          cd bot-state
+          git add -A
+          git diff --cached --quiet || git commit --quiet -m "state $(date -u +%FT%H:%M)"
+          git push --quiet origin bot-state
+
+      # Repository variable PUBLISH_MODE:
+      #   not set or "auto" -> news goes live right away (recommended for red news)
+      #   "review"          -> a pull request is opened; press "Merge" to publish
+      - name: Publish right away
+        if: vars.PUBLISH_MODE != 'review'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git add news
+          if ! git diff --cached --quiet; then
+            git commit --quiet -m "News: $(date -u +'%F %H:%M')"
+            git push --quiet
+            gh api -X POST "repos/${{ github.repository }}/pages/builds" >/dev/null || true
+          fi
+
+      - name: Send for approval
+        if: vars.PUBLISH_MODE == 'review'
+        uses: peter-evans/create-pull-request@v7
+        with:
+          add-paths: news
+          branch: news/${{ github.run_id }}
+          commit-message: "News ${{ github.run_id }}"
+          title: "Новая новость для сайта — проверьте и нажмите Merge"
+          body: |
+            Робот подготовил новость для вкладки Interesting News.
+            Всё хорошо — нажмите **Merge pull request**. Не нравится — **Close pull request**.
+          delete-branch: true
