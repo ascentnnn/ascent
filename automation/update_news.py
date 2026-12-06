@@ -303,6 +303,7 @@ def main():
     if is_due(state, "grey", tiers.get("grey_every_days", 7)):
         plan += [("grey", q) for q in by_best("grey")[:3]]
 
+    new_items = []
     published = {"red": 0, "yellow": 0, "grey": 0}
     limits = {"red": int(tiers.get("max_red_per_run", 2)), "yellow": 1, "grey": 1}
     for tier, cand in plan:
@@ -318,13 +319,15 @@ def main():
         if story["skip"] or not story["paragraphs"]:
             print(f"[skip] {cand['title']}")
             continue
-        item = make_item(story, cand, tier, len(items))
-        if any(x["id"] == item["id"] for x in items):
-            item["id"] += f"-{len(items)}"
-        items.insert(0, item)
+        item = make_item(story, cand, tier, len(items) + len(new_items))
+        if any(x["id"] == item["id"] for x in items + new_items):
+            item["id"] += f"-{len(items) + len(new_items)}"
+        new_items.append(item)  # red first, then yellow, then grey
         published[tier] += 1
         state.setdefault("last", {})[tier] = NOW.isoformat()
         print(f"[published:{tier}] {item['title']}  <- {cand['source']}")
+
+    items = new_items + items
 
     # 3. save
     SEEN_FILE.write_text(json.dumps(sorted(seen)[-5000:], indent=0), encoding="utf-8")
