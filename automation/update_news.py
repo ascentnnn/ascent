@@ -33,7 +33,7 @@ DATA_FILE = NEWS / "news-data.json"
 JS_FILE = NEWS / "news-data.js"
 COVERS = ["images/news.jpg"]  # add more images (public-domain paintings) here to rotate covers
 
-UA = "Mozilla/5.0 (compatible; AscentNewsBot/1.0)"
+UA = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36 AscentNews/1.0"
 NOW = dt.datetime.now(dt.timezone.utc)
 
 
@@ -80,8 +80,9 @@ def read_feed(feed):
         title = get("title")
         link = get("link")
         url = (link.get("href") if link is not None and link.get("href") else (link.text if link is not None else "")) or ""
-        summary = get("description") or get("summary") or get("content")
-        date = get("pubDate") or get("published") or get("updated") or get("date")
+        first = lambda *names: next((e for e in map(get, names) if e is not None), None)
+        summary = first("description", "summary", "content")
+        date = first("pubDate", "published", "updated", "date")
         image = ""
         for c in el:
             t = c.tag.split("}")[-1]
