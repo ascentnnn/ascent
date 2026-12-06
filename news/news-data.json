@@ -15,7 +15,9 @@
     "source": "UN News",
     "source_url": "https://news.un.org/feed/view/en/story/2026/11/1168836",
     "tier": "red",
-    "cover": "images/news.jpg"
+    "cover": "images/news.jpg",
+    "image_checked": true,
+    "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/15-01-2026-ICJ-Gambia-Myanmar-01.jpg/image770x420cropped.jpg"
   },
   {
     "id": "2026-12-06-supreme-court-to-weigh-bans-on-ar-15s-and-similar-semiautomatic-rifles",
@@ -32,7 +34,9 @@
     "source": "SCOTUSblog",
     "source_url": "https://www.scotusblog.com/2026/11/court-to-hear-major-gun-rights-case-on-whether-ar-15s-and-similar-semiautomatic-rifles-can-be-ba/",
     "tier": "yellow",
-    "cover": "images/news.jpg"
+    "cover": "images/news.jpg",
+    "image_checked": true,
+    "image": "https://cdn.sanity.io/images/pito4za5/production/eec8ad793a49dbc2e08bd9f10c3ab86c32bd86a6-1024x683.jpg?rect=0,75,1024,535&w=1200&h=627&fit=crop"
   },
   {
     "id": "2026-12-06-supreme-court-to-decide-how-specific-a-federal-acquittal-motion-must-b",
@@ -50,6 +54,8 @@
     "source": "SCOTUSblog",
     "source_url": "https://www.scotusblog.com/2026/12/supreme-court-agrees-to-hear-case-on-procedural-requirements-in-criminal-appeals/",
     "tier": "grey",
-    "cover": "images/news.jpg"
+    "cover": "images/news.jpg",
+    "image_checked": true,
+    "image": "https://cdn.sanity.io/images/pito4za5/production/ffdcb65e7488e497144f58d27a6aa005ddeba271-1024x683.jpg?rect=0,75,1024,535&w=1200&h=627&fit=crop"
   }
 ]

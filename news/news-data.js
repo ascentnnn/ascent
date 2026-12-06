@@ -7,6 +7,7 @@ window.ASCENT_NEWS = [
     "date_label": "6 December 2026",
     "source": "UN News",
     "cover": "images/news.jpg",
+    "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/15-01-2026-ICJ-Gambia-Myanmar-01.jpg/image770x420cropped.jpg",
     "tier": "red"
   },
   {
@@ -16,6 +17,7 @@ window.ASCENT_NEWS = [
     "date_label": "6 December 2026",
     "source": "SCOTUSblog",
     "cover": "images/news.jpg",
+    "image": "https://cdn.sanity.io/images/pito4za5/production/eec8ad793a49dbc2e08bd9f10c3ab86c32bd86a6-1024x683.jpg?rect=0,75,1024,535&w=1200&h=627&fit=crop",
     "tier": "yellow"
   },
   {
@@ -25,6 +27,7 @@ window.ASCENT_NEWS = [
     "date_label": "6 December 2026",
     "source": "SCOTUSblog",
     "cover": "images/news.jpg",
+    "image": "https://cdn.sanity.io/images/pito4za5/production/ffdcb65e7488e497144f58d27a6aa005ddeba271-1024x683.jpg?rect=0,75,1024,535&w=1200&h=627&fit=crop",
     "tier": "grey"
   }
 ];
