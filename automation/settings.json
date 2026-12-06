@@ -10,5 +10,5 @@
   },
   "max_news_on_site": 60,
   "model": "claude-opus-5-5",
-  "triage_model": "claude-opus-5-5"
+  "triage_model": "claude-haiku-5-5"
 }
