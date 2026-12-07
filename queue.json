@@ -1273,5 +1273,101 @@
   "tier": "yellow",
   "score": 6,
   "found": "2026-12-07T18:10:21.187851+00:00"
+ },
+ {
+  "source": "Courthouse News",
+  "region": "USA",
+  "title": "Supreme Court hears anti-trans parents’ fears of runaway youth",
+  "url": "https://www.courthousenews.com/supreme-court-hears-anti-trans-parents-fears-of-runaway-youth/",
+  "summary": "The high court grappled with applying its strict standing precedent to parents who oppose state resources for transgender youth.",
+  "date": "2026-12-07T21:03:33+00:00",
+  "image": "",
+  "tier": "yellow",
+  "score": 8,
+  "found": "2026-12-07T21:05:08.727900+00:00"
+ },
+ {
+  "source": "Courthouse News",
+  "region": "USA",
+  "title": "Gaiman case tests reach of federal sex trafficking law",
+  "url": "https://www.courthousenews.com/gaiman-case-tests-reach-of-federal-sex-trafficking-law/",
+  "summary": "Claims of rape brought against well-known British author Neil Gaiman could lead to a major change in the global law of human trafficking.",
+  "date": "2026-12-07T20:39:04+00:00",
+  "image": "",
+  "tier": "yellow",
+  "score": 7,
+  "found": "2026-12-07T21:05:08.727900+00:00"
+ },
+ {
+  "source": "Courthouse News",
+  "region": "USA",
+  "title": "California legislator seeks to hit the brakes on runaway AI development",
+  "url": "https://www.courthousenews.com/california-legislator-seeks-to-hit-the-brakes-on-runaway-ai-development/",
+  "summary": "Supporters of the Keeping Human Control of AI Act say the technology can improve its own intelligence, which must be controlled.",
+  "date": "2026-12-07T20:38:27+00:00",
+  "image": "",
+  "tier": "yellow",
+  "score": 6,
+  "found": "2026-12-07T21:05:08.727900+00:00"
+ },
+ {
+  "source": "Courthouse News",
+  "region": "USA",
+  "title": "Ninth Circuit weighs federal liability in ATV death on public land",
+  "url": "https://www.courthousenews.com/ninth-circuit-weighs-federal-liability-in-atv-death-on-public-land/",
+  "summary": "The government argues that maintenance of fencing between leased grazing allotments is the sole responsibility of the permit holders, not the federal agency.",
+  "date": "2026-12-07T19:25:20+00:00",
+  "image": "",
+  "tier": "grey",
+  "score": 5,
+  "found": "2026-12-07T21:05:08.727900+00:00"
+ },
+ {
+  "source": "Above the Law",
+  "region": "USA",
+  "title": "Simpson Thacher… Welcome To Market Compensation!",
+  "url": "https://abovethelaw.com/2026/12/simpson-thacher-welcome-to-market-compensation/",
+  "summary": "A little slow this time around, but they got there. The post Simpson Thacher… Welcome To Market Compensation! appeared first on Above the Law .",
+  "date": "2026-12-07T20:24:18+00:00",
+  "image": "",
+  "tier": "grey",
+  "score": 3,
+  "found": "2026-12-07T21:05:08.727900+00:00"
+ },
+ {
+  "source": "Above the Law",
+  "region": "USA",
+  "title": "Arkansas Bar Exam Scandal Makes Great Case Against Having A Bar Exam At All",
+  "url": "https://abovethelaw.com/2026/12/arkansas-bar-exam-scandal-makes-great-case-against-having-a-bar-exam-at-all/",
+  "summary": "The state will suspend lawyers whose scores wouldn't have passed the bar... regardless of actual competence. The post Arkansas Bar Exam Scandal Makes Great Case Against Having A Bar Exam At All appeared first on Above the Law .",
+  "date": "2026-12-07T19:32:00+00:00",
+  "image": "",
+  "tier": "yellow",
+  "score": 7,
+  "found": "2026-12-07T21:05:08.727900+00:00"
+ },
+ {
+  "source": "Above the Law",
+  "region": "USA",
+  "title": "Jensen Huang Spent 12 Hours Getting Questioned By The Kid From ‘The Ring’",
+  "url": "https://abovethelaw.com/2026/12/jensen-huang-spent-12-hours-getting-questioned-by-the-kid-from-the-ring/",
+  "summary": "Some career pivots are more dramatic than others. The post Jensen Huang Spent 12 Hours Getting Questioned By The Kid From ‘The Ring’ appeared first on Above the Law .",
+  "date": "2026-12-07T18:42:00+00:00",
+  "image": "",
+  "tier": "grey",
+  "score": 3,
+  "found": "2026-12-07T21:05:08.727900+00:00"
+ },
+ {
+  "source": "Above the Law",
+  "region": "USA",
+  "title": "Texas Boutique Matches Bonuses, Reminds Everyone That SOME Firms Matched Salaries Over The Summer",
+  "url": "https://abovethelaw.com/2026/12/texas-boutique-matches-bonuses-reminds-everyone-that-some-firms-matched-salaries-over-the-summer/",
+  "summary": "Associates didn't have to wait for Cravath. The post Texas Boutique Matches Bonuses, Reminds Everyone That SOME Firms Matched Salaries Over The Summer appeared first on Above the Law .",
+  "date": "2026-12-07T18:03:00+00:00",
+  "image": "",
+  "tier": "grey",
+  "score": 4,
+  "found": "2026-12-07T21:05:08.727900+00:00"
  }
 ]
