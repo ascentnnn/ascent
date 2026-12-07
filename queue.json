@@ -1225,5 +1225,53 @@
   "tier": "grey",
   "score": 5,
   "found": "2026-12-07T15:15:46.046800+00:00"
+ },
+ {
+  "source": "Courthouse News",
+  "region": "USA",
+  "title": "Jurors convict Emmanuel Clase in MLB gambling case",
+  "url": "https://www.courthousenews.com/jurors-convict-emmanuel-clase-in-mlb-gambling-case/",
+  "summary": "Prosecutors say Emmanuel Clase used coded language to tip off bettors about his pitches, referring to batters as roosters in a cockfight.",
+  "date": "2026-12-07T17:28:49+00:00",
+  "image": "",
+  "tier": "yellow",
+  "score": 7,
+  "found": "2026-12-07T18:10:21.187851+00:00"
+ },
+ {
+  "source": "SCOTUSblog",
+  "region": "USA",
+  "title": "Supreme Court declines to act on several Trump-linked petitions; turns down cases involving pro-Palestinian student protests and former Illinois House speaker",
+  "url": "https://www.scotusblog.com/2026/12/supreme-court-declines-to-act-on-several-trump-linked-petitions-turns-down-cases-involving-pro-p/",
+  "summary": "",
+  "date": "2026-12-07T17:09:00+00:00",
+  "image": "https://cdn.sanity.io/images/pito4za5/production/0ddbe1ec856bf01ebb78fa34848cd98cb45183a5-1024x683.jpg?w=1200&fit=max",
+  "tier": "yellow",
+  "score": 6,
+  "found": "2026-12-07T18:10:21.187851+00:00"
+ },
+ {
+  "source": "Above the Law",
+  "region": "USA",
+  "title": "Silicon Valley Powerhouse Raises Salaries And Announces Bonuses",
+  "url": "https://abovethelaw.com/2026/12/silicon-valley-powerhouse-raises-salaries-and-announces-bonuses/",
+  "summary": "Welcome to the $235,000 compensation scale, Silicon Valley! The post Silicon Valley Powerhouse Raises Salaries And Announces Bonuses appeared first on Above the Law .",
+  "date": "2026-12-07T17:09:56+00:00",
+  "image": "",
+  "tier": "grey",
+  "score": 4,
+  "found": "2026-12-07T18:10:21.187851+00:00"
+ },
+ {
+  "source": "Above the Law",
+  "region": "USA",
+  "title": "Biglaw’s Original Salary Trendsetter Is Back With Raises And Bonuses",
+  "url": "https://abovethelaw.com/2026/12/biglaws-original-salary-trendsetter-is-back-with-raises-and-bonuses/",
+  "summary": "Milbank raises, Cravath bonuses, and a Ropes & Gray match for the class of 2018. The post Biglaw’s Original Salary Trendsetter Is Back With Raises And Bonuses appeared first on Above the Law .",
+  "date": "2026-12-07T16:24:12+00:00",
+  "image": "",
+  "tier": "yellow",
+  "score": 6,
+  "found": "2026-12-07T18:10:21.187851+00:00"
  }
 ]
