@@ -1453,5 +1453,53 @@
   "tier": "yellow",
   "score": 6,
   "found": "2026-12-07T22:09:55.148943+00:00"
+ },
+ {
+  "source": "Courthouse News",
+  "region": "USA",
+  "title": "Mexico to raise minimum wage by 10.5% in 2027",
+  "url": "https://www.courthousenews.com/mexico-to-raise-minimum-wage-by-10-5-in-2027/",
+  "summary": "Some workers in Mexico cited increases in the cost of basic goods when expressing dissatisfaction with the wage hike.",
+  "date": "2026-12-07T22:37:03+00:00",
+  "image": "",
+  "tier": "grey",
+  "score": 4,
+  "found": "2026-12-07T23:14:32.544007+00:00"
+ },
+ {
+  "source": "Courthouse News",
+  "region": "USA",
+  "title": "Jury deliberates fate of man accused of threatening former Rep. Eric Swalwell",
+  "url": "https://www.courthousenews.com/jury-deliberates-fate-of-man-accused-of-threatening-former-rep-eric-swalwell/",
+  "summary": "The 12-person jury will decide whether a voicemail and phone call Geoffrey Giglio left at Swalwell’s district office were a threat.",
+  "date": "2026-12-07T22:33:42+00:00",
+  "image": "",
+  "tier": "grey",
+  "score": 4,
+  "found": "2026-12-07T23:14:32.544007+00:00"
+ },
+ {
+  "source": "Courthouse News",
+  "region": "USA",
+  "title": "Gorsuch slams justices for passing on fed overreach review in dirt biking, kidnapping cases",
+  "url": "https://www.courthousenews.com/gorsuch-slams-justices-for-passing-on-fed-overreach-review-in-dirt-biking-kidnapping-cases/",
+  "summary": "The justice highlighted that 19 states and 12 federal public defender offices urged the court to take up a criminal case involving dirt biking on federal land.",
+  "date": "2026-12-07T22:18:41+00:00",
+  "image": "",
+  "tier": "yellow",
+  "score": 6,
+  "found": "2026-12-07T23:14:32.544007+00:00"
+ },
+ {
+  "source": "Courthouse News",
+  "region": "USA",
+  "title": "Drug trade group challenges Illinois price gouging law in Seventh Circuit",
+  "url": "https://www.courthousenews.com/drug-trade-group-challenges-illinois-price-gouging-law-in-seventh-circuit/",
+  "summary": "The Association for Affordable Medicines maintained that Illinois' price gouging law violates the Commerce Clause.",
+  "date": "2026-12-07T22:17:41+00:00",
+  "image": "",
+  "tier": "yellow",
+  "score": 6,
+  "found": "2026-12-07T23:14:32.544007+00:00"
  }
 ]
