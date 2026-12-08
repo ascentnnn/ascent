@@ -1501,5 +1501,29 @@
   "tier": "yellow",
   "score": 6,
   "found": "2026-12-07T23:14:32.544007+00:00"
+ },
+ {
+  "source": "Courthouse News",
+  "region": "USA",
+  "title": "Alabama prison reform",
+  "url": "https://www.courthousenews.com/alabama-prison-reform/",
+  "summary": "HUNTSVILLE, Ala. — An Alabama federal court approved the joint consent decree reached between the state and the federal government over prison violence. An hour and a half before a Nov. 30 began, officials came to an agreement that aims to curtail inmate-on-inmate violence and sexual abuse, “excessive force by staff” and unsafe physical conditions in 12 men’s prisons. Over three phases, the state will require local procedures to conform with regulations, train personnel and begin internal evalua",
+  "date": "2026-12-07T23:53:32+00:00",
+  "image": "",
+  "tier": "yellow",
+  "score": 7,
+  "found": "2026-12-08T00:05:15.206124+00:00"
+ },
+ {
+  "source": "Courthouse News",
+  "region": "USA",
+  "title": "Nvidia stockholder suit",
+  "url": "https://www.courthousenews.com/nvidia-stockholder-suit/",
+  "summary": "DELAWARE — Shareholders filed a lawsuit against Nvidia CEO Jensen Huang, claiming he breached his obligations to them by concealing his intimate relationship with Alice Huang , who ran Megaspeed, a Singapore data-center operator and one of NVIDIA’s largest customers. The company now faces a federal securities class action and congressional and regulatory investigations, and has lost credibility, harming shareholders, the plaintiffs say.",
+  "date": "2026-12-07T23:28:54+00:00",
+  "image": "",
+  "tier": "yellow",
+  "score": 7,
+  "found": "2026-12-08T00:05:15.206124+00:00"
  }
 ]
