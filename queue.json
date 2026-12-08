@@ -2077,5 +2077,41 @@
   "tier": "yellow",
   "score": 7,
   "found": "2026-12-08T22:03:21.531092+00:00"
+ },
+ {
+  "source": "Courthouse News",
+  "region": "USA",
+  "title": "Justices tackle Arizona playbook for voter citizenship checks",
+  "url": "https://www.courthousenews.com/justices-tackle-arizona-playbook-for-voter-citizenship-checks/",
+  "summary": "Republicans defended Arizona’s proof-of-citizenship requirements, urging the Supreme Court to notch a victory for election integrity.",
+  "date": "2026-12-08T22:14:40+00:00",
+  "image": "",
+  "tier": "yellow",
+  "score": 8,
+  "found": "2026-12-08T23:07:25.756265+00:00"
+ },
+ {
+  "source": "Above the Law",
+  "region": "USA",
+  "title": "General Counsel Discover Horror Of Every Idiot Executive Deciding ChatGPT Is Their Lawyer",
+  "url": "https://abovethelaw.com/2026/12/general-counsel-discover-horror-of-every-idiot-executive-deciding-chatgpt-is-their-lawyer/",
+  "summary": "Shadow IT gives way to Shadow GC. The post General Counsel Discover Horror Of Every Idiot Executive Deciding ChatGPT Is Their Lawyer appeared first on Above the Law .",
+  "date": "2026-12-08T22:34:00+00:00",
+  "image": "",
+  "tier": "grey",
+  "score": 5,
+  "found": "2026-12-08T23:07:25.756265+00:00"
+ },
+ {
+  "source": "Above the Law",
+  "region": "USA",
+  "title": "Gibson Dunn Re-Ups Its Special Bonuses",
+  "url": "https://abovethelaw.com/2026/12/gibson-dunn-re-ups-its-special-bonuses/",
+  "summary": "They're not about to be left behind. The post Gibson Dunn Re-Ups Its Special Bonuses appeared first on Above the Law .",
+  "date": "2026-12-08T22:03:00+00:00",
+  "image": "",
+  "tier": "grey",
+  "score": 4,
+  "found": "2026-12-08T23:07:25.756265+00:00"
  }
 ]
