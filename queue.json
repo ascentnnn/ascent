@@ -1789,5 +1789,29 @@
   "tier": "grey",
   "score": 4,
   "found": "2026-12-08T16:17:05.300658+00:00"
+ },
+ {
+  "source": "Courthouse News",
+  "region": "USA",
+  "title": "Meta prevails over DMV Pixel tracking claim",
+  "url": "https://www.courthousenews.com/meta-prevails-over-dmv-pixel-tracking-claim/",
+  "summary": "SAN FRANCISCO — A federal court in California declined to alter its previous judgment dismissing class privacy claims against Meta, which was sued by users who say their private information was collected without permission via the platform’s Meta Pixel tracking technology embedded on the DMV’s website. The data they sued over was not “embarrassing, invasive, or otherwise private” in nature, and they had voluntarily given Meta data such as their contact information.",
+  "date": "2026-12-08T17:13:50+00:00",
+  "image": "",
+  "tier": "yellow",
+  "score": 5,
+  "found": "2026-12-08T17:24:11.845580+00:00"
+ },
+ {
+  "source": "Above the Law",
+  "region": "USA",
+  "title": "Paul, Weiss Associates Are Getting Up To $155K In Bonuses After A Very Long Year",
+  "url": "https://abovethelaw.com/2026/12/paul-weiss-associates-are-getting-up-to-155k-in-bonuses-after-a-very-long-year/",
+  "summary": "The associates who stayed have earned every dollar. The post Paul, Weiss Associates Are Getting Up To $155K In Bonuses After A Very Long Year appeared first on Above the Law .",
+  "date": "2026-12-08T16:32:00+00:00",
+  "image": "",
+  "tier": "grey",
+  "score": 5,
+  "found": "2026-12-08T17:24:11.845580+00:00"
  }
 ]
