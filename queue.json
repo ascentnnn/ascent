@@ -2005,5 +2005,77 @@
   "tier": "grey",
   "score": 6,
   "found": "2026-12-08T21:01:56.698630+00:00"
+ },
+ {
+  "source": "Courthouse News",
+  "region": "USA",
+  "title": "Judiciary Committee advances 11 nominees as Grassley slams criticism of Trump picks",
+  "url": "https://www.courthousenews.com/judiciary-committee-advances-11-nominees-as-grassley-slams-criticism-of-trump-picks/",
+  "summary": "Chairman Chuck Grassley blasted the American Bar Association’s concerns regarding Eric Hamilton and James Sullivan as partisan attacks meant to slow the Trump administration’s judicial nominees before Democrats take over in January.",
+  "date": "2026-12-08T21:52:10+00:00",
+  "image": "",
+  "tier": "yellow",
+  "score": 6,
+  "found": "2026-12-08T22:03:21.531092+00:00"
+ },
+ {
+  "source": "Courthouse News",
+  "region": "USA",
+  "title": "Arizona pushes back against receiver appointed to reform prison healthcare",
+  "url": "https://www.courthousenews.com/arizona-pushes-back-against-receiver-appointed-to-reform-prison-healthcare/",
+  "summary": "The Arizona Department of Corrections, Rehabilitation and Reentry says it was already in the process of improvement when the rug was swept from under it by the appointment of a receivership.",
+  "date": "2026-12-08T21:26:47+00:00",
+  "image": "",
+  "tier": "yellow",
+  "score": 5,
+  "found": "2026-12-08T22:03:21.531092+00:00"
+ },
+ {
+  "source": "Courthouse News",
+  "region": "USA",
+  "title": "Anthropic restricts Claude’s cryptography work as concerns mount over AI’s rapid development",
+  "url": "https://www.courthousenews.com/anthropic-restricts-claudes-cryptography-work-as-concerns-mount-over-ais-rapid-development/",
+  "summary": "Anthropic and OpenAI said in a joint statement Saturday that each company had separately found weaknesses in some of the complex math problems used to encrypt information online.",
+  "date": "2026-12-08T21:22:47+00:00",
+  "image": "",
+  "tier": "grey",
+  "score": 5,
+  "found": "2026-12-08T22:03:21.531092+00:00"
+ },
+ {
+  "source": "Courthouse News",
+  "region": "USA",
+  "title": "Trade groups challenge Maryland county’s climate change mandate",
+  "url": "https://www.courthousenews.com/trade-groups-challenge-maryland-countys-climate-change-mandate/",
+  "summary": "A group of trade associations, unions and corporations believe Montgomery County lacks the authority to ban gas-powered appliances.",
+  "date": "2026-12-08T21:07:37+00:00",
+  "image": "",
+  "tier": "yellow",
+  "score": 6,
+  "found": "2026-12-08T22:03:21.531092+00:00"
+ },
+ {
+  "source": "Above the Law",
+  "region": "USA",
+  "title": "The World’s Biggest Insurance Law Firm Wants To Bring In Outside Capital",
+  "url": "https://abovethelaw.com/2026/12/the-worlds-biggest-insurance-law-firm-wants-to-bring-in-outside-capital/",
+  "summary": "Clyde & Co is looking for more than capital as it considers a deal for its UK casualty practice. The post The World’s Biggest Insurance Law Firm Wants To Bring In Outside Capital appeared first on Above the Law .",
+  "date": "2026-12-08T21:29:00+00:00",
+  "image": "",
+  "tier": "grey",
+  "score": 5,
+  "found": "2026-12-08T22:03:21.531092+00:00"
+ },
+ {
+  "source": "Above the Law",
+  "region": "USA",
+  "title": "DOJ Reassigns Nearly All Its Antitrust Lawyers To Immigration Cases. ‘Insulting’ Is One Word For It.",
+  "url": "https://abovethelaw.com/2026/12/doj-reassigns-nearly-all-its-antitrust-lawyers-to-immigration-cases-insulting-is-one-word-for-it/",
+  "summary": "Nearly every antitrust lawyer at Main Justice is now on immigration duty. Corporate America thanks you for your service. The post DOJ Reassigns Nearly All Its Antitrust Lawyers To Immigration Cases. ‘Insulting’ Is One Word For It. appeared first on Above the Law .",
+  "date": "2026-12-08T21:04:00+00:00",
+  "image": "",
+  "tier": "yellow",
+  "score": 7,
+  "found": "2026-12-08T22:03:21.531092+00:00"
  }
 ]
