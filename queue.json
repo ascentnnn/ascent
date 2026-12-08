@@ -1645,5 +1645,41 @@
   "tier": "yellow",
   "score": 6,
   "found": "2026-12-08T05:18:55.809457+00:00"
+ },
+ {
+  "source": "The Guardian",
+  "region": "World",
+  "title": "Australian man accused of murdering Thai teenager found in suitcase claims ‘she tried to kill me’ as trial begins",
+  "url": "https://www.theguardian.com/world/2026/dec/08/australian-man-simon-peter-carman-suitcase-murder-trial-thai-teenager-tunchanok-donhomla-ntwnfb",
+  "summary": "Simon Peter Carman has pleaded not guilty to the murder of Tunchanok Donhomla, 17, whose naked body was found in a large black suitcase in Pattaya An Australian man accused of murdering a Thai teenager before cramming her body inside a suitcase has told a court as his trial got under way the girl “was trying to kill me”. Perth man Simon Peter Carman has pleaded not guilty to the premeditated murder of Tunchanok Donhomla in late June in Pattaya, a coastal city about 150km southeast of Bangkok kno",
+  "date": "2026-12-08T07:03:55+00:00",
+  "image": "https://i.guim.co.uk/img/media/bd07e075ba8a7e76d7405ddb57b379d97f91a179/542_0_1237_990/master/1237.jpg?width=140&quality=85&auto=format&fit=max&s=d0548329005103b70a2b7ede7e81a232",
+  "tier": "grey",
+  "score": 4,
+  "found": "2026-12-08T07:28:12.259839+00:00"
+ },
+ {
+  "source": "The Guardian",
+  "region": "World",
+  "title": "‘British FBI’ may fall outside freedom of information laws, rights groups warn",
+  "url": "https://www.theguardian.com/uk-news/2026/dec/08/national-police-service-british-fbi-freedom-of-information-rights-groups",
+  "summary": "The planned National Police Service will oversee counter-terrorism policing and the use of AI to identify suspects A planned national police body with sweeping powers over counter-terrorism and policing algorithms may be shielded from freedom of information (FoI) laws, civil liberties groups have warned. The government has promised the biggest police overhaul in more than six decades , with a National Police Service (NPS) – previously labelled the British FBI – set to be the jewel in the crown. ",
+  "date": "2026-12-08T07:00:53+00:00",
+  "image": "https://i.guim.co.uk/img/media/168554af382e233388f56a6be52bf6b7d01879d2/274_0_4560_3648/master/4560.jpg?width=140&quality=85&auto=format&fit=max&s=596935a86e1340efbd63e1e7bcb71f4e",
+  "tier": "yellow",
+  "score": 7,
+  "found": "2026-12-08T07:28:12.259839+00:00"
+ },
+ {
+  "source": "Courthouse News",
+  "region": "USA",
+  "title": "Nvidia agreed to ‘non public’ conditions with China to get key technology, testimony shows",
+  "url": "https://www.courthousenews.com/nvidia-agreed-to-non-public-conditions-with-china-to-get-key-technology-testimony-shows/",
+  "summary": "During his hours-long interview with two House committees last week, Tim Teter said Nvidia made a concession in 2020 to China, redacted in documents, related to its purchase of Mellanox, an Israeli computer networking company",
+  "date": "2026-12-08T07:09:06+00:00",
+  "image": "",
+  "tier": "yellow",
+  "score": 6,
+  "found": "2026-12-08T07:28:12.259839+00:00"
  }
 ]
