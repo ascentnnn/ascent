@@ -1573,5 +1573,53 @@
   "tier": "grey",
   "score": 6,
   "found": "2026-12-08T01:25:04.023290+00:00"
+ },
+ {
+  "source": "JURIST",
+  "region": "World",
+  "title": "Former US national security adviser John Bolton sentenced to six months for retaining national defense information",
+  "url": "https://www.jurist.org/news/2026/12/former-us-national-security-adviser-john-bolton-sentenced-to-six-months-for-retaining-national-defense-information/",
+  "summary": "A federal judge in Maryland sentenced former US national security adviser John Bolton on Friday to six months in prison for unlawfully retaining national defense information. US District Judge Theodore Chuang rejected Bolton’s request for probation, calling it “insufficient” and finding that “some term of imprisonment” was warranted. Prosecutors had sought five years. Chuang ordered […] The post Former US national security adviser John Bolton sentenced to six months for retaining national defens",
+  "date": "2026-12-08T02:20:33+00:00",
+  "image": "",
+  "tier": "yellow",
+  "score": 8,
+  "found": "2026-12-08T03:05:40.790547+00:00"
+ },
+ {
+  "source": "Courthouse News",
+  "region": "USA",
+  "title": "Ex-director accuses UNC-Chapel Hill of racial discrimination in football program",
+  "url": "https://www.courthousenews.com/ex-director-accuses-unc-chapel-hill-of-racial-discrimination-in-football-program/",
+  "summary": "A former football assistant director claims he was retaliated against after complaining about racial discrimination to Coach Bill Belichick and the university’s athletic director.",
+  "date": "2026-12-08T02:52:34+00:00",
+  "image": "",
+  "tier": "grey",
+  "score": 5,
+  "found": "2026-12-08T03:05:40.790547+00:00"
+ },
+ {
+  "source": "Courthouse News",
+  "region": "USA",
+  "title": "Man found guilty in Eric Swalwell threats case",
+  "url": "https://www.courthousenews.com/man-found-guilty-in-eric-swalwell-threats-case/",
+  "summary": "Prosecutors argued that a voicemail and phone call to Swalwell’s district office left by Geoffrey Giglio referencing a firearm and stating “we are going to hurt everyone” were a serious threat.",
+  "date": "2026-12-08T02:48:52+00:00",
+  "image": "",
+  "tier": "grey",
+  "score": 4,
+  "found": "2026-12-08T03:05:40.790547+00:00"
+ },
+ {
+  "source": "Courthouse News",
+  "region": "USA",
+  "title": "With third-country deportations, SCOTUS asks if courts can constrain Trump",
+  "url": "https://www.courthousenews.com/with-third-country-deportations-scotus-asks-if-courts-can-constrain-trump/",
+  "summary": "The high court’s renewed showdown over third-country deportations could have broad implications for the constitutional rights of noncitizens.",
+  "date": "2026-12-08T02:09:48+00:00",
+  "image": "",
+  "tier": "yellow",
+  "score": 9,
+  "found": "2026-12-08T03:05:40.790547+00:00"
  }
 ]
