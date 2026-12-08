@@ -1,6 +1,16 @@
 /* Generated automatically by automation/update_news.py — do not edit by hand */
 window.ASCENT_NEWS = [
   {
+    "id": "2026-12-08-nigeria-enacts-law-allowing-its-states-to-establish-their-own-police-f",
+    "title": "Nigeria enacts law allowing its states to establish their own police forces",
+    "dek": "President Bola Tinubu has signed a Police Act letting Nigeria's 36 states create and control police forces, ending sole reliance on federal policing.",
+    "date_label": "8 December 2026",
+    "source": "Courthouse News",
+    "cover": "images/news.jpg",
+    "image": "https://courthousenews.com/wp-content/uploads/2026/04/nigeria-coup-arrest.jpg",
+    "tier": "red"
+  },
+  {
     "id": "2026-12-08-supreme-court-to-hear-arguments-on-third-country-deportation-policy",
     "title": "Supreme Court to hear arguments on third-country deportation policy",
     "dek": "The justices will weigh whether DHS may send migrants to unfamiliar countries without notice or a chance to raise fears of persecution or torture.",
