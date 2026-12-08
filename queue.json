@@ -1885,5 +1885,101 @@
   "tier": "grey",
   "score": 3,
   "found": "2026-12-08T19:09:17.000393+00:00"
+ },
+ {
+  "source": "The Guardian",
+  "region": "World",
+  "title": "Accessory to crime law is ‘catalyst for injustice’, parliamentary inquiry finds",
+  "url": "https://www.theguardian.com/law/2026/dec/08/joint-enterprise-law-catalyst-for-injustice",
+  "summary": "Joint enterprise law enables unfair prosecutions by amplifying prejudice, commission says People in England and Wales are being handed lengthy sentences for no or peripheral involvement in serious crimes because of a law that is a “catalyst for injustice”, a parliamentary investigation has found. The Westminster commission on joint enterprise said the current law, which enables an accessory to a crime, including murder, to be tried and punished as a principal offender, was too broad. The commiss",
+  "date": "2026-12-08T20:00:47+00:00",
+  "image": "https://i.guim.co.uk/img/media/cf2a24814d5ec6035271f96f4be6776a24344938/451_0_6416_5133/master/6416.jpg?width=140&quality=85&auto=format&fit=max&s=234dd13ac163467bd322afc558c8e747",
+  "tier": "yellow",
+  "score": 7,
+  "found": "2026-12-08T20:14:28.094563+00:00"
+ },
+ {
+  "source": "Courthouse News",
+  "region": "USA",
+  "title": "A Kenyan court nullifies a $2.5B ‘America First’ health deal",
+  "url": "https://www.courthousenews.com/a-kenyan-court-nullifies-a-2-5b-america-first-health-deal/",
+  "summary": "The deal was to replace a patchwork of previous health agreements that had traditionally been run by the U.S. Agency for International Development until the Trump administration dismantled it in 2025.",
+  "date": "2026-12-08T20:08:10+00:00",
+  "image": "",
+  "tier": "yellow",
+  "score": 7,
+  "found": "2026-12-08T20:14:28.094563+00:00"
+ },
+ {
+  "source": "Courthouse News",
+  "region": "USA",
+  "title": "Art thief demands lesser sentence at Canada’s top court",
+  "url": "https://www.courthousenews.com/art-thief-demands-lesser-sentence-at-canadas-top-court/",
+  "summary": "Jeffrey Wood pleaded guilty to stealing the renowned photograph \"The Roaring Lion\" but disagreed with his sentence.",
+  "date": "2026-12-08T20:06:13+00:00",
+  "image": "",
+  "tier": "grey",
+  "score": 5,
+  "found": "2026-12-08T20:14:28.094563+00:00"
+ },
+ {
+  "source": "Courthouse News",
+  "region": "USA",
+  "title": "DOJ names Megaspeed in new Nvidia chip-smuggling indictment",
+  "url": "https://www.courthousenews.com/doj-names-megaspeed-in-new-nvidia-chip-smuggling-indictment/",
+  "summary": "Federal prosecutors say three men covertly sent Nvidia AI chips to China through Megaspeed, bypassing U.S. export bans.",
+  "date": "2026-12-08T19:56:16+00:00",
+  "image": "",
+  "tier": "yellow",
+  "score": 6,
+  "found": "2026-12-08T20:14:28.094563+00:00"
+ },
+ {
+  "source": "Courthouse News",
+  "region": "USA",
+  "title": "Ninth Circuit finds historical support for California restriction on openly carrying firearms",
+  "url": "https://www.courthousenews.com/ninth-circuit-finds-historical-support-for-california-restriction-on-openly-carrying-firearms/",
+  "summary": "The Ninth Circuit ruled California' restriction on the open carry of firearms in counties with more than 200,000 residents does not violated the Second Amendment.",
+  "date": "2026-12-08T19:51:57+00:00",
+  "image": "",
+  "tier": "yellow",
+  "score": 7,
+  "found": "2026-12-08T20:14:28.094563+00:00"
+ },
+ {
+  "source": "Courthouse News",
+  "region": "USA",
+  "title": "UK to ban social media for under 16s from May",
+  "url": "https://www.courthousenews.com/uk-to-ban-social-media-for-under-16s-from-may/",
+  "summary": "Other countries, including Canada and Denmark, have introduced similar legislation to ban access to social media for users under 16 or 15 years old.",
+  "date": "2026-12-08T19:49:34+00:00",
+  "image": "",
+  "tier": "yellow",
+  "score": 7,
+  "found": "2026-12-08T20:14:28.094563+00:00"
+ },
+ {
+  "source": "Courthouse News",
+  "region": "USA",
+  "title": "Australia’s federal police arrest a man they accuse of compiling spy dossiers for China",
+  "url": "https://www.courthousenews.com/australias-federal-police-arrest-a-man-they-accuse-of-compiling-spy-dossiers-for-china/",
+  "summary": "Australia's government modernized and bolstered the country's espionage laws in 2018 in sweeping changes that included a prohibition on covert foreign interference in domestic politics.",
+  "date": "2026-12-08T19:42:31+00:00",
+  "image": "",
+  "tier": "grey",
+  "score": 5,
+  "found": "2026-12-08T20:14:28.094563+00:00"
+ },
+ {
+  "source": "Above the Law",
+  "region": "USA",
+  "title": "DOJ’s Legal Theory For Funding Trump’s Arch With Kids’ Privacy Money Lives In A Memo You Can’t Read",
+  "url": "https://abovethelaw.com/2026/12/dojs-legal-theory-for-funding-trumps-arch-with-kids-privacy-money-lives-in-a-memo-you-cant-read/",
+  "summary": "Not a dime for the kids, but plenty for 'Me.' The post DOJ’s Legal Theory For Funding Trump’s Arch With Kids’ Privacy Money Lives In A Memo You Can’t Read appeared first on Above the Law .",
+  "date": "2026-12-08T20:03:00+00:00",
+  "image": "",
+  "tier": "grey",
+  "score": 4,
+  "found": "2026-12-08T20:14:28.094563+00:00"
  }
 ]
