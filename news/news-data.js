@@ -1,6 +1,16 @@
 /* Generated automatically by automation/update_news.py — do not edit by hand */
 window.ASCENT_NEWS = [
   {
+    "id": "2026-12-08-supreme-court-to-hear-arguments-on-third-country-deportation-policy",
+    "title": "Supreme Court to hear arguments on third-country deportation policy",
+    "dek": "The justices will weigh whether DHS may send migrants to unfamiliar countries without notice or a chance to raise fears of persecution or torture.",
+    "date_label": "8 December 2026",
+    "source": "Courthouse News",
+    "cover": "images/news.jpg",
+    "image": "https://imagedelivery.net/wKQ19LTSBT0ARz08tkssqQ/www.courthousenews.com/2025/04/venezuelan-detainees-in-el-salvador-prison.jpg/w=1097,h=731,fit=scale-down",
+    "tier": "yellow"
+  },
+  {
     "id": "2026-12-06-icj-holds-myanmar-responsible-for-genocide-against-the-rohingya",
     "title": "ICJ holds Myanmar responsible for genocide against the Rohingya",
     "dek": "In The Gambia v. Myanmar, the world court found a State directly responsible for genocide for the first time and ordered reparations.",

@@ -1,5 +1,24 @@
 [
   {
+    "id": "2026-12-08-supreme-court-to-hear-arguments-on-third-country-deportation-policy",
+    "title": "Supreme Court to hear arguments on third-country deportation policy",
+    "dek": "The justices will weigh whether DHS may send migrants to unfamiliar countries without notice or a chance to raise fears of persecution or torture.",
+    "paragraphs": [
+      "The Supreme Court is set to hear oral argument on Wednesday over the Trump administration's practice of deporting migrants to countries with which they have no ties. Such removals were uncommon before 2025, but the government has since carried out tens of thousands of them under diplomatic agreements, sending most people to Mexico and thousands of others to 35 different countries. Rather than assessing each person's safety individually, the administration has relied on blanket assurances from receiving nations.",
+      "The challengers, represented by the National Immigration Litigation Alliance, do not dispute their removal orders or the government's power to use third countries. Their claim is narrower: that the Department of Homeland Security's policy disregards statutory, regulatory and due process protections by offering no meaningful notice or opportunity to present fears of persecution or torture before removal. The government responds that Congress left the procedures for these determinations to executive discretion, and that federal courts lack jurisdiction over how removal orders are carried out.",
+      "For lawyers and students, the case touches a question that has lingered in constitutional and immigration law for more than a century: whether the Fifth Amendment's due process guarantee constrains the government when it acts against noncitizens. A University of Colorado law professor, P. Deep Gulasekaram, framed the core issue as whether any process exists at all for raising such claims. The jurisdictional argument also echoes last term's dispute over temporary protected status, in which the Court's conservative majority held that federal law barred judicial review of non-constitutional claims.",
+      "This is not the first time the justices have taken up the matter. They intervened in June 2025, clarified that order a month later, and in September 2026 lifted lower-court restrictions while agreeing to full argument. Several jurisdictional obstacles mean the Court could still resolve the case without reaching the policy's merits."
+    ],
+    "date": "2026-12-08T11:06:32.384467+00:00",
+    "date_label": "8 December 2026",
+    "source": "Courthouse News",
+    "source_url": "https://www.courthousenews.com/with-third-country-deportations-scotus-asks-if-courts-can-constrain-trump/",
+    "tier": "yellow",
+    "image": "https://imagedelivery.net/wKQ19LTSBT0ARz08tkssqQ/www.courthousenews.com/2025/04/venezuelan-detainees-in-el-salvador-prison.jpg/w=1097,h=731,fit=scale-down",
+    "image_checked": true,
+    "cover": "images/news.jpg"
+  },
+  {
     "id": "2026-12-06-icj-holds-myanmar-responsible-for-genocide-against-the-rohingya",
     "title": "ICJ holds Myanmar responsible for genocide against the Rohingya",
     "dek": "In The Gambia v. Myanmar, the world court found a State directly responsible for genocide for the first time and ordered reparations.",
