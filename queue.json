@@ -1621,5 +1621,17 @@
   "tier": "yellow",
   "score": 9,
   "found": "2026-12-08T03:05:40.790547+00:00"
+ },
+ {
+  "source": "Courthouse News",
+  "region": "USA",
+  "title": "Washington agrees to provide medication to all state prisoners with opioid addiction",
+  "url": "https://www.courthousenews.com/washington-agrees-to-provide-medication-to-all-state-prisoners-with-opioid-addiction/",
+  "summary": "The class action settlement would commit the state to provide all inmates who require it with access to medication to treat opioid use disorder by 2031.",
+  "date": "2026-12-08T03:37:41+00:00",
+  "image": "",
+  "tier": "yellow",
+  "score": 6,
+  "found": "2026-12-08T04:15:17.530618+00:00"
  }
 ]
