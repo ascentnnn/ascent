@@ -2257,5 +2257,41 @@
   "tier": "yellow",
   "score": 7,
   "found": "2026-12-09T07:55:22.945314+00:00"
+ },
+ {
+  "source": "SCOTUSblog",
+  "region": "USA",
+  "title": "A jurisprudence of constitutional doubt",
+  "url": "https://www.scotusblog.com/2026/12/a-jurisprudence-of-constitutional-doubt/",
+  "summary": "",
+  "date": "2026-12-09T15:00:00+00:00",
+  "image": "https://cdn.sanity.io/images/pito4za5/production/c4b73a7598b5792ff5804c58259ae58af91d43ea-5712x4284.jpg?w=1200&fit=max",
+  "tier": "grey",
+  "score": 5,
+  "found": "2026-12-09T15:48:55.530194+00:00"
+ },
+ {
+  "source": "SCOTUSblog",
+  "region": "USA",
+  "title": "Justices spar over Arizona voting requirements",
+  "url": "https://www.scotusblog.com/2026/12/justices-spar-over-arizona-voting-requirements/",
+  "summary": "",
+  "date": "2026-12-09T14:30:00+00:00",
+  "image": "https://cdn.sanity.io/images/pito4za5/production/61215f1bfff8731229fb342660aa93667f7eb373-1024x683.jpg?w=1200&fit=max",
+  "tier": "yellow",
+  "score": 7,
+  "found": "2026-12-09T15:48:55.530194+00:00"
+ },
+ {
+  "source": "Above the Law",
+  "region": "USA",
+  "title": "Morning Docket: 12.09.26",
+  "url": "https://abovethelaw.com/2026/12/morning-docket-12-09-26/",
+  "summary": "* Mariah Carey's lawyers win $600K of attorney fees in IP case over \"All I Want for Christmas Is You.\" [ ABA Journal ] * Senate advancing nomination of judicial candidates with not qualified rating. [ Bloomberg Law News ] * Tally finds the Trump administration violating court orders in over 1400 immigration cases. [ Lawfare ] * Jury told that Polymarket bets about Maduro operation made by people involved aren't insider trading. [ Law360 ] * * Quinn Emanuel takes on defense of law firm fellowship",
+  "date": "2026-12-09T14:01:00+00:00",
+  "image": "",
+  "tier": "grey",
+  "score": 5,
+  "found": "2026-12-09T15:48:55.530194+00:00"
  }
 ]
