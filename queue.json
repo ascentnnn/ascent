@@ -2293,5 +2293,65 @@
   "tier": "grey",
   "score": 5,
   "found": "2026-12-09T15:48:55.530194+00:00"
+ },
+ {
+  "source": "Courthouse News",
+  "region": "USA",
+  "title": "Justices let internet privacy suit move forward under Blockbuster-era law",
+  "url": "https://www.courthousenews.com/justices-let-internet-privacy-suit-move-forward-under-blockbuster-era-law/",
+  "summary": "The high court found that people streaming a video at home can claim similar privacy protections to customers in a 1980s video store.",
+  "date": "2026-12-09T17:15:02+00:00",
+  "image": "",
+  "tier": "yellow",
+  "score": 7,
+  "found": "2026-12-09T17:39:48.264751+00:00"
+ },
+ {
+  "source": "Courthouse News",
+  "region": "USA",
+  "title": "Meta loses EU fight over mining personal data for targeted ads",
+  "url": "https://www.courthousenews.com/meta-loses-eu-fight-over-mining-personal-data-for-targeted-ads/",
+  "summary": "European watchdogs banded together to stop the tech giant from unfettered monitoring of Facebook and Instagram users' private lives.",
+  "date": "2026-12-09T15:51:28+00:00",
+  "image": "",
+  "tier": "yellow",
+  "score": 8,
+  "found": "2026-12-09T17:39:48.264751+00:00"
+ },
+ {
+  "source": "Above the Law",
+  "region": "USA",
+  "title": "Associate Compensation Scorecard: Keeping Tabs On The Firms That Are Paying Up When It Comes To Raises & Bonuses",
+  "url": "https://abovethelaw.com/2026/06/associate-compensation-scorecard-the-2026-summer-of-salary-increases/",
+  "summary": "We're keeping track of every raise, bonus, and compensation move as law firms make their decisions. The post Associate Compensation Scorecard: Keeping Tabs On The Firms That Are Paying Up When It Comes To Raises & Bonuses appeared first on Above the Law .",
+  "date": "2026-12-09T17:05:17+00:00",
+  "image": "",
+  "tier": "grey",
+  "score": 4,
+  "found": "2026-12-09T17:39:48.264751+00:00"
+ },
+ {
+  "source": "Above the Law",
+  "region": "USA",
+  "title": "Dear Arkansas Supreme Court: There Is Another, Less Painful Way",
+  "url": "https://abovethelaw.com/2026/12/dear-arkansas-supreme-court-there-is-another-less-painful-way/",
+  "summary": "Give them articling credit, not additional victimization. The post Dear Arkansas Supreme Court: There Is Another, Less Painful Way appeared first on Above the Law .",
+  "date": "2026-12-09T16:36:43+00:00",
+  "image": "",
+  "tier": "grey",
+  "score": 5,
+  "found": "2026-12-09T17:39:48.264751+00:00"
+ },
+ {
+  "source": "Above the Law",
+  "region": "USA",
+  "title": "Biglaw Firm Rings In The New Year With Raises And Bigger Checks For Big Billers",
+  "url": "https://abovethelaw.com/2026/12/biglaw-firm-rings-in-the-new-year-with-raises-and-bigger-checks-for-big-billers/",
+  "summary": "Milbank raises, Cravath bonuses, and two chances to boost both bonus checks. The post Biglaw Firm Rings In The New Year With Raises And Bigger Checks For Big Billers appeared first on Above the Law .",
+  "date": "2026-12-09T15:47:02+00:00",
+  "image": "",
+  "tier": "grey",
+  "score": 4,
+  "found": "2026-12-09T17:39:48.264751+00:00"
  }
 ]
