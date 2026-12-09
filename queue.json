@@ -2221,5 +2221,29 @@
   "tier": "yellow",
   "score": 8,
   "found": "2026-12-09T03:23:01.338465+00:00"
+ },
+ {
+  "source": "Courthouse News",
+  "region": "USA",
+  "title": "Baltimore squabbles with DraftKings and FanDuel over jurisdiction on deceptive practices claims",
+  "url": "https://www.courthousenews.com/baltimore-squabbles-with-draftkings-and-fanduel-over-jurisdiction-on-deceptive-practices-claims/",
+  "summary": "Baltimore sued the online sports betting platforms last year, claiming they engage in unfair, abusive or deceptive practices.",
+  "date": "2026-12-09T05:39:43+00:00",
+  "image": "",
+  "tier": "grey",
+  "score": 6,
+  "found": "2026-12-09T05:43:12.234922+00:00"
+ },
+ {
+  "source": "Courthouse News",
+  "region": "USA",
+  "title": "Parks official signals four-year closure of DC national park for golf course construction",
+  "url": "https://www.courthousenews.com/parks-official-signals-four-year-closure-of-dc-national-park-for-golf-course-construction/",
+  "summary": "Despite public backlash, National Park Service Acting Director Jessica Bowron testified that Trump's closure of East Potomac Park to build a tournament-style golf course was not controversial.",
+  "date": "2026-12-09T03:25:23+00:00",
+  "image": "",
+  "tier": "yellow",
+  "score": 6,
+  "found": "2026-12-09T05:43:12.234922+00:00"
  }
 ]
