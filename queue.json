@@ -2113,5 +2113,65 @@
   "tier": "grey",
   "score": 4,
   "found": "2026-12-08T23:07:25.756265+00:00"
+ },
+ {
+  "source": "Courthouse News",
+  "region": "USA",
+  "title": "Trial opens for soldier who won $400,000 betting on Maduro capture",
+  "url": "https://www.courthousenews.com/trial-opens-for-soldier-who-won-400000-betting-on-maduro-capture/",
+  "summary": "Federal prosecutors say a veteran Army solider involved in the top secret January raid and arrest of Nicolas Maduro abused his insider knowledge about the raid to place highly profitable bets on Polymarket.",
+  "date": "2026-12-08T23:37:03+00:00",
+  "image": "",
+  "tier": "yellow",
+  "score": 7,
+  "found": "2026-12-09T00:08:38.369613+00:00"
+ },
+ {
+  "source": "Courthouse News",
+  "region": "USA",
+  "title": "Ninth Circuit holds firm in ruling Noem unlawfully ended Venezuelan migrant protections",
+  "url": "https://www.courthousenews.com/ninth-circuit-holds-firm-in-ruling-noem-unlawfully-ended-venezuelan-migrant-protections/",
+  "summary": "In a case that has ping-ponged between California federal courts and SCOTUS, the appellate court maintains that vacating Venezuela’s TPS designation was unlawful.",
+  "date": "2026-12-08T23:09:58+00:00",
+  "image": "",
+  "tier": "yellow",
+  "score": 6,
+  "found": "2026-12-09T00:08:38.369613+00:00"
+ },
+ {
+  "source": "Above the Law",
+  "region": "USA",
+  "title": "The Wall Street Law Firm That Sent Its Name Partner To The White House",
+  "url": "https://abovethelaw.com/2026/12/the-wall-street-law-firm-that-sent-its-name-partner-to-the-white-house/",
+  "summary": "It was a future president's 'relaunching pad.' The post The Wall Street Law Firm That Sent Its Name Partner To The White House appeared first on Above the Law .",
+  "date": "2026-12-08T23:31:00+00:00",
+  "image": "",
+  "tier": "grey",
+  "score": 4,
+  "found": "2026-12-09T00:08:38.369613+00:00"
+ },
+ {
+  "source": "Above the Law",
+  "region": "USA",
+  "title": "Milbank Responds To Associate Compensation Wars",
+  "url": "https://abovethelaw.com/2026/12/milbank-responds-to-associate-compensation-wars/",
+  "summary": "Of course Milbank did the math. The post Milbank Responds To Associate Compensation Wars appeared first on Above the Law .",
+  "date": "2026-12-08T23:08:36+00:00",
+  "image": "",
+  "tier": "yellow",
+  "score": 6,
+  "found": "2026-12-09T00:08:38.369613+00:00"
+ },
+ {
+  "source": "Above the Law",
+  "region": "USA",
+  "title": "Disrupting The AI ‘Advantage’",
+  "url": "https://abovethelaw.com/2026/12/disrupting-the-ai-advantage/",
+  "summary": "Breaking the link between classroom (mis)use and exam. The post Disrupting The AI ‘Advantage’ appeared first on Above the Law .",
+  "date": "2026-12-08T21:01:00+00:00",
+  "image": "",
+  "tier": "grey",
+  "score": 3,
+  "found": "2026-12-09T00:08:38.369613+00:00"
  }
 ]
