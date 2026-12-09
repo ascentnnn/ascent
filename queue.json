@@ -2173,5 +2173,41 @@
   "tier": "grey",
   "score": 3,
   "found": "2026-12-09T00:08:38.369613+00:00"
+ },
+ {
+  "source": "Courthouse News",
+  "region": "USA",
+  "title": "TV writer’s attorney argues encounters were consensual",
+  "url": "https://www.courthousenews.com/tv-writers-attorney-argues-encounters-were-consensual/",
+  "summary": "Prosecutors say Eric Weinberg lured eight women to his home, promising to tastefully photograph them, and then proceeded to assault them.",
+  "date": "2026-12-09T00:21:19+00:00",
+  "image": "",
+  "tier": "grey",
+  "score": 5,
+  "found": "2026-12-09T01:28:05.385348+00:00"
+ },
+ {
+  "source": "SCOTUSblog",
+  "region": "USA",
+  "title": "Justices debate whether parents’ challenge to gender transition policies for children in shelters may proceed",
+  "url": "https://www.scotusblog.com/2026/12/justices-debate-whether-parents-challenge-to-gender-transition-policies-for-children-in-shelters/",
+  "summary": "",
+  "date": "2026-12-09T00:02:51+00:00",
+  "image": "https://cdn.sanity.io/images/pito4za5/production/0dcbf05519aa9b789b0b047dea55519416e93fcd-1024x683.jpg?w=1200&fit=max",
+  "tier": "yellow",
+  "score": 7,
+  "found": "2026-12-09T01:28:05.385348+00:00"
+ },
+ {
+  "source": "Above the Law",
+  "region": "USA",
+  "title": "Good News, Monopolists: The DOJ’s Antitrust Lawyers Have Been Reassigned To Immigration Cases — See Also",
+  "url": "https://abovethelaw.com/2026/12/good-news-monopolists-the-dojs-antitrust-lawyers-have-been-reassigned-to-immigration-cases-see-also/",
+  "summary": "Biglaw's Fancy Awards Gala Gets A Visit From The Paul, Weiss Chicken: Congress is coming in January, though, and it has subpoenas. Goodbye, DOJ Antitrust Division, You'll Be Missed: Not fired, just reassigned. Same result. The TikTok Settlement Was A 'Major Victory For American Children' : They're getting a Trump Arch. Executives Now Use ChatGPT To Overrule Their Own Lawyers: Fun times in-house! Money, Money, And MORE Money : Elsberg Baker & Maruri bonuses are large and in charge. Big Bonuses Fr",
+  "date": "2026-12-09T00:15:00+00:00",
+  "image": "",
+  "tier": "yellow",
+  "score": 6,
+  "found": "2026-12-09T01:28:05.385348+00:00"
  }
 ]
