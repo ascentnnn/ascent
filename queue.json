@@ -2209,5 +2209,17 @@
   "tier": "yellow",
   "score": 6,
   "found": "2026-12-09T01:28:05.385348+00:00"
+ },
+ {
+  "source": "JURIST",
+  "region": "World",
+  "title": "New York Times sues SpaceX over alleged AI misuse of copyrighted materials",
+  "url": "https://www.jurist.org/news/2026/12/new-york-times-sues-spacex-over-alleged-ai-misuse-of-copyrighted-materials/",
+  "summary": "The New York Times Company (NYT) on Monday filed a lawsuit against SpaceX Super Intelligence LLC (SpaceXSI), a subsidiary of Elon Musk’s SpaceX which was formerly known as xAI. The lawsuit alleges that SpaceXSI illegally copied millions of NYT articles to build and run its Grok chatbot. The federal lawsuit is filed in the US […] The post New York Times sues SpaceX over alleged AI misuse of copyrighted materials appeared first on JURIST - News .",
+  "date": "2026-12-09T02:01:08+00:00",
+  "image": "",
+  "tier": "yellow",
+  "score": 8,
+  "found": "2026-12-09T03:23:01.338465+00:00"
  }
 ]
