@@ -2473,5 +2473,65 @@
   "tier": "grey",
   "score": 5,
   "found": "2026-12-09T20:30:13.847533+00:00"
+ },
+ {
+  "source": "Courthouse News",
+  "region": "USA",
+  "title": "Minnesota Supreme Court lowers bar for workplace whistleblower retaliation claims",
+  "url": "https://www.courthousenews.com/minnesota-supreme-court-lowers-bar-for-proving-workplace-whistleblower-retaliation/",
+  "summary": "The previous framework was established in 1973 and has been controversial among courts and worker advocacy groups for years.",
+  "date": "2026-12-09T20:59:12+00:00",
+  "image": "",
+  "tier": "yellow",
+  "score": 7,
+  "found": "2026-12-09T22:20:48.411332+00:00"
+ },
+ {
+  "source": "Courthouse News",
+  "region": "USA",
+  "title": "Bank robber maintains fight against geofence warrant at Fourth Circuit",
+  "url": "https://www.courthousenews.com/bank-robber-maintains-fight-against-geofence-warrant-at-fourth-circuit/",
+  "summary": "The judges quibbled over whether solving crimes matters more than protecting individual liberties.",
+  "date": "2026-12-09T20:52:15+00:00",
+  "image": "",
+  "tier": "grey",
+  "score": 6,
+  "found": "2026-12-09T22:20:48.411332+00:00"
+ },
+ {
+  "source": "Courthouse News",
+  "region": "USA",
+  "title": "Brazil ramps up Amazon fire response after worst November in 22 years",
+  "url": "https://www.courthousenews.com/brazil-ramps-up-amazon-fire-response-after-worst-november-in-22-years/",
+  "summary": "Brazil’s Supreme Court ordered the federal government to send firefighting reinforcements to two states. A separate order requires officials to report efforts to hold people accountable for deliberately setting fires.",
+  "date": "2026-12-09T20:42:28+00:00",
+  "image": "",
+  "tier": "yellow",
+  "score": 7,
+  "found": "2026-12-09T22:20:48.411332+00:00"
+ },
+ {
+  "source": "Above the Law",
+  "region": "USA",
+  "title": "Kirkland Launches Public Interest Fellowships, *Just* As Congress Starts Digging Into Its Pro Bono Deal With Trump",
+  "url": "https://abovethelaw.com/2026/12/kirkland-launches-public-interest-fellowships-just-as-congress-starts-digging-into-its-pro-bono-deal-with-trump/",
+  "summary": "The firm insists the fellowships are unrelated to its Trump deal. The post Kirkland Launches Public Interest Fellowships, *Just* As Congress Starts Digging Into Its Pro Bono Deal With Trump appeared first on Above the Law .",
+  "date": "2026-12-09T21:06:17+00:00",
+  "image": "",
+  "tier": "yellow",
+  "score": 7,
+  "found": "2026-12-09T22:20:48.411332+00:00"
+ },
+ {
+  "source": "Above the Law",
+  "region": "USA",
+  "title": "Biglaw Firm’s Biggest Billers Are In Line For Up To $178K In Bonuses",
+  "url": "https://abovethelaw.com/2026/12/biglaw-firms-biggest-billers-are-in-line-for-up-to-178k-in-bonuses/",
+  "summary": "And there’s still discretionary money on the table on top of that. Talk about a big bonus! The post Biglaw Firm’s Biggest Billers Are In Line For Up To $178K In Bonuses appeared first on Above the Law .",
+  "date": "2026-12-09T20:33:00+00:00",
+  "image": "",
+  "tier": "grey",
+  "score": 5,
+  "found": "2026-12-09T22:20:48.411332+00:00"
  }
 ]
