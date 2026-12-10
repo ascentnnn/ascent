@@ -3122,5 +3122,113 @@
   "tier": "grey",
   "score": 4,
   "found": "2026-12-10T21:26:25.980406+00:00"
+ },
+ {
+  "source": "Courthouse News",
+  "region": "USA",
+  "title": "Panera customer says he got artificial ingredients. That’s not what he kneaded",
+  "url": "https://www.courthousenews.com/panera-customer-says-he-got-artificial-ingredients-thats-not-what-he-kneaded/",
+  "summary": "A New York man sued Panera Bread after a loaf of bread he purchased turned out to have artificial ingredients despite advertising otherwise.",
+  "date": "2026-12-10T23:04:50+00:00",
+  "image": "",
+  "tier": "grey",
+  "score": 5,
+  "found": "2026-12-10T23:32:04.866597+00:00"
+ },
+ {
+  "source": "Courthouse News",
+  "region": "USA",
+  "title": "California coastal regulators face fight over Trump administration’s oil agenda",
+  "url": "https://www.courthousenews.com/california-coastal-regulators-face-fight-over-trump-administrations-oil-agenda/",
+  "summary": "California could lose federal authority over coastal development after NOAA accused state regulators of obstructing oil and gas projects and recommended sweeping changes to the state’s coastal management program.",
+  "date": "2026-12-10T22:58:20+00:00",
+  "image": "",
+  "tier": "yellow",
+  "score": 6,
+  "found": "2026-12-10T23:32:04.866597+00:00"
+ },
+ {
+  "source": "Courthouse News",
+  "region": "USA",
+  "title": "Junior hockey players ask Ninth Circuit to revive antitrust suit against Canadian Hockey League",
+  "url": "https://www.courthousenews.com/junior-hockey-players-ask-ninth-circuit-to-revive-antitrust-suit-against-canadian-hockey-league/",
+  "summary": "The Canadian Hockey League argues U.S. courts are not the right venue.",
+  "date": "2026-12-10T22:45:06+00:00",
+  "image": "",
+  "tier": "grey",
+  "score": 5,
+  "found": "2026-12-10T23:32:04.866597+00:00"
+ },
+ {
+  "source": "Courthouse News",
+  "region": "USA",
+  "title": "House blocks a bill aiming to overhaul college sports, most likely dooming the Trump-backed effort",
+  "url": "https://www.courthousenews.com/house-blocks-a-bill-aiming-to-overhaul-college-sports-most-likely-dooming-the-trump-backed-effort/",
+  "summary": "Supporters had framed the legislation as the “last best chance” to save college sports.",
+  "date": "2026-12-10T21:58:16+00:00",
+  "image": "",
+  "tier": "yellow",
+  "score": 6,
+  "found": "2026-12-10T23:32:04.866597+00:00"
+ },
+ {
+  "source": "Courthouse News",
+  "region": "USA",
+  "title": "UFC fighters, coach charged in fight-rigging scheme",
+  "url": "https://www.courthousenews.com/ufc-fighters-coach-charged-in-fight-rigging-scheme/",
+  "summary": "Federal prosecutors say six men conspired to throw fights by bribing athletes and cageside judges.",
+  "date": "2026-12-10T21:26:58+00:00",
+  "image": "",
+  "tier": "yellow",
+  "score": 7,
+  "found": "2026-12-10T23:32:04.866597+00:00"
+ },
+ {
+  "source": "SCOTUSblog",
+  "region": "USA",
+  "title": "Trump administration asks justices to overturn or pause lower court ruling allowing protections for Venezuelan nationals",
+  "url": "https://www.scotusblog.com/2026/12/trump-administration-asks-justices-to-overturn-or-pause-lower-court-ruling-allowing-protections-/",
+  "summary": "",
+  "date": "2026-12-10T23:13:43+00:00",
+  "image": "https://cdn.sanity.io/images/pito4za5/production/d4e195c5ab35844052a502c13c38283416db3cd0-1024x683.jpg?w=1200&fit=max",
+  "tier": "yellow",
+  "score": 7,
+  "found": "2026-12-10T23:32:04.866597+00:00"
+ },
+ {
+  "source": "SCOTUSblog",
+  "region": "USA",
+  "title": "Court hears argument stemming from man’s attempt to have Jewish services in his home",
+  "url": "https://www.scotusblog.com/2026/12/court-hears-argument-stemming-from-mans-attempt-to-have-jewish-services-in-his-home/",
+  "summary": "",
+  "date": "2026-12-10T23:06:43+00:00",
+  "image": "https://cdn.sanity.io/images/pito4za5/production/27bb258ee63363ea28dfdc8670d9da46d83175f9-1024x683.jpg?w=1200&fit=max",
+  "tier": "yellow",
+  "score": 7,
+  "found": "2026-12-10T23:32:04.866597+00:00"
+ },
+ {
+  "source": "Above the Law",
+  "region": "USA",
+  "title": "He Left His Biglaw Practice To Grill A Defiant Colonel On Live TV",
+  "url": "https://abovethelaw.com/2026/12/he-left-his-biglaw-practice-to-grill-a-defiant-colonel-on-live-tv/",
+  "summary": "The Paul, Weiss litigator behind two of America's most riveting investigations. The post He Left His Biglaw Practice To Grill A Defiant Colonel On Live TV appeared first on Above the Law .",
+  "date": "2026-12-10T23:02:00+00:00",
+  "image": "",
+  "tier": "grey",
+  "score": 3,
+  "found": "2026-12-10T23:32:04.866597+00:00"
+ },
+ {
+  "source": "Above the Law",
+  "region": "USA",
+  "title": "Study Estimates 2% Of Federal Court Opinions Are Written With The Assistance Of AI",
+  "url": "https://www.lawnext.com/2026/12/study-estimates-2-of-federal-court-opinions-are-written-with-the-assistance-of-ai.html",
+  "summary": "The study relied on Pangram, a commercial AI-writing detector, and the authors say Pangram’s results do not definitively prove that a judge used AI in opinion-writing. The post Study Estimates 2% Of Federal Court Opinions Are Written With The Assistance Of AI appeared first on Above the Law .",
+  "date": "2026-12-10T21:31:00+00:00",
+  "image": "",
+  "tier": "yellow",
+  "score": 7,
+  "found": "2026-12-10T23:32:04.866597+00:00"
  }
 ]
