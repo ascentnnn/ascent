@@ -2786,5 +2786,65 @@
   "tier": "grey",
   "score": 4,
   "found": "2026-12-10T13:55:23.590755+00:00"
+ },
+ {
+  "source": "Courthouse News",
+  "region": "USA",
+  "title": "NY judge rules Luigi Mangione’s state murder case isn’t double jeopardy",
+  "url": "https://www.courthousenews.com/ny-judge-rules-luigi-mangiones-state-murder-case-isnt-double-jeopardy/",
+  "summary": "Mangione had argued he couldn’t face a state trial after pleading guilty to federal crimes.",
+  "date": "2026-12-10T14:43:21+00:00",
+  "image": "",
+  "tier": "yellow",
+  "score": 8,
+  "found": "2026-12-10T15:53:58.671897+00:00"
+ },
+ {
+  "source": "SCOTUSblog",
+  "region": "USA",
+  "title": "Guiding the lower courts?",
+  "url": "https://www.scotusblog.com/2026/12/guiding-the-lower-courts/",
+  "summary": "",
+  "date": "2026-12-10T15:00:00+00:00",
+  "image": "https://cdn.sanity.io/images/pito4za5/production/7ae75637b8527a75159ebb66357d674568a37229-1600x1066.jpg?w=1200&fit=max",
+  "tier": "grey",
+  "score": 5,
+  "found": "2026-12-10T15:53:58.671897+00:00"
+ },
+ {
+  "source": "SCOTUSblog",
+  "region": "USA",
+  "title": "Forecasting the Supreme Court’s AR-15 decision: Five votes, but for what?",
+  "url": "https://www.scotusblog.com/2026/12/forecasting-the-supreme-courts-ar-15-decision-five-votes-but-for-what/",
+  "summary": "",
+  "date": "2026-12-10T14:30:00+00:00",
+  "image": "https://cdn.sanity.io/images/pito4za5/production/cca687c1a583f3df6d38edf9a946bd478ed60b7f-500x281.jpg?w=1200&fit=max",
+  "tier": "yellow",
+  "score": 7,
+  "found": "2026-12-10T15:53:58.671897+00:00"
+ },
+ {
+  "source": "SCOTUSblog",
+  "region": "USA",
+  "title": "Justices hear third-country deportation case",
+  "url": "https://www.scotusblog.com/2026/12/justices-hear-third-country-deportation-case/",
+  "summary": "Plus, the court decided a data privacy case.",
+  "date": "2026-12-10T14:00:00+00:00",
+  "image": "https://cdn.sanity.io/images/pito4za5/production/d9859e7706474213efb48f53e5f281d6f579f544-2560x1708.jpg?w=1200&fit=max",
+  "tier": "yellow",
+  "score": 8,
+  "found": "2026-12-10T15:53:58.671897+00:00"
+ },
+ {
+  "source": "Above the Law",
+  "region": "USA",
+  "title": "Top 50 Biglaw Firm Is Back With Bonuses On Top Of Bonuses, Up To $233K!",
+  "url": "https://abovethelaw.com/2026/12/top-50-biglaw-firm-is-back-with-bonuses-on-top-of-bonuses-up-to-233k/",
+  "summary": "The firm is matching Milbank on salaries and Cravath on bonuses, with two more ways for associates to cash in. The post Top 50 Biglaw Firm Is Back With Bonuses On Top Of Bonuses, Up To $233K! appeared first on Above the Law .",
+  "date": "2026-12-10T15:36:24+00:00",
+  "image": "",
+  "tier": "grey",
+  "score": 5,
+  "found": "2026-12-10T15:53:58.671897+00:00"
  }
 ]
