@@ -57,17 +57,6 @@
  {
   "source": "JURIST",
   "region": "World",
-  "title": "India’s landmark Women’s Reservation Bill receives presidential assent",
-  "url": "https://www.jurist.org/news/2026/12/indias-landmark-womens-reservation-bill-receives-presidential-assent/",
-  "summary": "",
-  "date": null,
-  "tier": "yellow",
-  "score": 8,
-  "found": "2026-12-06T11:44:41.042317+00:00"
- },
- {
-  "source": "JURIST",
-  "region": "World",
   "title": "Between legal guarantees and persistent barriers: commemorating the International Day of Persons with Disabilities",
   "url": "https://www.jurist.org/news/2026/12/between-legal-guarantees-and-persistent-barriers-commemorating-the-international-day-of-persons-with-disabilities/",
   "summary": "",
@@ -2773,5 +2762,17 @@
   "tier": "grey",
   "score": 5,
   "found": "2026-12-10T08:02:20.718780+00:00"
+ },
+ {
+  "source": "The Guardian",
+  "region": "World",
+  "title": "Foreign prison officers in England and Wales to keep jobs as government steps in",
+  "url": "https://www.theguardian.com/society/2026/dec/10/overseas-prison-officers-england-wales-keep-jobs",
+  "summary": "Source confirms immigration paperwork will be issued to hundreds of foreign prison staff by 31 December deadline UK politics live – latest updates Hundreds of prison officers from overseas in England and Wales hoping to find out of they will be given permission to continue working beyond the end of this month are to be told that the government will step in to help. The Prison Officers’ Association (POA) has been inundated with requests for help from foreign staff waiting to receive the necessary",
+  "date": "2026-12-10T09:59:02+00:00",
+  "image": "https://i.guim.co.uk/img/media/597b0c471f88401abced95003a2517cbbffb9ddb/186_78_1818_1455/master/1818.jpg?width=140&quality=85&auto=format&fit=max&s=5027f12747a021e3f0c0bf6a141acefd",
+  "tier": "yellow",
+  "score": 6,
+  "found": "2026-12-10T10:12:19.031631+00:00"
  }
 ]
