@@ -1,6 +1,16 @@
 /* Generated automatically by automation/update_news.py — do not edit by hand */
 window.ASCENT_NEWS = [
   {
+    "id": "2026-12-10-education-department-ends-aba-s-federal-recognition-as-law-school-accr",
+    "title": "Education Department ends ABA's federal recognition as law school accreditor",
+    "dek": "Citing a lack of independence, the US Department of Education has withdrawn the ABA's 74-year status as the federally recognized accreditor of law schools.",
+    "date_label": "10 December 2026",
+    "source": "The Guardian",
+    "cover": "images/news.jpg",
+    "image": "https://i.guim.co.uk/img/media/ad467c01c3ed547490240809f2d1961cd6865521/197_0_5600_4480/master/5600.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=d64b1554a7169bab12524fd20a70822b",
+    "tier": "red"
+  },
+  {
     "id": "2026-12-08-nigeria-enacts-law-allowing-its-states-to-establish-their-own-police-f",
     "title": "Nigeria enacts law allowing its states to establish their own police forces",
     "dek": "President Bola Tinubu has signed a Police Act letting Nigeria's 36 states create and control police forces, ending sole reliance on federal policing.",

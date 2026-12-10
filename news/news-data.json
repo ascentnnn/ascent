@@ -1,5 +1,24 @@
 [
   {
+    "id": "2026-12-10-education-department-ends-aba-s-federal-recognition-as-law-school-accr",
+    "title": "Education Department ends ABA's federal recognition as law school accreditor",
+    "dek": "Citing a lack of independence, the US Department of Education has withdrawn the ABA's 74-year status as the federally recognized accreditor of law schools.",
+    "paragraphs": [
+      "The US Department of Education has withdrawn its recognition of the American Bar Association as the official accreditor of American law schools, ending a role the organization had held for 74 years. In a letter to the ABA, Under Secretary of Education Nicholas Kent said the designation was terminated with immediate effect, after the department concluded that the association's accreditation arm lacked sufficient independence. Kent also pointed to what he described as long-documented failures to follow federal law and department regulations.",
+      "The decision does not prevent law schools from continuing to hold ABA accreditation. Its practical weight lies in federal student aid: because eligibility depends on accreditation by a federally recognized body, several schools may now need to find other accreditors so that their students can keep receiving that support. Supporters of the ABA have warned that removing its federal standing could leave the country with an uneven, state-by-state set of rules for admitting lawyers to practice.",
+      "The move follows close to two years of mounting tension between the association and the administration. An executive order signed in April 2025 directed Education Secretary Linda McMahon to consider suspending or ending the ABA's accreditor role, citing its diversity, equity and inclusion requirements. Those rules, which asked accredited schools to show a commitment to diversity in recruitment, admissions and student programming, were repealed by the ABA in September. The association has also sued the administration over executive orders aimed at law firms.",
+      "For students and those advising them, the immediate questions concern financial aid and, over time, how bar admission standards may evolve. The ABA's legal education council may appeal the decision to McMahon."
+    ],
+    "date": "2026-12-10T01:58:40.777147+00:00",
+    "date_label": "10 December 2026",
+    "source": "The Guardian",
+    "source_url": "https://www.theguardian.com/us-news/2026/dec/09/trump-administration-american-bar-association-law-school-accreditor",
+    "tier": "red",
+    "image": "https://i.guim.co.uk/img/media/ad467c01c3ed547490240809f2d1961cd6865521/197_0_5600_4480/master/5600.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=d64b1554a7169bab12524fd20a70822b",
+    "image_checked": true,
+    "cover": "images/news.jpg"
+  },
+  {
     "id": "2026-12-08-nigeria-enacts-law-allowing-its-states-to-establish-their-own-police-f",
     "title": "Nigeria enacts law allowing its states to establish their own police forces",
     "dek": "President Bola Tinubu has signed a Police Act letting Nigeria's 36 states create and control police forces, ending sole reliance on federal policing.",
