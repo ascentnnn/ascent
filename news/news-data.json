@@ -1,5 +1,24 @@
 [
   {
+    "id": "2026-12-10-india-enacts-amendment-expanding-legislatures-and-reserving-a-third-of",
+    "title": "India enacts amendment expanding legislatures and reserving a third of seats for women",
+    "dek": "After clearing both houses of Parliament, a constitutional amendment enlarging the Lok Sabha and reserving seats for women has received presidential assent.",
+    "paragraphs": [
+      "India has enacted a constitutional amendment that enlarges its legislatures and sets aside one-third of seats for women. The Constitution (One Hundred and Thirty-Second Amendment) Bill, 2026 cleared the Lok Sabha on Tuesday by 363 votes to 166, meeting the two-thirds threshold needed to amend the Constitution. It then passed the Rajya Sabha and received presidential assent, becoming law. The measure raises the maximum size of the Lok Sabha from 543 to 850 seats, and the expansion and reservation also apply to state and union territory assemblies.",
+      "The change addresses a long-standing gap between formal and practical equality. Articles 14 and 15 of the Constitution secure equality before the law and bar discrimination on grounds including sex, while Article 16 guarantees equal opportunity in public employment. Women have held the vote since independence, yet they made up only 4% of the first Lok Sabha in 1952 and 13.8% as recently as December 2025.",
+      "Earlier efforts show how gradual this reform has been. The 73rd and 74th Amendments of 1992 introduced reservations for women in rural and urban local bodies. A 2008 bill to reserve parliamentary and state assembly seats passed the Rajya Sabha in 2010 but lapsed without Lok Sabha approval. In September 2023, the 106th Amendment Act recognised a one-third reservation, but its operation was tied to a future census and a subsequent delimitation exercise, so no seats were immediately reserved. The 2026 amendment was intended to alter that arrangement.",
+      "For lawyers and students, the episode is a useful study in how constitutional guarantees are given practical effect, and in the role of special majorities and sequencing conditions in amendment design. Attention will now turn to how the expanded seats and reservations are put into operation."
+    ],
+    "date": "2026-12-10T10:12:19.031631+00:00",
+    "date_label": "10 December 2026",
+    "source": "JURIST",
+    "source_url": "https://www.jurist.org/news/2026/12/indias-landmark-womens-reservation-bill-receives-presidential-assent/",
+    "tier": "yellow",
+    "image": "https://www.jurist.org/news/wp-content/uploads/sites/4/2026/12/View_of_Lok_Sabha_chamber_in_the_New_Parliament_building_New_Delhi.jpg",
+    "image_checked": true,
+    "cover": "images/news.jpg"
+  },
+  {
     "id": "2026-12-10-education-department-ends-aba-s-federal-recognition-as-law-school-accr",
     "title": "Education Department ends ABA's federal recognition as law school accreditor",
     "dek": "Citing a lack of independence, the US Department of Education has withdrawn the ABA's 74-year status as the federally recognized accreditor of law schools.",

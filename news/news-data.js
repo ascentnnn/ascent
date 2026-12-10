@@ -1,6 +1,16 @@
 /* Generated automatically by automation/update_news.py — do not edit by hand */
 window.ASCENT_NEWS = [
   {
+    "id": "2026-12-10-india-enacts-amendment-expanding-legislatures-and-reserving-a-third-of",
+    "title": "India enacts amendment expanding legislatures and reserving a third of seats for women",
+    "dek": "After clearing both houses of Parliament, a constitutional amendment enlarging the Lok Sabha and reserving seats for women has received presidential assent.",
+    "date_label": "10 December 2026",
+    "source": "JURIST",
+    "cover": "images/news.jpg",
+    "image": "https://www.jurist.org/news/wp-content/uploads/sites/4/2026/12/View_of_Lok_Sabha_chamber_in_the_New_Parliament_building_New_Delhi.jpg",
+    "tier": "yellow"
+  },
+  {
     "id": "2026-12-10-education-department-ends-aba-s-federal-recognition-as-law-school-accr",
     "title": "Education Department ends ABA's federal recognition as law school accreditor",
     "dek": "Citing a lack of independence, the US Department of Education has withdrawn the ABA's 74-year status as the federally recognized accreditor of law schools.",
