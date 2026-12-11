@@ -3662,5 +3662,101 @@
   "tier": "grey",
   "score": 3,
   "found": "2026-12-11T21:17:55.234730+00:00"
+ },
+ {
+  "source": "Courthouse News",
+  "region": "USA",
+  "title": "Rio de Janeiro City Council approves nightly fee for tourists",
+  "url": "https://www.courthousenews.com/rio-de-janeiro-city-council-approves-nightly-fee-for-tourists/",
+  "summary": "Mayor Eduardo Cavaliere says he’ll sign the bill, which would make Rio the first Brazilian state capital to impose a nightly tourist fee.",
+  "date": "2026-12-11T22:48:54+00:00",
+  "image": "",
+  "tier": "yellow",
+  "score": 5,
+  "found": "2026-12-11T23:17:47.970667+00:00"
+ },
+ {
+  "source": "Courthouse News",
+  "region": "USA",
+  "title": "Judge considers lawyer responsibility in false rape claims against Jay-Z",
+  "url": "https://www.courthousenews.com/judge-considers-lawyer-responsibility-in-false-rape-claims-against-jay-z/",
+  "summary": "The rapper is pursuing a malicious defamation suit against lawyer Tony Buzbee after his client admitted she fabricated sexual assault claims.",
+  "date": "2026-12-11T22:09:05+00:00",
+  "image": "",
+  "tier": "yellow",
+  "score": 7,
+  "found": "2026-12-11T23:17:47.970667+00:00"
+ },
+ {
+  "source": "Courthouse News",
+  "region": "USA",
+  "title": "Supreme Court keeps protected status for Venezuelan migrants on ice",
+  "url": "https://www.courthousenews.com/supreme-court-keeps-protected-status-for-venezuelan-migrants-on-ice/",
+  "summary": "Justice Elena Kagan agreed to delay the implementation of a lower court order reviving temporary protected status for Venezuelan migrants until the high court could weigh in.",
+  "date": "2026-12-11T21:55:26+00:00",
+  "image": "",
+  "tier": "yellow",
+  "score": 7,
+  "found": "2026-12-11T23:17:47.970667+00:00"
+ },
+ {
+  "source": "Courthouse News",
+  "region": "USA",
+  "title": "US and Mexico team up to revive Colorado River basin",
+  "url": "https://www.courthousenews.com/us-and-mexico-team-up-to-revive-colorado-river-basin/",
+  "summary": "The two countries will take cuts in water allocation to support conservation of the Colorado River, which no longer reaches the Sea of Cortez with regularity.",
+  "date": "2026-12-11T21:20:55+00:00",
+  "image": "",
+  "tier": "grey",
+  "score": 5,
+  "found": "2026-12-11T23:17:47.970667+00:00"
+ },
+ {
+  "source": "SCOTUSblog",
+  "region": "USA",
+  "title": "Court agrees to hear cases on governmental power in horseracing and disputes over Trump’s appointments of acting U.S. attorneys",
+  "url": "https://www.scotusblog.com/2026/12/court-agrees-to-hear-cases-on-governmental-power-in-horseracing-and-disputes-over-trumps-appoint/",
+  "summary": "",
+  "date": "2026-12-11T22:48:54+00:00",
+  "image": "https://cdn.sanity.io/images/pito4za5/production/0e7af2f955e4269b149fbabc9a09075f4fbbf989-1024x683.jpg?w=1200&fit=max",
+  "tier": "yellow",
+  "score": 8,
+  "found": "2026-12-11T23:17:47.970667+00:00"
+ },
+ {
+  "source": "Above the Law",
+  "region": "USA",
+  "title": "The Courtroom Is Our Stage",
+  "url": "https://abovethelaw.com/2026/12/the-courtroom-is-our-stage/",
+  "summary": "How many times do lawyers actually read a room? The post The Courtroom Is Our Stage appeared first on Above the Law .",
+  "date": "2026-12-11T23:01:00+00:00",
+  "image": "",
+  "tier": "grey",
+  "score": 3,
+  "found": "2026-12-11T23:17:47.970667+00:00"
+ },
+ {
+  "source": "Above the Law",
+  "region": "USA",
+  "title": "Clients Sometimes Use AI To Their Detriment",
+  "url": "https://abovethelaw.com/2026/12/clients-sometimes-use-ai-to-their-detriment/",
+  "summary": "One of the more difficult parts of these situations is explaining to clients why the work they performed using AI might not be particularly helpful. The post Clients Sometimes Use AI To Their Detriment appeared first on Above the Law .",
+  "date": "2026-12-11T22:35:00+00:00",
+  "image": "",
+  "tier": "grey",
+  "score": 5,
+  "found": "2026-12-11T23:17:47.970667+00:00"
+ },
+ {
+  "source": "Above the Law",
+  "region": "USA",
+  "title": "AI May Save Time, But What Does That Mean For A Law Firm And Its Clients?",
+  "url": "https://abovethelaw.com/2026/12/ai-may-save-time-but-what-does-that-mean-for-a-law-firm-and-its-clients/",
+  "summary": "The challenge is how firms will show clients the true value of that efficiency. The post AI May Save Time, But What Does That Mean For A Law Firm And Its Clients? appeared first on Above the Law .",
+  "date": "2026-12-11T21:34:00+00:00",
+  "image": "",
+  "tier": "grey",
+  "score": 4,
+  "found": "2026-12-11T23:17:47.970667+00:00"
  }
 ]
