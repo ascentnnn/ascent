@@ -3266,5 +3266,29 @@
   "tier": "yellow",
   "score": 7,
   "found": "2026-12-11T01:46:46.457366+00:00"
+ },
+ {
+  "source": "Courthouse News",
+  "region": "USA",
+  "title": "Virginia argues to keep former criminal offender from returning to mental health counseling",
+  "url": "https://www.courthousenews.com/virginia-argues-to-keep-former-criminal-offender-from-returning-to-mental-health-counseling/",
+  "summary": "Melissa Brown worked in substance abuse counseling for years, until she was fired under a Virginia law preventing people with prior convictions from providing direct care.",
+  "date": "2026-12-11T03:22:23+00:00",
+  "image": "",
+  "tier": "yellow",
+  "score": 6,
+  "found": "2026-12-11T03:46:45.713827+00:00"
+ },
+ {
+  "source": "Courthouse News",
+  "region": "USA",
+  "title": "Chesapeake Bay fishers attempt to reel in striped bass regulations at DC Circuit",
+  "url": "https://www.courthousenews.com/chesapeake-bay-fishers-attempt-to-reel-in-striped-bass-regulations-at-dc-circuit/",
+  "summary": "Charter boat associations throughout the Chesapeake Bay region said they're losing business due to regulations placed on their customers by both the Atlantic States Marine Fisheries Commission and the state of Maryland.",
+  "date": "2026-12-11T03:02:59+00:00",
+  "image": "",
+  "tier": "yellow",
+  "score": 5,
+  "found": "2026-12-11T03:46:45.713827+00:00"
  }
 ]
