@@ -3230,5 +3230,41 @@
   "tier": "yellow",
   "score": 7,
   "found": "2026-12-10T23:32:04.866597+00:00"
+ },
+ {
+  "source": "JURIST",
+  "region": "World",
+  "title": "New York court rejects Luigi Mangione double jeopardy bid in UnitedHealthcare CEO killing",
+  "url": "https://www.jurist.org/news/2026/12/new-york-court-rejects-luigi-mangione-double-jeopardy-bid-in-unitedhealthcare-ceo-killing/",
+  "summary": "Acting Justice Gregory Carro of the New York Supreme Court denied a double jeopardy motion from Luigi Mangione on Thursday, clearing the way for a state murder and weapons trial in the December 2024 killing of UnitedHealthcare CEO Brian Thompson. The ruling confirms that Mangione now faces concurrent prosecutions on both federal and state charges […] The post New York court rejects Luigi Mangione double jeopardy bid in UnitedHealthcare CEO killing appeared first on JURIST - News .",
+  "date": "2026-12-11T01:08:31+00:00",
+  "image": "",
+  "tier": "yellow",
+  "score": 8,
+  "found": "2026-12-11T01:46:46.457366+00:00"
+ },
+ {
+  "source": "Courthouse News",
+  "region": "USA",
+  "title": "Detainee who ripped out own eyeballs cannot sue Florida jail staff",
+  "url": "https://www.courthousenews.com/detainee-who-ripped-out-own-eyeballs-cannot-sue-florida-jail-staff/",
+  "summary": "Daniel Bennett argued to the 11th Circuit that his mental health needs were deliberately ignored.",
+  "date": "2026-12-11T00:36:56+00:00",
+  "image": "",
+  "tier": "yellow",
+  "score": 6,
+  "found": "2026-12-11T01:46:46.457366+00:00"
+ },
+ {
+  "source": "Courthouse News",
+  "region": "USA",
+  "title": "Enough is enough: DHS tells SCOTUS to end challenge to protected status for Venezuelan migrants",
+  "url": "https://www.courthousenews.com/enough-is-enough-dhs-tells-scotus-to-end-challenge-to-protected-status-for-venezuelan-migrants/",
+  "summary": "The government said that additional briefing on the end of Venezuelan migrants’ temporary protected status would be “a waste of time,” urging the justices to throw out a lower court ruling finding the termination unlawful.",
+  "date": "2026-12-10T23:42:23+00:00",
+  "image": "",
+  "tier": "yellow",
+  "score": 7,
+  "found": "2026-12-11T01:46:46.457366+00:00"
  }
 ]
