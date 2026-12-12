@@ -1,5 +1,25 @@
 [
   {
+    "id": "2026-12-12-supreme-court-to-hear-argument-on-third-country-deportation-policy",
+    "title": "Supreme Court to hear argument on third-country deportation policy",
+    "dek": "The justices will consider whether lower courts could review, and set aside, DHS guidance on removing immigrants to countries not named in their orders.",
+    "paragraphs": [
+      "The Supreme Court is scheduled to hear oral argument on Wednesday, December 9, in Department of Homeland Security v. D.V.D., a dispute over the federal government's practice of deporting noncitizens to countries other than those listed in their removal orders. The case grew out of a January 2025 executive order and subsequent DHS guidance. Under that guidance, a person may be sent to such a country after a notice period of as little as 24 hours, with a screening for torture risk only if the person voices fear, unless the receiving country has given assurances against torture.",
+      "A federal district judge in Massachusetts, Brian Murphy, ultimately struck down the policy in a final judgment, and the 1st Circuit largely affirmed. The Supreme Court has twice paused Murphy's rulings at the government's request, most recently on September 29, allowing removals to continue while it hears the merits. The three Democratic appointees dissented from both pauses.",
+      "The government's lead arguments are jurisdictional. It contends that federal immigration statutes strip district courts of power to hear claims arising from the execution of removal orders, channel such questions into review of final removal orders, and bar classwide injunctions against the removal provisions. The immigrants respond that they challenge the policy itself, not any individual removal decision, that their claims arise only after removal proceedings end, and that declaratory relief and vacatur differ from an injunction.",
+      "On the merits, the parties disagree over whether the guidance satisfies statutory protections against removal to places where torture or persecution is likely, and whether brief notice and a rapid interview meet the demands of due process.",
+      "For practitioners and students, the case offers a close study of jurisdiction-stripping provisions in immigration law and of the boundary between injunctions, declaratory judgments and vacatur of agency action. The Court's answers may shape how far lower courts can review executive immigration policies on a classwide basis."
+    ],
+    "date": "2026-12-12T09:31:10.112829+00:00",
+    "date_label": "12 December 2026",
+    "source": "SCOTUSblog",
+    "source_url": "https://www.scotusblog.com/2026/12/justices-to-hear-challenge-to-trump-administrations-deportation-of-immigrants-to-third-party-cou/",
+    "tier": "yellow",
+    "image": "https://cdn.sanity.io/images/pito4za5/production/61215f1bfff8731229fb342660aa93667f7eb373-1024x683.jpg?rect=0,75,1024,535&w=1200&h=627&fit=crop",
+    "image_checked": true,
+    "cover": "images/news.jpg"
+  },
+  {
     "id": "2026-12-10-india-enacts-amendment-expanding-legislatures-and-reserving-a-third-of",
     "title": "India enacts amendment expanding legislatures and reserving a third of seats for women",
     "dek": "After clearing both houses of Parliament, a constitutional amendment enlarging the Lok Sabha and reserving seats for women has received presidential assent.",

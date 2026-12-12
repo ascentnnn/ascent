@@ -1,6 +1,16 @@
 /* Generated automatically by automation/update_news.py — do not edit by hand */
 window.ASCENT_NEWS = [
   {
+    "id": "2026-12-12-supreme-court-to-hear-argument-on-third-country-deportation-policy",
+    "title": "Supreme Court to hear argument on third-country deportation policy",
+    "dek": "The justices will consider whether lower courts could review, and set aside, DHS guidance on removing immigrants to countries not named in their orders.",
+    "date_label": "12 December 2026",
+    "source": "SCOTUSblog",
+    "cover": "images/news.jpg",
+    "image": "https://cdn.sanity.io/images/pito4za5/production/61215f1bfff8731229fb342660aa93667f7eb373-1024x683.jpg?rect=0,75,1024,535&w=1200&h=627&fit=crop",
+    "tier": "yellow"
+  },
+  {
     "id": "2026-12-10-india-enacts-amendment-expanding-legislatures-and-reserving-a-third-of",
     "title": "India enacts amendment expanding legislatures and reserving a third of seats for women",
     "dek": "After clearing both houses of Parliament, a constitutional amendment enlarging the Lok Sabha and reserving seats for women has received presidential assent.",
