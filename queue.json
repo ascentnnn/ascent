@@ -3866,5 +3866,17 @@
   "tier": "grey",
   "score": 4,
   "found": "2026-12-12T01:44:28.107511+00:00"
+ },
+ {
+  "source": "Courthouse News",
+  "region": "USA",
+  "title": "Feds can challenge California’s tailpipe limits, but not expired EV sales targets",
+  "url": "https://www.courthousenews.com/feds-can-challenge-californias-tailpipe-limits-but-not-expired-ev-sales-targets/",
+  "summary": "A California electric vehicle sale rule ended in 2025 with all automakers meeting targets, so a federal judge found the government's opposition to it moot.",
+  "date": "2026-12-12T01:50:43+00:00",
+  "image": "",
+  "tier": "yellow",
+  "score": 6,
+  "found": "2026-12-12T03:34:58.612362+00:00"
  }
 ]
