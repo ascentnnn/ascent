@@ -3878,5 +3878,29 @@
   "tier": "yellow",
   "score": 6,
   "found": "2026-12-12T03:34:58.612362+00:00"
+ },
+ {
+  "source": "JURIST",
+  "region": "World",
+  "title": "US Department of Education terminates ABA’s federal accreditation status",
+  "url": "https://www.jurist.org/news/2026/12/us-department-of-education-terminates-abas-federal-accreditation-status/",
+  "summary": "The U.S. Department of Education on Wednesday announced the termination of the American Bar Association (ABA) Council of the Section of Legal Education and Admissions to the Bar’s status as a federally recognized accreditor of American law schools. The Department concluded that the Council repeatedly failed to comply with federal accreditation requirements, such as maintaining […] The post US Department of Education terminates ABA’s federal accreditation status appeared first on JURIST - News .",
+  "date": "2026-12-10T23:00:23+00:00",
+  "image": "",
+  "tier": "yellow",
+  "score": 8,
+  "found": "2026-12-12T07:42:21.869174+00:00"
+ },
+ {
+  "source": "The Guardian",
+  "region": "World",
+  "title": "Teacher who depicted Sunak and Braverman as coconuts cleared of misconduct",
+  "url": "https://www.theguardian.com/education/2026/dec/12/teacher-depicted-rishi-sunak-suella-braverman-coconuts-cleared-misconduct",
+  "summary": "Exclusive: Marieha Hussain, who held up placard at pro-Palestine rally, describes proceedings against her as cruel A teacher who depicted Rishi Sunak and Suella Braverman as coconuts on a placard at a pro-Palestine demonstration has been cleared of misconduct by the teaching regulator. Marieha Hussain was referred to the regulator after she carried the sign featuring the depictions of the then prime minister and home secretary at a pro-Palestine rally on 11 November 2023. Continue reading...",
+  "date": "2026-12-12T07:00:28+00:00",
+  "image": "https://i.guim.co.uk/img/media/de95b4e30e44eebe789ed249040c54f6ccde4a27/1326_485_3182_2546/master/3182.jpg?width=140&quality=85&auto=format&fit=max&s=a3b47eb2c73d6e382d51bf0a3558da99",
+  "tier": "grey",
+  "score": 5,
+  "found": "2026-12-12T07:42:21.869174+00:00"
  }
 ]
