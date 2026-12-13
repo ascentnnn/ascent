@@ -1,5 +1,24 @@
 [
   {
+    "id": "2026-12-13-supreme-court-leaves-maine-school-vaccine-requirement-in-place-for-now",
+    "title": "Supreme Court leaves Maine school vaccine requirement in place for now",
+    "dek": "The justices refused emergency relief to a father with religious objections, keeping lower-court rulings intact while the challenge proceeds.",
+    "paragraphs": [
+      "The Supreme Court has denied an emergency request that would have let a Maine eighth grader attend school without meeting the state's vaccination rules. The student's father objects to vaccines on religious grounds. In a short unsigned order issued on Thursday, December 3, 2026, the justices left undisturbed the lower-court decisions that declined to require the school district to enroll the boy while the case continues. Justices Samuel Alito and Neil Gorsuch noted, without giving reasons, that they would have granted relief to the father, James Childs, though not to the nonprofit We the Patriots, which joined the challenge on behalf of its members.",
+      "Maine requires children in both public and private schools to be immunized against nine infectious diseases, among them measles, mumps and rubella. The state once allowed religious and philosophical exemptions, but lawmakers repealed them in 2019, with the change taking effect in 2021. Childs's son had received his earlier vaccinations, but his father now objects, citing a belief that vaccines are tested using cell lines derived from aborted fetuses. The local superintendent told the family the boy could not enroll for the 2026-27 school year unless his shots were current.",
+      "A federal district judge denied preliminary relief, and a divided panel of the 1st Circuit affirmed on November 3. Before the Supreme Court, the challengers relied on the court's recent decisions to argue that the requirement burdens parents' authority over their children's religious upbringing and withholds a public benefit because of their faith. Maine countered that those precedents did not displace the long-standing view that religious liberty does not extend to exposing a child or the community to contagious disease.",
+      "For lawyers and students, the order is a reminder that emergency relief remains difficult to obtain and that a denial says little about the ultimate merits. The underlying litigation will now continue in the lower courts."
+    ],
+    "date": "2026-12-13T11:29:41.594691+00:00",
+    "date_label": "13 December 2026",
+    "source": "SCOTUSblog",
+    "source_url": "https://www.scotusblog.com/2026/12/court-declines-to-block-enforcement-of-school-vaccine-requirement/",
+    "tier": "grey",
+    "image": "https://cdn.sanity.io/images/pito4za5/production/e0daf2ebb17a3cb2a4433191a9c81b91ca8d5cfd-5712x4284.jpg?rect=0,650,5712,2985&w=1200&h=627&fit=crop",
+    "image_checked": true,
+    "cover": "images/news.jpg"
+  },
+  {
     "id": "2026-12-12-supreme-court-to-hear-argument-on-third-country-deportation-policy",
     "title": "Supreme Court to hear argument on third-country deportation policy",
     "dek": "The justices will consider whether lower courts could review, and set aside, DHS guidance on removing immigrants to countries not named in their orders.",
