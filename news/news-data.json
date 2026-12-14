@@ -1,5 +1,24 @@
 [
   {
+    "id": "2026-12-14-germany-objects-to-icj-s-broadened-duty-to-prevent-genocide-after-myan",
+    "title": "Germany objects to ICJ's broadened duty to prevent genocide after Myanmar ruling",
+    "dek": "Berlin says the court's Myanmar judgment unfairly changed the rules mid-case, undermining its defence against Nicaragua's claim over arms sales to Israel.",
+    "paragraphs": [
+      "Germany has formally criticised the International Court of Justice, contending that the court's recent judgment against Myanmar has damaged its own defence in a separate case concerning arms exports to Israel. In written pleadings filed this month, including a submission dated 7 December, Berlin argued that the court had shifted its approach without warning and left much of Germany's earlier argument without purpose.",
+      "The dispute turns on the scope of the obligation to prevent genocide under the genocide convention. In its 19 November judgment, the court found that Myanmar had committed genocide against the Rohingya and failed to prevent it. It also clarified that a state may breach its duty of prevention even where no genocide is ultimately established, and that the duty does not depend on a prior judicial finding that genocide occurred. Germany describes this as a sharp break from earlier case law, which it says tied a breach of prevention to proof that genocide had actually taken place.",
+      "The point matters because of the case Nicaragua brought against Germany in 2024 over its arms sales to Israel. At hearings in September, Germany had largely sought to show that no genocide had occurred. It also maintains that the court cannot decide a matter that depends on the conduct of an absent third state, and that Israel's conduct should be assessed only in South Africa's case against Israel, expected to be heard in 2028 or 2029. Germany warns that departing from settled rules without the very particular reasons the court has traditionally required weakens legal certainty.",
+      "For students and practitioners, the exchange highlights how a ruling in one case can reshape pending litigation, and the tension between doctrinal development and procedural fairness. Nicaragua's lawyers reject the claim that Germany was caught off guard, attributing its difficulty to its own choices. A ruling on Germany's request to dismiss the case is expected by February."
+    ],
+    "date": "2026-12-14T12:50:54.839615+00:00",
+    "date_label": "14 December 2026",
+    "source": "The Guardian",
+    "source_url": "https://www.theguardian.com/world/2026/dec/14/myanmar-genocide-ruling-sparks-german-row-with-icj-over-arms-supplies-to-israel",
+    "tier": "red",
+    "image": "https://i.guim.co.uk/img/media/a28f07fe33ee59084ed417e8cc35ac5b726db5ca/507_0_5000_4000/master/5000.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=c23c10549268b562e766bb5a5945810a",
+    "image_checked": true,
+    "cover": "images/news.jpg"
+  },
+  {
     "id": "2026-12-14-justices-split-over-whether-the-second-amendment-shields-ar-15-style-r",
     "title": "Justices split over whether the Second Amendment shields AR-15-style rifles",
     "dek": "In Khaya v. Cook County, the Supreme Court weighed whether bans on popular semiautomatic rifles survive the common-use test from Heller.",

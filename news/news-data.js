@@ -1,6 +1,16 @@
 /* Generated automatically by automation/update_news.py — do not edit by hand */
 window.ASCENT_NEWS = [
   {
+    "id": "2026-12-14-germany-objects-to-icj-s-broadened-duty-to-prevent-genocide-after-myan",
+    "title": "Germany objects to ICJ's broadened duty to prevent genocide after Myanmar ruling",
+    "dek": "Berlin says the court's Myanmar judgment unfairly changed the rules mid-case, undermining its defence against Nicaragua's claim over arms sales to Israel.",
+    "date_label": "14 December 2026",
+    "source": "The Guardian",
+    "cover": "images/news.jpg",
+    "image": "https://i.guim.co.uk/img/media/a28f07fe33ee59084ed417e8cc35ac5b726db5ca/507_0_5000_4000/master/5000.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=c23c10549268b562e766bb5a5945810a",
+    "tier": "red"
+  },
+  {
     "id": "2026-12-14-justices-split-over-whether-the-second-amendment-shields-ar-15-style-r",
     "title": "Justices split over whether the Second Amendment shields AR-15-style rifles",
     "dek": "In Khaya v. Cook County, the Supreme Court weighed whether bans on popular semiautomatic rifles survive the common-use test from Heller.",
