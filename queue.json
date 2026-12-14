@@ -640,17 +640,6 @@
  {
   "source": "SCOTUSblog",
   "region": "USA",
-  "title": "Supreme Court appears divided over whether bans on AR-15-style semiautomatic rifles violate the Second Amendment",
-  "url": "https://www.scotusblog.com/2026/12/supreme-court-appears-divided-over-whether-bans-on-ar-15-style-semiautomatic-rifles-violate-the-/",
-  "summary": "",
-  "date": null,
-  "tier": "yellow",
-  "score": 8,
-  "found": "2026-12-06T11:44:41.042317+00:00"
- },
- {
-  "source": "SCOTUSblog",
-  "region": "USA",
   "title": "Court to hear parents’ right to challenge gender transition policies for children in shelters",
   "url": "https://www.scotusblog.com/2026/12/justices-to-consider-parents-right-to-challenge-gender-transition-policies-for-children-in-shelt/",
   "summary": "",
@@ -3976,5 +3965,29 @@
   "tier": "grey",
   "score": 4,
   "found": "2026-12-14T01:48:46.093673+00:00"
+ },
+ {
+  "source": "JURIST",
+  "region": "World",
+  "title": "HRW calls for war crimes investigation into deadly shelling in southern Tigray",
+  "url": "https://www.jurist.org/news/2026/12/hrw-calls-for-war-crimes-investigation-into-deadly-shelling-in-southern-tigray/",
+  "summary": "Human Rights Watch (HRW) on Friday condemned the unlawful artillery shelling by Ethiopian federal forces and Tigray People’s Liberation Front (TPLF) fighters which killed and wounded at least 62 civilians in southern Tigray in late September 2026. The organization also urged the UN Human Rights Council to establish an independent investigation to uphold international accountability […] The post HRW calls for war crimes investigation into deadly shelling in southern Tigray appeared first on JURIS",
+  "date": "2026-12-12T17:41:41+00:00",
+  "image": "",
+  "tier": "yellow",
+  "score": 6,
+  "found": "2026-12-14T10:59:33.610074+00:00"
+ },
+ {
+  "source": "The Guardian",
+  "region": "World",
+  "title": "Joanne Young says drug-rape campaign by husband and men ‘could happen to anyone’",
+  "url": "https://www.theguardian.com/society/2026/dec/14/joanne-young-drug-rape-husband-philip",
+  "summary": "Woman abused for years without knowledge says evidence makes her think she could have died if Philip Young had not been caught Joanne Young, whose husband orchestrated a years-long campaign of rape and sexual abuse against her along with a group of other men, has said she was left feeling like an object and that her abusers saw her as less than human. “I truly believe this could happen to anybody. How would you know? I didn’t,” she told BBC’s Newsnight programme. Continue reading...",
+  "date": "2026-12-14T08:41:18+00:00",
+  "image": "https://i.guim.co.uk/img/media/372bbab8eb0f9c3c387704a6a9088eb1a8bc910c/444_0_3992_3193/master/3992.jpg?width=140&quality=85&auto=format&fit=max&s=dc1b45376e1545a0e3ea37992c7de14d",
+  "tier": "grey",
+  "score": 4,
+  "found": "2026-12-14T10:59:33.610074+00:00"
  }
 ]
