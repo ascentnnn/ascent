@@ -1,17 +1,5 @@
 [
  {
-  "source": "The Guardian",
-  "region": "World",
-  "title": "Indian divorce ruling raises fears of bigamy prosecutions among UK diaspora",
-  "url": "https://www.theguardian.com/lifeandstyle/2026/dec/06/indian-courts-foreign-divorce-decree-bigamy-fears-diaspora-uk",
-  "summary": "People who remarry after divorcing abroad could face prosecution in India if their divorce is not recognised under Indian law Arjun* has been married to his second wife for longer than he even knew his first wife. But he is now worried that could be prosecuted for bigamy – and could face a long prison term if he returns to India. The cause of Arjun’s concern is a recent ruling by India’s supreme court that could leave Indians who divorce and remarry abroad facing prosecution for bigamy and crimi",
-  "date": "2026-12-06T13:00:57+00:00",
-  "image": "https://i.guim.co.uk/img/media/75166469b3c14593c2f21c2c5160ac39272a087f/424_0_4560_3648/master/4560.jpg?width=140&quality=85&auto=format&fit=max&s=dfaa6d0f813bbf018aa5db4f8463f01e",
-  "tier": "yellow",
-  "score": 7,
-  "found": "2026-12-06T13:05:41.134174+00:00"
- },
- {
   "source": "Above the Law",
   "region": "USA",
   "title": "Putting Together A Team — See Generally",
@@ -2914,5 +2902,41 @@
   "tier": "grey",
   "score": 4,
   "found": "2026-12-14T10:59:33.610074+00:00"
+ },
+ {
+  "source": "SCOTUSblog",
+  "region": "USA",
+  "title": "A collision between markets: The Kalshi litigation before the court",
+  "url": "https://www.scotusblog.com/2026/12/a-collision-between-markets-the-kalshi-litigation-before-the-court/",
+  "summary": "",
+  "date": "2026-12-14T14:30:00+00:00",
+  "image": "https://cdn.sanity.io/images/pito4za5/production/2f5c4b3202b808e54b444bcacd074c30c9651fa4-2048x1360.jpg?w=1200&fit=max",
+  "tier": "yellow",
+  "score": 8,
+  "found": "2026-12-14T15:02:17.737259+00:00"
+ },
+ {
+  "source": "SCOTUSblog",
+  "region": "USA",
+  "title": "Court takes up horseracing and U.S. attorney appointment disputes",
+  "url": "https://www.scotusblog.com/2026/12/court-takes-up-horseracing-and-us-attorney-appointment-disputes/",
+  "summary": "Plus, the White House is expected to hold its Lisa Cook hearing today – with or without the Fed governor.",
+  "date": "2026-12-14T14:00:00+00:00",
+  "image": "https://cdn.sanity.io/images/pito4za5/production/d9859e7706474213efb48f53e5f281d6f579f544-2560x1708.jpg?w=1200&fit=max",
+  "tier": "yellow",
+  "score": 7,
+  "found": "2026-12-14T15:02:17.737259+00:00"
+ },
+ {
+  "source": "Above the Law",
+  "region": "USA",
+  "title": "Morning Docket: 12.14.26",
+  "url": "https://abovethelaw.com/2026/12/morning-docket-12-14-26/",
+  "summary": "* Cravath looks to expand as market turns against traditional grow-from-within approach. [ Reuters ] * Evaluating Nvidia's legal exposure to... well, everything its been up to. [ MS Now ] * Trump's golf course demolition plan blocked. [ NPR ] * How Alina Habba ended up firmly under Trump's bus. [ Daily Beast ] * Supreme Court agrees to hear argument over illegally appointed U.S. Attorneys. [ Law360 ] * Law professors debate the merits of Supreme Court reform. [ NY Times ] * Arkansas bar exam cri",
+  "date": "2026-12-14T14:00:30+00:00",
+  "image": "",
+  "tier": "grey",
+  "score": 5,
+  "found": "2026-12-14T15:02:17.737259+00:00"
  }
 ]
