@@ -1,6 +1,16 @@
 /* Generated automatically by automation/update_news.py — do not edit by hand */
 window.ASCENT_NEWS = [
   {
+    "id": "2026-12-14-justices-split-over-whether-the-second-amendment-shields-ar-15-style-r",
+    "title": "Justices split over whether the Second Amendment shields AR-15-style rifles",
+    "dek": "In Khaya v. Cook County, the Supreme Court weighed whether bans on popular semiautomatic rifles survive the common-use test from Heller.",
+    "date_label": "14 December 2026",
+    "source": "SCOTUSblog",
+    "cover": "images/news.jpg",
+    "image": "https://cdn.sanity.io/images/pito4za5/production/96a56446adb6171fab2f35418a3afdc819be3044-1024x683.jpg?rect=0,75,1024,535&w=1200&h=627&fit=crop",
+    "tier": "yellow"
+  },
+  {
     "id": "2026-12-13-supreme-court-leaves-maine-school-vaccine-requirement-in-place-for-now",
     "title": "Supreme Court leaves Maine school vaccine requirement in place for now",
     "dek": "The justices refused emergency relief to a father with religious objections, keeping lower-court rulings intact while the challenge proceeds.",

@@ -1,5 +1,24 @@
 [
   {
+    "id": "2026-12-14-justices-split-over-whether-the-second-amendment-shields-ar-15-style-r",
+    "title": "Justices split over whether the Second Amendment shields AR-15-style rifles",
+    "dek": "In Khaya v. Cook County, the Supreme Court weighed whether bans on popular semiautomatic rifles survive the common-use test from Heller.",
+    "paragraphs": [
+      "On December 2, 2026, the Supreme Court heard argument in Khaya v. Cook County, a dispute over two bans on AR-15-style semiautomatic rifles: a 1993 Cook County, Illinois ordinance and a Connecticut law passed after the 2012 Sandy Hook shooting. Federal appeals courts had upheld both measures. The justices seemed divided, and Justice Amy Coney Barrett, who questioned both sides, may prove decisive.",
+      "The central issue is how far District of Columbia v. Heller reaches. That 2008 decision recognized an individual right to keep a handgun while leaving room to restrict weapons not in common use. The challengers argued that because millions of Americans lawfully own AR-15s, the rifles cannot be prohibited. Several justices, including Chief Justice John Roberts and Justice Elena Kagan, worried that measuring protection by popularity could force legislatures to act immediately or lose the power to regulate. Justice Neil Gorsuch proposed asking instead whether a weapon descends from arms historically used for self-defense and militia service.",
+      "Representing the county and Connecticut, Elizabeth Prelogar pointed to a historical tradition of banning unusually dangerous weapons. Justices Clarence Thomas, Brett Kavanaugh and Samuel Alito pressed her on the historical evidence and on what separates these rifles from handguns. Barrett, for her part, suggested that even if outright bans fail, governments might still impose heavy regulation, such as taxation, and asked about red flag laws and sensitive places.",
+      "For lawyers and students, the case is a test of how the Court applies text and history to modern technology, and whether common use is a matter of numbers, suitability or lineage. The answer could shape the boundary between prohibition and regulation in firearms law. A ruling that forbids bans but permits restrictions could prompt further Second Amendment cases before the Court."
+    ],
+    "date": "2026-12-14T10:59:33.610074+00:00",
+    "date_label": "14 December 2026",
+    "source": "SCOTUSblog",
+    "source_url": "https://www.scotusblog.com/2026/12/supreme-court-appears-divided-over-whether-bans-on-ar-15-style-semiautomatic-rifles-violate-the-/",
+    "tier": "yellow",
+    "image": "https://cdn.sanity.io/images/pito4za5/production/96a56446adb6171fab2f35418a3afdc819be3044-1024x683.jpg?rect=0,75,1024,535&w=1200&h=627&fit=crop",
+    "image_checked": true,
+    "cover": "images/news.jpg"
+  },
+  {
     "id": "2026-12-13-supreme-court-leaves-maine-school-vaccine-requirement-in-place-for-now",
     "title": "Supreme Court leaves Maine school vaccine requirement in place for now",
     "dek": "The justices refused emergency relief to a father with religious objections, keeping lower-court rulings intact while the challenge proceeds.",
