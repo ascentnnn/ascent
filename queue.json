@@ -3334,5 +3334,53 @@
   "tier": "grey",
   "score": 5,
   "found": "2026-12-15T01:47:17.768168+00:00"
+ },
+ {
+  "source": "Courthouse News",
+  "region": "USA",
+  "title": "Judge renews orders for Trump administration to restart 2027 green card lottery",
+  "url": "https://www.courthousenews.com/judge-renews-orders-for-trump-administration-to-restart-2027-green-card-lottery/",
+  "summary": "Federal immigration law requires the government accept Diversity Visa program applications each year, but advocates maintain the government is purposefully dragging its feet.",
+  "date": "2026-12-15T02:41:12+00:00",
+  "image": "",
+  "tier": "yellow",
+  "score": 6,
+  "found": "2026-12-15T03:47:37.441621+00:00"
+ },
+ {
+  "source": "Courthouse News",
+  "region": "USA",
+  "title": "Virginia steps up monitoring school employees after background check failures",
+  "url": "https://www.courthousenews.com/virginia-steps-up-monitoring-school-employees-after-background-check-failures/",
+  "summary": "Virginia Governor Abigail Spanberger proposed including more than $13 million in the state budget for the continuous monitoring of all public school employees.",
+  "date": "2026-12-15T02:05:52+00:00",
+  "image": "",
+  "tier": "grey",
+  "score": 4,
+  "found": "2026-12-15T03:47:37.441621+00:00"
+ },
+ {
+  "source": "Courthouse News",
+  "region": "USA",
+  "title": "California judge rules against abortion pill reversal advocates in landmark case",
+  "url": "https://www.courthousenews.com/california-judge-rules-against-abortion-pill-reversal-advocates-in-landmark-case/",
+  "summary": "The state argued Californians have the right to access safe and legal abortions, the right to facts about the procedure and the right to make informed decisions.",
+  "date": "2026-12-15T00:28:09+00:00",
+  "image": "",
+  "tier": "yellow",
+  "score": 7,
+  "found": "2026-12-15T03:47:37.441621+00:00"
+ },
+ {
+  "source": "Courthouse News",
+  "region": "USA",
+  "title": "California governor’s plan to commute all death sentences hits snag in state’s high court",
+  "url": "https://www.courthousenews.com/california-governors-plan-to-commute-all-death-sentences-hits-snag-in-states-high-court/",
+  "summary": "Chief Justice Patricia Guerrror said two justices voted not to issue a recommnedation that would authorize the universal commutation of death sentences.",
+  "date": "2026-12-14T23:09:09+00:00",
+  "image": "",
+  "tier": "yellow",
+  "score": 8,
+  "found": "2026-12-15T03:47:37.441621+00:00"
  }
 ]
