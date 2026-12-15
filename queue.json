@@ -1,29 +1,5 @@
 [
  {
-  "source": "Above the Law",
-  "region": "USA",
-  "title": "Putting Together A Team — See Generally",
-  "url": "https://abovethelaw.com/2026/12/putting-together-a-team-see-generally/",
-  "summary": "Foley Hoag Casts Ocean's 14: Amal Clooney is joining Foley Hoag as a New York partner to co-chair a new Global Disputes practice with former U.S. Ambassador to Hungary David Pressman. The Opposite Of Super Intelligence: Jensen Huang told Congress his lawyers told him to shade the truth on a security clearance form, and... that seems unlikely. Is DLA Deal DOA?: Merger talks between Cahill Gordon and DLA Piper may have hit a snag. Life At Pwned Masons: Pinsent Masons blamed \"unauthorised activity\"",
-  "date": "2026-12-06T23:52:20+00:00",
-  "image": "",
-  "tier": "grey",
-  "score": 5,
-  "found": "2026-12-06T23:53:11.972251+00:00"
- },
- {
-  "source": "JURIST",
-  "region": "World",
-  "title": "Philippines vice president denies unexplained wealth allegations at impeachment trial",
-  "url": "https://www.jurist.org/news/2026/12/philippines-vice-president-denies-unexplained-wealth-allegations-at-impeachment-trial/",
-  "summary": "Philippine Vice President Sara Duterte testified Friday before the Senate sitting as an impeachment court in Manila, denying allegations that she amassed PHP 817.87 million ($14 million) in unexplained wealth and falsified mandatory financial disclosures. Appearing voluntarily as the defense’s final witness during proceedings lasting more than 11 hours, Duterte challenged a prosecution forensic accounting […] The post Philippines vice president denies unexplained wealth allegations at impeachmen",
-  "date": "2026-12-07T00:37:06+00:00",
-  "image": "",
-  "tier": "yellow",
-  "score": 6,
-  "found": "2026-12-07T01:22:36.695168+00:00"
- },
- {
   "source": "The Guardian",
   "region": "World",
   "title": "Row over Hillsborough law amendment breaks out as bill enters final stages",
@@ -3286,5 +3262,77 @@
   "tier": "grey",
   "score": 3,
   "found": "2026-12-14T23:35:09.542276+00:00"
+ },
+ {
+  "source": "Courthouse News",
+  "region": "USA",
+  "title": "Government settles mass layoff suit, agrees to offer hiring priority to former employees",
+  "url": "https://www.courthousenews.com/government-settles-mass-layoff-suit-agrees-to-offer-hiring-priority-to-former-employees/",
+  "summary": "The settlement resolves claims brought by a coalition of cities, labor unions and nonprofits over DOGE’s efforts to overhaul the federal government.",
+  "date": "2026-12-15T01:26:25+00:00",
+  "image": "",
+  "tier": "yellow",
+  "score": 7,
+  "found": "2026-12-15T01:47:17.768168+00:00"
+ },
+ {
+  "source": "Courthouse News",
+  "region": "USA",
+  "title": "California judge rules against abortion pill reversal advocates in landmark trial verdict",
+  "url": "https://www.courthousenews.com/california-judge-rules-against-abortion-pill-reversal-advocates-in-landmark-trial-verdict/",
+  "summary": "The state argued Californians have the right to access safe and legal abortions, the right to facts about the procedure and the right to make informed decisions.",
+  "date": "2026-12-15T00:28:09+00:00",
+  "image": "",
+  "tier": "yellow",
+  "score": 7,
+  "found": "2026-12-15T01:47:17.768168+00:00"
+ },
+ {
+  "source": "Courthouse News",
+  "region": "USA",
+  "title": "Massachusetts high court says Kalshi can be regulated by state gambling laws",
+  "url": "https://www.courthousenews.com/massachusetts-high-court-says-kalshi-can-be-regulated-by-state-gambling-laws/",
+  "summary": "Appellate courts have split over if states have authority to regulate Kalshi and other online prediction markets.",
+  "date": "2026-12-15T00:27:58+00:00",
+  "image": "",
+  "tier": "yellow",
+  "score": 7,
+  "found": "2026-12-15T01:47:17.768168+00:00"
+ },
+ {
+  "source": "Courthouse News",
+  "region": "USA",
+  "title": "Eighth Circuit pressed over due process in mandatory detention fight",
+  "url": "https://www.courthousenews.com/eighth-circuit-pressed-over-due-process-in-mandatory-detention-fight/",
+  "summary": "The hearing marks the first major test for the court since it backed the Trump administration's policy against bond hearings for immigrants lacking permanent status.",
+  "date": "2026-12-15T00:14:04+00:00",
+  "image": "",
+  "tier": "yellow",
+  "score": 6,
+  "found": "2026-12-15T01:47:17.768168+00:00"
+ },
+ {
+  "source": "Above the Law",
+  "region": "USA",
+  "title": "Law School Exams Crash And Burn — See Also",
+  "url": "https://abovethelaw.com/2026/12/law-school-exams-crash-and-burn-see-also/",
+  "summary": "ExamSoft Is Down Right In The Middle Of Law School Finals: Blue books are having a renaissance. Trained Seals : Yale Law's Jed Rubenfeld does his little act for the amusement of the right-wing grievance audience . Every Court Says Trump's U.S. Attorney Workaround Is Illegal, So Naturally SCOTUS Wants A Look: E ight districts, a dozen losses, and one court left to try. Bigger Salaries For Senior Associates : Akin goes up to $465K for the Class of 2018+, following in Ropes & Gray's footsteps . Bew",
+  "date": "2026-12-15T00:32:00+00:00",
+  "image": "",
+  "tier": "grey",
+  "score": 4,
+  "found": "2026-12-15T01:47:17.768168+00:00"
+ },
+ {
+  "source": "Above the Law",
+  "region": "USA",
+  "title": "The Firm Behind Gotye’s Fight Over ‘Somebody That I Used To Know’",
+  "url": "https://abovethelaw.com/2026/12/the-firm-behind-gotyes-fight-over-somebody-that-i-used-to-know/",
+  "summary": "Music sample showdown has a top-flight entertainment practice behind it. The post The Firm Behind Gotye’s Fight Over ‘Somebody That I Used To Know’ appeared first on Above the Law .",
+  "date": "2026-12-15T00:02:00+00:00",
+  "image": "",
+  "tier": "grey",
+  "score": 5,
+  "found": "2026-12-15T01:47:17.768168+00:00"
  }
 ]
