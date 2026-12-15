@@ -1,5 +1,24 @@
 [
   {
+    "id": "2026-12-15-india-s-parliament-passes-delimitation-overhaul-leaving-vote-equality",
+    "title": "India's Parliament passes delimitation overhaul, leaving vote equality questions open",
+    "dek": "A revised constitutional amendment guaranteeing every state more Lok Sabha seats cleared both Houses and now awaits ratification by the states.",
+    "paragraphs": [
+      "On 3 December 2026, both Houses of India's Parliament approved the Constitution (132nd Amendment) Bill, 2026 and the Delimitation (Second) Bill, 2026. The vote came after an earlier version failed in April. The amendment must still be ratified by at least half of the state legislatures before it can go to the President for assent.",
+      "The April bill would have raised the ceiling on Lok Sabha seats from 552 to 850. Ministers had promised every state a 50 per cent increase in seats, but that pledge did not appear in the text. The bill fell 54 votes short. The new version writes the guarantee into a revised Article 334A. Under it, all states and Union Territories receive half again as many seats, and the distribution among states is frozen until 2051. Other changes raise the cap on state Assembly seats from 500 to 650 under Article 170, bring Jammu and Kashmir into the presidential electoral college, and alter seats reserved for Scheduled Tribes in five northeastern Assemblies.",
+      "A JURIST correspondent argues that the central legal tension is the equal value of each citizen's vote. Earlier freezes, dating from 1976 and extended in 2001, protected states with slower population growth. Extending that approach to 2051 would lock in unequal voting weight for decades. Because the next census is not expected to be finalised until after 2027, constituencies may also be redrawn using 2011 figures.",
+      "For students of constitutional law, the case raises questions about remedies. Article 329(a) bars courts from questioning delimitation laws, and in Meghraj Kothari v. Delimitation Commission (1967) the Supreme Court treated the Commission's orders as beyond judicial review. The correspondent notes that free and fair elections and federalism have been treated as part of the basic structure since Kesavananda Bharati (1973) and Indira Nehru Gandhi v. Raj Narain (1975). Read together, these cases suggest the courts' role here may be limited. The piece suggests the Commission's openness about its data and reasoning will largely shape whether the process is seen as legitimate."
+    ],
+    "date": "2026-12-15T01:47:17.768168+00:00",
+    "date_label": "15 December 2026",
+    "source": "JURIST",
+    "source_url": "https://www.jurist.org/news/2026/12/india-dispatch-delimitation-passes-but-equal-votes-and-public-trust-remain-unresolved/",
+    "tier": "red",
+    "image": "https://www.jurist.org/news/wp-content/uploads/sites/4/2026/12/View_of_Lok_Sabha_chamber_in_the_New_Parliament_building_New_Delhi-1.jpg",
+    "image_checked": true,
+    "cover": "images/news.jpg"
+  },
+  {
     "id": "2026-12-14-germany-objects-to-icj-s-broadened-duty-to-prevent-genocide-after-myan",
     "title": "Germany objects to ICJ's broadened duty to prevent genocide after Myanmar ruling",
     "dek": "Berlin says the court's Myanmar judgment unfairly changed the rules mid-case, undermining its defence against Nicaragua's claim over arms sales to Israel.",

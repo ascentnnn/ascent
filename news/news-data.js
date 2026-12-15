@@ -1,6 +1,16 @@
 /* Generated automatically by automation/update_news.py — do not edit by hand */
 window.ASCENT_NEWS = [
   {
+    "id": "2026-12-15-india-s-parliament-passes-delimitation-overhaul-leaving-vote-equality",
+    "title": "India's Parliament passes delimitation overhaul, leaving vote equality questions open",
+    "dek": "A revised constitutional amendment guaranteeing every state more Lok Sabha seats cleared both Houses and now awaits ratification by the states.",
+    "date_label": "15 December 2026",
+    "source": "JURIST",
+    "cover": "images/news.jpg",
+    "image": "https://www.jurist.org/news/wp-content/uploads/sites/4/2026/12/View_of_Lok_Sabha_chamber_in_the_New_Parliament_building_New_Delhi-1.jpg",
+    "tier": "red"
+  },
+  {
     "id": "2026-12-14-germany-objects-to-icj-s-broadened-duty-to-prevent-genocide-after-myan",
     "title": "Germany objects to ICJ's broadened duty to prevent genocide after Myanmar ruling",
     "dek": "Berlin says the court's Myanmar judgment unfairly changed the rules mid-case, undermining its defence against Nicaragua's claim over arms sales to Israel.",
