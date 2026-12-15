@@ -1,65 +1,5 @@
 [
  {
-  "source": "The Guardian",
-  "region": "World",
-  "title": "Salmon-farming firms in Scotland accused of using legal ‘bullyboy tactics’",
-  "url": "https://www.theguardian.com/environment/2026/dec/07/salmon-fish-farming-multinationals-scotland-accused-using-legal-bullyboy-tactics",
-  "summary": "Attempts by Mowi and Bakkafrost to ban two activists from their sites criticised as new low from ‘a shameless industry’ Fish-farming multinationals in Scotland have been accused of using “bullyboy tactics” to stop two animal rights activists from discovering diseased and injured salmon. Mowi and Bakkafrost, which together own more than half of Scotland’s 208 fish farms, want to ban Don Staniford and Jamie Moyes from boarding any of their sites or entering their buildings onshore. Continue readin",
-  "date": "2026-12-07T15:00:26+00:00",
-  "image": "https://i.guim.co.uk/img/media/911272babe87ca7f382919864d2b39920867cc44/2511_1009_5569_4455/master/5569.jpg?width=140&quality=85&auto=format&fit=max&s=858fc56d6552b78339eb199e2b277ac0",
-  "tier": "yellow",
-  "score": 6,
-  "found": "2026-12-07T15:15:46.046800+00:00"
- },
- {
-  "source": "SCOTUSblog",
-  "region": "USA",
-  "title": "Court to hear argument on whether man’s religious-rights case can go forward",
-  "url": "https://www.scotusblog.com/2026/12/court-to-hear-argument-on-whether-mans-religious-rights-case-can-go-forward/",
-  "summary": "",
-  "date": "2026-12-07T14:30:00+00:00",
-  "image": "https://cdn.sanity.io/images/pito4za5/production/96902ccdfb8ec63ddc23d32f8eff39fd48ebeb97-2560x1708.jpg?w=1200&fit=max",
-  "tier": "yellow",
-  "score": 6,
-  "found": "2026-12-07T15:15:46.046800+00:00"
- },
- {
-  "source": "SCOTUSblog",
-  "region": "USA",
-  "title": "SCOTUSblog Forums: In Conversation with the ACLU",
-  "url": "https://www.scotusblog.com/2026/12/scotusblog-forums-in-conversation-with-the-aclu/",
-  "summary": "",
-  "date": "2026-12-07T14:00:00+00:00",
-  "image": "https://cdn.sanity.io/images/pito4za5/production/f941f3a1df736f85f57b1b26c7cd4238fc68f9d2-1800x600.png?w=1200&fit=max",
-  "tier": "grey",
-  "score": 4,
-  "found": "2026-12-07T15:15:46.046800+00:00"
- },
- {
-  "source": "SCOTUSblog",
-  "region": "USA",
-  "title": "A new addition to the oral argument docket",
-  "url": "https://www.scotusblog.com/2026/12/new-addition-to-the-oral-argument-docket/",
-  "summary": "More orders from Friday’s conference are expected this morning.",
-  "date": "2026-12-07T14:00:00+00:00",
-  "image": "https://cdn.sanity.io/images/pito4za5/production/d9859e7706474213efb48f53e5f281d6f579f544-2560x1708.jpg?w=1200&fit=max",
-  "tier": "grey",
-  "score": 4,
-  "found": "2026-12-07T15:15:46.046800+00:00"
- },
- {
-  "source": "Above the Law",
-  "region": "USA",
-  "title": "Morning Docket: 12.07.26",
-  "url": "https://abovethelaw.com/2026/12/morning-docket-12-07-26/",
-  "summary": "* White House apparently weighed in to help prep Jensen Huang before his testimony. So this is the first-class service a firm like Paul Weiss gets from surrendering! [ Politico ] * Lawyers suing Nvidia are super excited about Huang's testimony. [ Bloomberg Law News ] * Weil merch goin' bootleg. [ Legal Cheek ] * Harvard teaching EEOC that discovery can be a real drawback to frivolous lawsuits. [ Law360 ] * Foley & Lardner settles lawsuit with Muslim lawyer the firm terminated after asking about ",
-  "date": "2026-12-07T13:58:00+00:00",
-  "image": "",
-  "tier": "grey",
-  "score": 5,
-  "found": "2026-12-07T15:15:46.046800+00:00"
- },
- {
   "source": "Courthouse News",
   "region": "USA",
   "title": "Jurors convict Emmanuel Clase in MLB gambling case",
@@ -3382,5 +3322,77 @@
   "tier": "yellow",
   "score": 6,
   "found": "2026-12-15T08:02:02.646248+00:00"
+ },
+ {
+  "source": "JURIST",
+  "region": "World",
+  "title": "US death penalty support falls below 50% for first time since 1971",
+  "url": "https://www.jurist.org/news/2026/12/us-death-penalty-support-falls-below-50-for-first-time-since-1971/",
+  "summary": "Support for the death penalty for people convicted of murder fell below 50 percent for the first time since 1971, according to Gallup polling highlighted in the Death Penalty Information Center’s (DPI) annual report released Tuesday. Seven states and the US military carried out 42 executions in 2026, with Florida and Texas accounting for nearly […] The post US death penalty support falls below 50% for first time since 1971 appeared first on JURIST - News .",
+  "date": "2026-12-15T15:42:33+00:00",
+  "image": "",
+  "tier": "grey",
+  "score": 6,
+  "found": "2026-12-15T15:45:50.776481+00:00"
+ },
+ {
+  "source": "Courthouse News",
+  "region": "USA",
+  "title": "Georgia’s democracy goes on trial with case to ban the opposition",
+  "url": "https://www.courthousenews.com/georgias-democracy-goes-on-trial-with-case-to-ban-the-opposition/",
+  "summary": "The small South Caucasus nation once seemed set to join the EU and NATO. But that prospect is crumbling as the Constitutional Court examines outlawing leading pro-Western parties.",
+  "date": "2026-12-15T15:33:15+00:00",
+  "image": "",
+  "tier": "yellow",
+  "score": 8,
+  "found": "2026-12-15T15:45:50.776481+00:00"
+ },
+ {
+  "source": "SCOTUSblog",
+  "region": "USA",
+  "title": "Supreme Court won’t enter Ten Commandments battle",
+  "url": "https://www.scotusblog.com/2026/12/supreme-court-wont-enter-ten-commandments-battle/",
+  "summary": "Plus, the court will release one or more opinions on January 8.",
+  "date": "2026-12-15T14:00:00+00:00",
+  "image": "https://cdn.sanity.io/images/pito4za5/production/d9859e7706474213efb48f53e5f281d6f579f544-2560x1708.jpg?w=1200&fit=max",
+  "tier": "yellow",
+  "score": 7,
+  "found": "2026-12-15T15:45:50.776481+00:00"
+ },
+ {
+  "source": "Above the Law",
+  "region": "USA",
+  "title": "Biglaw Firm Once Again Blows Past The Market With Associate Bonuses Up To $290,000",
+  "url": "https://abovethelaw.com/2026/12/biglaw-firm-once-again-blows-past-the-market-with-associate-bonuses-up-to-290000/",
+  "summary": "Susman Godfrey really knows how to share the wealth. The post Biglaw Firm Once Again Blows Past The Market With Associate Bonuses Up To $290,000 appeared first on Above the Law .",
+  "date": "2026-12-15T15:42:00+00:00",
+  "image": "",
+  "tier": "grey",
+  "score": 5,
+  "found": "2026-12-15T15:45:50.776481+00:00"
+ },
+ {
+  "source": "Above the Law",
+  "region": "USA",
+  "title": "Is This The DEA Rule That Telemedicine Advocates Have Been Waiting For?",
+  "url": "https://medcitynews.com/2026/12/is-this-the-dea-rule-that-telemedicine-advocates-have-been-waiting-for/",
+  "summary": "The DEA's permanent telehealth prescribing rule is a major win for advocates, although some concerns remain about its implementation and impact on patient access. The post Is This The DEA Rule That Telemedicine Advocates Have Been Waiting For? appeared first on Above the Law .",
+  "date": "2026-12-15T15:02:00+00:00",
+  "image": "",
+  "tier": "yellow",
+  "score": 7,
+  "found": "2026-12-15T15:45:50.776481+00:00"
+ },
+ {
+  "source": "Above the Law",
+  "region": "USA",
+  "title": "Morning Docket: 12.15.26",
+  "url": "https://abovethelaw.com/2026/12/morning-docket-12-15-26/",
+  "summary": "* Criminal leak charges against James Comey dismissed as DOJ's losing streak in terrible cases continues. [ CNBC ] * Fed governor Lisa Cook is not under DOJ investigation. [ Reuters ] * Nvidia's new problem may be its D&O insurance policy's fraud exceptions. [ Bloomberg Law News ] * Supreme Court allows states to post the Ten Commandments to bring conversations about adultery back to our public elementary schools. [ NY Times ] * Tech companies can't wall off their other offerings to prevent riva",
+  "date": "2026-12-15T14:30:09+00:00",
+  "image": "",
+  "tier": "grey",
+  "score": 4,
+  "found": "2026-12-15T15:45:50.776481+00:00"
  }
 ]
