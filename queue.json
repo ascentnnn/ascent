@@ -3514,5 +3514,89 @@
   "tier": "yellow",
   "score": 8,
   "found": "2026-12-16T17:42:09.428144+00:00"
+ },
+ {
+  "source": "Courthouse News",
+  "region": "USA",
+  "title": "Frontrunner Le Pen faces high-stakes legal gamble ahead of French vote",
+  "url": "https://www.courthousenews.com/frontrunner-le-pen-faces-high-stakes-legal-gamble-ahead-of-french-vote/",
+  "summary": "France's top court is weighing a constitutional challenge from far-right leader Marine Le Pen that could determine her eligibility to run for president next year.",
+  "date": "2026-12-16T18:50:38+00:00",
+  "image": "",
+  "tier": "yellow",
+  "score": 9,
+  "found": "2026-12-16T18:51:42.010018+00:00"
+ },
+ {
+  "source": "Courthouse News",
+  "region": "USA",
+  "title": "Google settles with FTC over AI-related search for schools",
+  "url": "https://www.courthousenews.com/google-settles-with-ftc-over-ai-related-search-for-schools/",
+  "summary": "The tech giant also agreed to pay $1 billion to settle claims with the Federal Trade Commission.",
+  "date": "2026-12-16T18:48:55+00:00",
+  "image": "",
+  "tier": "yellow",
+  "score": 7,
+  "found": "2026-12-16T18:51:42.010018+00:00"
+ },
+ {
+  "source": "Courthouse News",
+  "region": "USA",
+  "title": "UK far-right figure Tommy Robinson spared jail for harassing journalists",
+  "url": "https://www.courthousenews.com/uk-far-right-figure-tommy-robinson-spared-jail-for-harassing-journalists/",
+  "summary": "Robinson's legal costs were funded by tech billionaire Elon Musk.",
+  "date": "2026-12-16T18:30:23+00:00",
+  "image": "",
+  "tier": "grey",
+  "score": 5,
+  "found": "2026-12-16T18:51:42.010018+00:00"
+ },
+ {
+  "source": "Courthouse News",
+  "region": "USA",
+  "title": "The UK plans to charge every household to fund the BBC",
+  "url": "https://www.courthousenews.com/the-uk-plans-to-charge-every-household-to-fund-the-bbc/",
+  "summary": "The BBC has recently cut jobs and programs as it tries to save 500 million pounds ($650 million) by 2028.",
+  "date": "2026-12-16T18:19:55+00:00",
+  "image": "",
+  "tier": "grey",
+  "score": 5,
+  "found": "2026-12-16T18:51:42.010018+00:00"
+ },
+ {
+  "source": "Courthouse News",
+  "region": "USA",
+  "title": "A late connection can leave an on-time airline with the bill, EU court rules",
+  "url": "https://www.courthousenews.com/a-late-connection-can-leave-an-on-time-airline-with-the-bill-eu-court-rules/",
+  "summary": "Passengers on a single reservation can seek compensation from a carrier that accepted the booking and flew part of the trip, even if another airline caused the disruption.",
+  "date": "2026-12-16T18:06:39+00:00",
+  "image": "",
+  "tier": "yellow",
+  "score": 7,
+  "found": "2026-12-16T18:51:42.010018+00:00"
+ },
+ {
+  "source": "Courthouse News",
+  "region": "USA",
+  "title": "After review of AR-15 bans, SCOTUS takes on large capacity magazines",
+  "url": "https://www.courthousenews.com/after-review-of-ar-15-bans-scotus-takes-on-large-capacity-magazines/",
+  "summary": "New Jersey asked for its case to be held until a ruling was issued on the constitutionality of laws banning semiautomatic rifles this term, but the justices appeared to reject the delay.",
+  "date": "2026-12-16T17:51:46+00:00",
+  "image": "",
+  "tier": "yellow",
+  "score": 8,
+  "found": "2026-12-16T18:51:42.010018+00:00"
+ },
+ {
+  "source": "Above the Law",
+  "region": "USA",
+  "title": "Putting James Comey In Prison: The DOJ’s Select Your Own Misadventure",
+  "url": "https://abovethelaw.com/2026/12/putting-james-comey-in-prison-the-dojs-select-your-own-misadventure/",
+  "summary": "Can you successfully put Comey in prison for the president? (Spoiler: No.) The post Putting James Comey In Prison: The DOJ’s Select Your Own Misadventure appeared first on Above the Law .",
+  "date": "2026-12-16T18:49:00+00:00",
+  "image": "",
+  "tier": "grey",
+  "score": 4,
+  "found": "2026-12-16T18:51:42.010018+00:00"
  }
 ]
