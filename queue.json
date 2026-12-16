@@ -3502,5 +3502,53 @@
   "tier": "yellow",
   "score": 7,
   "found": "2026-12-16T14:00:34.868737+00:00"
+ },
+ {
+  "source": "Courthouse News",
+  "region": "USA",
+  "title": "Supreme Court to consider tossing E. Jean Carroll $83.3M defamation verdict against Trump",
+  "url": "https://www.courthousenews.com/supreme-court-to-consider-tossing-e-jean-carroll-83-3m-defamation-verdict-against-trump/",
+  "summary": "The federal government asked the justices whether Trump should have been shielded by federal immunity to avoid a damages lawsuit for mocking and dismissing a woman who accused him of rape.",
+  "date": "2026-12-16T14:46:26+00:00",
+  "image": "",
+  "tier": "yellow",
+  "score": 8,
+  "found": "2026-12-16T14:56:13.613481+00:00"
+ },
+ {
+  "source": "SCOTUSblog",
+  "region": "USA",
+  "title": "A very DIG-y December",
+  "url": "https://www.scotusblog.com/2026/12/a-very-dig-y-december/",
+  "summary": "",
+  "date": "2026-12-16T14:30:00+00:00",
+  "image": "https://cdn.sanity.io/images/pito4za5/production/a722dbee828416850e97d0d758dc100c76b24c03-1024x683.jpg?w=1200&fit=max",
+  "tier": "grey",
+  "score": 4,
+  "found": "2026-12-16T14:56:13.613481+00:00"
+ },
+ {
+  "source": "SCOTUSblog",
+  "region": "USA",
+  "title": "SCOTUS declines to intervene in transgender athlete dispute",
+  "url": "https://www.scotusblog.com/2026/12/scotus-declines-to-intervene-in-transgender-athlete-dispute/",
+  "summary": "Plus, what are the rules governing questions presented?",
+  "date": "2026-12-16T14:00:00+00:00",
+  "image": "https://cdn.sanity.io/images/pito4za5/production/d9859e7706474213efb48f53e5f281d6f579f544-2560x1708.jpg?w=1200&fit=max",
+  "tier": "yellow",
+  "score": 7,
+  "found": "2026-12-16T14:56:13.613481+00:00"
+ },
+ {
+  "source": "Above the Law",
+  "region": "USA",
+  "title": "Morning Docket: 12.16.26",
+  "url": "https://abovethelaw.com/2026/12/morning-docket-12-16-26/",
+  "summary": "* Grand jury refused to indict James Comey last week... the DOJ just declined to tell the court about it. [ CNN ] * Minnesota charges ICE agent for murder of Alex Pretti. [ Guardian ] * Trump's assumes total authority over the copyright office. [ Reuters ] * Taking a baseball bat to Malcolm Gladwell's new book about gun control. [ Slate ] * California Supreme Court likely to overturn governor's death sentence commutations. [ Politico ] * Jensen Huang acknowledges more affairs with foreign nation",
+  "date": "2026-12-16T14:33:03+00:00",
+  "image": "",
+  "tier": "grey",
+  "score": 5,
+  "found": "2026-12-16T14:56:13.613481+00:00"
  }
 ]
