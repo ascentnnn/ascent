@@ -2,30 +2,6 @@
  {
   "source": "Courthouse News",
   "region": "USA",
-  "title": "Pro-life ‘pregnancy center’ fights Massachusetts ad campaign at First Circuit",
-  "url": "https://www.courthousenews.com/pro-life-pregnancy-center-fights-massachusetts-ad-campaign-at-first-circuit/",
-  "summary": "Massachusetts spent $1 million in a first-in-the-nation effort to warn the public away from anti-abortion organizations — a campaign those organizations say violates the First Amendment.",
-  "date": "2026-12-08T20:57:44+00:00",
-  "image": "",
-  "tier": "yellow",
-  "score": 7,
-  "found": "2026-12-08T21:01:56.698630+00:00"
- },
- {
-  "source": "Above the Law",
-  "region": "USA",
-  "title": "No Special Bonuses, No Raises, No Weil: The Firm’s Final Year-End Bonus Memo",
-  "url": "https://abovethelaw.com/2026/12/no-special-bonuses-no-raises-no-weil-the-firms-final-year-end-bonus-memo/",
-  "summary": "A sad bookend for the nearly century-old, soon-to-be former law firm. The post No Special Bonuses, No Raises, No Weil: The Firm’s Final Year-End Bonus Memo appeared first on Above the Law .",
-  "date": "2026-12-08T20:30:00+00:00",
-  "image": "",
-  "tier": "grey",
-  "score": 6,
-  "found": "2026-12-08T21:01:56.698630+00:00"
- },
- {
-  "source": "Courthouse News",
-  "region": "USA",
   "title": "Judiciary Committee advances 11 nominees as Grassley slams criticism of Trump picks",
   "url": "https://www.courthousenews.com/judiciary-committee-advances-11-nominees-as-grassley-slams-criticism-of-trump-picks/",
   "summary": "Chairman Chuck Grassley blasted the American Bar Association’s concerns regarding Eric Hamilton and James Sullivan as partisan attacks meant to slow the Trump administration’s judicial nominees before Democrats take over in January.",
@@ -3598,5 +3574,29 @@
   "tier": "grey",
   "score": 6,
   "found": "2026-12-16T20:49:15.448694+00:00"
+ },
+ {
+  "source": "Courthouse News",
+  "region": "USA",
+  "title": "LA utility sidesteps inverse condemnation liability for Palisades Fire",
+  "url": "https://www.courthousenews.com/la-utility-sidesteps-inverse-condemnation-liability-for-palisades-fire/",
+  "summary": "A California appeal court let the water side of the Los Angeles Department of Water and Power off the hook, but the power side may still have to face a lawsuit over the massive blaze.",
+  "date": "2026-12-16T21:30:06+00:00",
+  "image": "",
+  "tier": "yellow",
+  "score": 6,
+  "found": "2026-12-16T21:45:46.925172+00:00"
+ },
+ {
+  "source": "Above the Law",
+  "region": "USA",
+  "title": "Ex-Proskauer Partner Calls His Firing A ‘Bait And Switch’",
+  "url": "https://abovethelaw.com/2026/12/ex-proskauer-partner-calls-his-firing-a-bait-and-switch/",
+  "summary": "Happy one-year anniversary, here's your one-sentence termination memo. The post Ex-Proskauer Partner Calls His Firing A ‘Bait And Switch’ appeared first on Above the Law .",
+  "date": "2026-12-16T21:15:00+00:00",
+  "image": "",
+  "tier": "grey",
+  "score": 3,
+  "found": "2026-12-16T21:45:46.925172+00:00"
  }
 ]
