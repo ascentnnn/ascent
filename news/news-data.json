@@ -1,5 +1,24 @@
 [
   {
+    "id": "2026-12-16-supreme-court-weighs-arizona-s-proof-of-citizenship-rules-for-voter-re",
+    "title": "Supreme Court weighs Arizona's proof-of-citizenship rules for voter registration",
+    "dek": "Justices heard more than two hours of argument on whether Arizona's 2022 citizenship checks and roll removals fit within the National Voter Registration Act.",
+    "paragraphs": [
+      "On Tuesday, December 8, 2026, the U.S. Supreme Court heard more than two hours of oral argument in a dispute over an Arizona election law. The 2022 statute bars people without citizenship documents from registering for federal elections through state forms. It also directs officials to run monthly citizenship checks and to cancel the registration of flagged voters who do not supply adequate proof within 35 days.",
+      "The case turns on the National Voter Registration Act. That federal law limits states to requesting only the information needed to register voters for federal elections. It also forbids systematic removal of ineligible voters during the 90 days before an election. Voting rights groups, including Mi Familia Vota, contend that Arizona's law breaches both limits. Their lawyers told the Court that Congress deliberately weighed easier registration against accurate rolls. They added that systematic list maintenance often relies on stale or incomplete data, which can lead to eligible voters being removed in error.",
+      "The Republican National Committee, defending the law, argued that noncitizens were never eligible to vote in the first place. On that view, they fall outside the protections the statute extends to ineligible voters. The argument drew extended questioning. Justice Elena Kagan called the reading strained and suggested most people would see noncitizens as the clearest example of ineligible voters. Justice Samuel Alito and Chief Justice John Roberts offered analogies suggesting that a noncitizen is better described as not a voter at all. Justice Sonia Sotomayor noted that documenting citizenship is harder in some states than in others.",
+      "For lawyers and students, the case is a close exercise in statutory interpretation. How the Court defines a single category, the ineligible voter, may determine how far states can go in policing registration under federal law. The RNC has said the ruling could also shape election administration ahead of 2028. A decision is expected after the Court completes its deliberations."
+    ],
+    "date": "2026-12-16T10:55:56.060740+00:00",
+    "date_label": "16 December 2026",
+    "source": "Courthouse News",
+    "source_url": "https://www.courthousenews.com/justices-tackle-arizona-playbook-for-voter-citizenship-checks/",
+    "tier": "yellow",
+    "image": "https://courthousenews.com/wp-content/uploads/2026/12/mi-familia-vota-scotus.jpeg",
+    "image_checked": true,
+    "cover": "images/news.jpg"
+  },
+  {
     "id": "2026-12-16-brazil-s-supreme-court-moves-to-uphold-law-easing-sentences-for-coup-c",
     "title": "Brazil's Supreme Court moves to uphold law easing sentences for coup convictions",
     "dek": "A majority of justices backed a law changing how penalties for crimes against democracy are calculated, which could shorten Jair Bolsonaro's term.",

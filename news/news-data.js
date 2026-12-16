@@ -1,6 +1,16 @@
 /* Generated automatically by automation/update_news.py — do not edit by hand */
 window.ASCENT_NEWS = [
   {
+    "id": "2026-12-16-supreme-court-weighs-arizona-s-proof-of-citizenship-rules-for-voter-re",
+    "title": "Supreme Court weighs Arizona's proof-of-citizenship rules for voter registration",
+    "dek": "Justices heard more than two hours of argument on whether Arizona's 2022 citizenship checks and roll removals fit within the National Voter Registration Act.",
+    "date_label": "16 December 2026",
+    "source": "Courthouse News",
+    "cover": "images/news.jpg",
+    "image": "https://courthousenews.com/wp-content/uploads/2026/12/mi-familia-vota-scotus.jpeg",
+    "tier": "yellow"
+  },
+  {
     "id": "2026-12-16-brazil-s-supreme-court-moves-to-uphold-law-easing-sentences-for-coup-c",
     "title": "Brazil's Supreme Court moves to uphold law easing sentences for coup convictions",
     "dek": "A majority of justices backed a law changing how penalties for crimes against democracy are calculated, which could shorten Jair Bolsonaro's term.",
