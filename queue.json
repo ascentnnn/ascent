@@ -2,30 +2,6 @@
  {
   "source": "Courthouse News",
   "region": "USA",
-  "title": "Alabama prison reform",
-  "url": "https://www.courthousenews.com/alabama-prison-reform/",
-  "summary": "HUNTSVILLE, Ala. — An Alabama federal court approved the joint consent decree reached between the state and the federal government over prison violence. An hour and a half before a Nov. 30 began, officials came to an agreement that aims to curtail inmate-on-inmate violence and sexual abuse, “excessive force by staff” and unsafe physical conditions in 12 men’s prisons. Over three phases, the state will require local procedures to conform with regulations, train personnel and begin internal evalua",
-  "date": "2026-12-07T23:53:32+00:00",
-  "image": "",
-  "tier": "yellow",
-  "score": 7,
-  "found": "2026-12-08T00:05:15.206124+00:00"
- },
- {
-  "source": "Courthouse News",
-  "region": "USA",
-  "title": "Nvidia stockholder suit",
-  "url": "https://www.courthousenews.com/nvidia-stockholder-suit/",
-  "summary": "DELAWARE — Shareholders filed a lawsuit against Nvidia CEO Jensen Huang, claiming he breached his obligations to them by concealing his intimate relationship with Alice Huang , who ran Megaspeed, a Singapore data-center operator and one of NVIDIA’s largest customers. The company now faces a federal securities class action and congressional and regulatory investigations, and has lost credibility, harming shareholders, the plaintiffs say.",
-  "date": "2026-12-07T23:28:54+00:00",
-  "image": "",
-  "tier": "yellow",
-  "score": 7,
-  "found": "2026-12-08T00:05:15.206124+00:00"
- },
- {
-  "source": "Courthouse News",
-  "region": "USA",
   "title": "‘Never about photography’: Prosecutors make final push in TV writer’s rape trial",
   "url": "https://www.courthousenews.com/never-about-photography-prosecutors-make-final-push-in-tv-writers-rape-trial/",
   "summary": "Eric Weinberg has maintained that he thought that all eight encounters with women he asked to model for him were consensual.",
@@ -3526,5 +3502,89 @@
   "tier": "grey",
   "score": 5,
   "found": "2026-12-15T23:25:50.905335+00:00"
+ },
+ {
+  "source": "JURIST",
+  "region": "World",
+  "title": "US federal judge dismisses leak charges against former FBI director James Comey",
+  "url": "https://www.jurist.org/news/2026/12/us-federal-judge-dismisses-leak-charges-against-former-fbi-director-james-comey/",
+  "summary": "A US federal judge on Monday dismissed charges against former FBI director James Comey for allegedly leaking classified information to the New York Times in 2016, finding that the statute of limitations had expired. Judge Trevor McFadden of the US District Court for the District of Columbia ruled that federal prosecutors could not invoke an […] The post US federal judge dismisses leak charges against former FBI director James Comey appeared first on JURIST - News .",
+  "date": "2026-12-16T00:12:19+00:00",
+  "image": "",
+  "tier": "yellow",
+  "score": 8,
+  "found": "2026-12-16T01:20:54.030109+00:00"
+ },
+ {
+  "source": "JURIST",
+  "region": "World",
+  "title": "European Parliament calls for end to Hungary rule of law proceedings despite rights concerns",
+  "url": "https://www.jurist.org/news/2026/12/european-parliament-calls-for-end-to-hungary-rule-of-law-proceedings-despite-rights-concerns/",
+  "summary": "The European Parliament voted Tuesday to recommend ending proceedings against Hungary under Article 7 of the Treaty on European Union, despite warnings from Human Rights Watch (HRW) that continued scrutiny remains necessary to safeguard the country’s democratic reforms. The nonbinding resolution, adopted by 293 votes to 178 with 166 abstentions, calls on the Council of […] The post European Parliament calls for end to Hungary rule of law proceedings despite rights concerns appeared first on JURI",
+  "date": "2026-12-16T00:05:52+00:00",
+  "image": "",
+  "tier": "yellow",
+  "score": 7,
+  "found": "2026-12-16T01:20:54.030109+00:00"
+ },
+ {
+  "source": "JURIST",
+  "region": "World",
+  "title": "US Supreme Court declines to hear cases over Ten Commandments displays in Texas and Louisiana classrooms",
+  "url": "https://www.jurist.org/news/2026/12/us-supreme-court-declines-to-hear-cases-over-ten-commandments-displays-in-texas-and-louisiana-classrooms/",
+  "summary": "The US Supreme Court on Monday declined without comment to hear two cases involving laws requiring public schools in Texas and Louisiana to display the Ten Commandments in classrooms, leaving both laws in effect. The court’s denial of review leaves intact a 9-8 decision by the US Court of Appeals for the Fifth Circuit, which […] The post US Supreme Court declines to hear cases over Ten Commandments displays in Texas and Louisiana classrooms appeared first on JURIST - News .",
+  "date": "2026-12-15T23:57:22+00:00",
+  "image": "",
+  "tier": "yellow",
+  "score": 8,
+  "found": "2026-12-16T01:20:54.030109+00:00"
+ },
+ {
+  "source": "Courthouse News",
+  "region": "USA",
+  "title": "Joe Gibbs Racing and Spire push to resolve racing trade secrets case",
+  "url": "https://www.courthousenews.com/joe-gibbs-racing-and-spire-push-to-resolve-racing-trade-secrets-case/",
+  "summary": "The judge pressured Joe Gibbs Racing to better define its trade secrets before the case goes to a jury.",
+  "date": "2026-12-16T00:45:40+00:00",
+  "image": "",
+  "tier": "grey",
+  "score": 4,
+  "found": "2026-12-16T01:20:54.030109+00:00"
+ },
+ {
+  "source": "Courthouse News",
+  "region": "USA",
+  "title": "Trump campaign, Colorado YouTuber settle election defamation claims with ex-Dominion employee",
+  "url": "https://www.courthousenews.com/trump-campaign-colorado-youtuber-settle-election-defamation-claims-with-ex-dominion-employee/",
+  "summary": "A former Dominion Voting Systems employee sued the Trump campaign and several others in 2020, claiming they falsely accused him of rigging the 2020 election.",
+  "date": "2026-12-16T00:12:50+00:00",
+  "image": "",
+  "tier": "grey",
+  "score": 5,
+  "found": "2026-12-16T01:20:54.030109+00:00"
+ },
+ {
+  "source": "SCOTUSblog",
+  "region": "USA",
+  "title": "Court declines request from female wrestler seeking to avoid competing against transgender girls",
+  "url": "https://www.scotusblog.com/2026/12/court-declines-request-from-female-wrestler-seeking-to-avoid-competing-against-transgender-girls/",
+  "summary": "",
+  "date": "2026-12-16T00:12:10+00:00",
+  "image": "https://cdn.sanity.io/images/pito4za5/production/2d93364358b0800e3f153f758998bd904fc9a4d6-1024x683.jpg?w=1200&fit=max",
+  "tier": "yellow",
+  "score": 6,
+  "found": "2026-12-16T01:20:54.030109+00:00"
+ },
+ {
+  "source": "Above the Law",
+  "region": "USA",
+  "title": "Who Feeds The Most Clerks To SCOTUS? It’s A Tie.",
+  "url": "https://abovethelaw.com/2026/12/who-feeds-the-most-clerks-to-scotus-its-a-tie/",
+  "summary": "A breakdown of feeder judges. The post Who Feeds The Most Clerks To SCOTUS? It’s A Tie. appeared first on Above the Law .",
+  "date": "2026-12-15T23:45:00+00:00",
+  "image": "",
+  "tier": "grey",
+  "score": 4,
+  "found": "2026-12-16T01:20:54.030109+00:00"
  }
 ]
