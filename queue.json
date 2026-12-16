@@ -1,29 +1,5 @@
 [
  {
-  "source": "Above the Law",
-  "region": "USA",
-  "title": "General Counsel Discover Horror Of Every Idiot Executive Deciding ChatGPT Is Their Lawyer",
-  "url": "https://abovethelaw.com/2026/12/general-counsel-discover-horror-of-every-idiot-executive-deciding-chatgpt-is-their-lawyer/",
-  "summary": "Shadow IT gives way to Shadow GC. The post General Counsel Discover Horror Of Every Idiot Executive Deciding ChatGPT Is Their Lawyer appeared first on Above the Law .",
-  "date": "2026-12-08T22:34:00+00:00",
-  "image": "",
-  "tier": "grey",
-  "score": 5,
-  "found": "2026-12-08T23:07:25.756265+00:00"
- },
- {
-  "source": "Above the Law",
-  "region": "USA",
-  "title": "Gibson Dunn Re-Ups Its Special Bonuses",
-  "url": "https://abovethelaw.com/2026/12/gibson-dunn-re-ups-its-special-bonuses/",
-  "summary": "They're not about to be left behind. The post Gibson Dunn Re-Ups Its Special Bonuses appeared first on Above the Law .",
-  "date": "2026-12-08T22:03:00+00:00",
-  "image": "",
-  "tier": "grey",
-  "score": 4,
-  "found": "2026-12-08T23:07:25.756265+00:00"
- },
- {
   "source": "Courthouse News",
   "region": "USA",
   "title": "Trial opens for soldier who won $400,000 betting on Maduro capture",
@@ -3550,5 +3526,29 @@
   "tier": "grey",
   "score": 4,
   "found": "2026-12-16T22:42:31.546333+00:00"
+ },
+ {
+  "source": "Courthouse News",
+  "region": "USA",
+  "title": "California police chase uncovers more than $200M worth of stolen Nvidia chips",
+  "url": "https://www.courthousenews.com/california-police-chase-uncovers-more-than-200m-worth-of-stolen-nvidia-chips/",
+  "summary": "The six biggest railroads reported more than 75,000 thefts last year involving goods worth more than $200 million, according to a trade group.",
+  "date": "2026-12-16T23:30:16+00:00",
+  "image": "",
+  "tier": "grey",
+  "score": 4,
+  "found": "2026-12-16T23:40:46.235224+00:00"
+ },
+ {
+  "source": "Above the Law",
+  "region": "USA",
+  "title": "Two Schools Lap The Field For SCOTUS Clerks",
+  "url": "https://abovethelaw.com/2026/12/two-schools-lap-the-field-for-scotus-clerks/",
+  "summary": "Over five terms, the top spot came down to a single clerkship. The post Two Schools Lap The Field For SCOTUS Clerks appeared first on Above the Law .",
+  "date": "2026-12-16T23:32:00+00:00",
+  "image": "",
+  "tier": "grey",
+  "score": 4,
+  "found": "2026-12-16T23:40:46.235224+00:00"
  }
 ]
