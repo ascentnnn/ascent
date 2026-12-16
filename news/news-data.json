@@ -1,5 +1,25 @@
 [
   {
+    "id": "2026-12-16-brazil-s-supreme-court-moves-to-uphold-law-easing-sentences-for-coup-c",
+    "title": "Brazil's Supreme Court moves to uphold law easing sentences for coup convictions",
+    "dek": "A majority of justices backed a law changing how penalties for crimes against democracy are calculated, which could shorten Jair Bolsonaro's term.",
+    "paragraphs": [
+      "Brazil's Supreme Court secured a majority on Tuesday to uphold a law that may reduce the prison sentence of former President Jair Bolsonaro. The vote stood at seven to none in a virtual session due to close that night. More than 450 people convicted over the coup plot that led to the Jan. 8, 2023, attacks on Congress, the Supreme Court and the presidential palace could also benefit, though judges will review each sentence on its own terms.",
+      "Congress approved the law in December 2025, overrode President Luiz Inácio Lula da Silva's veto in April, and Senate President Davi Alcolumbre promulgated it in May. Where the crimes of coup d'état and violent abolition of the democratic rule of law arise in the same context, judges no longer add the two penalties together. They apply the heavier one and raise it by between one-sixth and one-half. Participants in a crowd who neither funded nor led the acts may have sentences cut by one-third to two-thirds, and those convicted can move to less restrictive conditions after serving one-sixth of their term if they meet other legal requirements.",
+      "Four lawsuits from the Brazilian Press Association, the Democratic Labor Party and two left-wing party federations challenged the legislative process and argued the cuts weakened constitutional safeguards for democracy. Justice Alexandre de Moraes found that Congress may set sentencing rules and that the convictions themselves stand. The lighter treatment applies only when a single act or omission produces both crimes; separate acts still require cumulative sentences.",
+      "For students of constitutional and criminal law, the ruling draws a line between legislative control over penalties and protection of the democratic order. According to a constitutional law professor, the majority leaves Congress wide room on sentencing while barring amnesty and pardons for attacks on democracy. How far reductions may go remains open, and Justice Flávio Dino suggested the court could revisit the law if democracy proves insufficiently protected.",
+      "Justice de Moraes will apply the single-act distinction when reviewing Bolsonaro's sentence of 27 years and three months."
+    ],
+    "date": "2026-12-16T01:20:54.030109+00:00",
+    "date_label": "16 December 2026",
+    "source": "Courthouse News",
+    "source_url": "https://www.courthousenews.com/brazil-supreme-court-backs-law-that-could-shorten-bolsonaros-prison-term/",
+    "tier": "red",
+    "image": "https://imagedelivery.net/wKQ19LTSBT0ARz08tkssqQ/www.courthousenews.com/2025/11/AP25326378674761.jpg/w=1097,h=731,fit=scale-down",
+    "image_checked": true,
+    "cover": "images/news.jpg"
+  },
+  {
     "id": "2026-12-15-india-s-parliament-passes-delimitation-overhaul-leaving-vote-equality",
     "title": "India's Parliament passes delimitation overhaul, leaving vote equality questions open",
     "dek": "A revised constitutional amendment guaranteeing every state more Lok Sabha seats cleared both Houses and now awaits ratification by the states.",

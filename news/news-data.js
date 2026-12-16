@@ -1,6 +1,16 @@
 /* Generated automatically by automation/update_news.py — do not edit by hand */
 window.ASCENT_NEWS = [
   {
+    "id": "2026-12-16-brazil-s-supreme-court-moves-to-uphold-law-easing-sentences-for-coup-c",
+    "title": "Brazil's Supreme Court moves to uphold law easing sentences for coup convictions",
+    "dek": "A majority of justices backed a law changing how penalties for crimes against democracy are calculated, which could shorten Jair Bolsonaro's term.",
+    "date_label": "16 December 2026",
+    "source": "Courthouse News",
+    "cover": "images/news.jpg",
+    "image": "https://imagedelivery.net/wKQ19LTSBT0ARz08tkssqQ/www.courthousenews.com/2025/11/AP25326378674761.jpg/w=1097,h=731,fit=scale-down",
+    "tier": "red"
+  },
+  {
     "id": "2026-12-15-india-s-parliament-passes-delimitation-overhaul-leaving-vote-equality",
     "title": "India's Parliament passes delimitation overhaul, leaving vote equality questions open",
     "dek": "A revised constitutional amendment guaranteeing every state more Lok Sabha seats cleared both Houses and now awaits ratification by the states.",
