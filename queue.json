@@ -1,17 +1,5 @@
 [
  {
-  "source": "JURIST",
-  "region": "World",
-  "title": "Brazil’s Congress should reject proposal allowing teenagers to be tried as adults, HRW says",
-  "url": "https://www.jurist.org/news/2026/12/brazils-congress-should-reject-proposal-allowing-teenagers-to-be-tried-as-adults-hrw-says/",
-  "summary": "Human Rights Watch (HRW) on Monday urged Brazil’s Congress to reject an amendment to the Constitution that would allow 16- and 17-year-olds to be tried as adults in certain civil and criminal cases. Emphasizing the importance of protecting teenagers from being tried as adults in certain cases, Andrea Carvalho, Brazil researcher at HRW stated: The […] The post Brazil’s Congress should reject proposal allowing teenagers to be tried as adults, HRW says appeared first on JURIST - News .",
-  "date": "2026-12-08T05:15:13+00:00",
-  "image": "",
-  "tier": "yellow",
-  "score": 6,
-  "found": "2026-12-08T05:18:55.809457+00:00"
- },
- {
   "source": "The Guardian",
   "region": "World",
   "title": "Australian man accused of murdering Thai teenager found in suitcase claims ‘she tried to kill me’ as trial begins",
@@ -3550,5 +3538,17 @@
   "tier": "grey",
   "score": 5,
   "found": "2026-12-16T03:50:03.243473+00:00"
+ },
+ {
+  "source": "JURIST",
+  "region": "World",
+  "title": "Rights group calls for Armenia to amend phone registration bill over data privacy concerns",
+  "url": "https://www.jurist.org/news/2026/12/rights-group-calls-for-armenia-to-reject-or-modify-phone-registration-bill-under-data-privacy-concerns/",
+  "summary": "Human Rights Watch (HRW) on Monday called for Armenia’s parliament to reject a mandatory phone registration bill unless lawmakers are willing to meaningfully revise the new policy to protect privacy of its citizens and ensure fair access to communications. Giorgi Gogia, deputy Europe and Central Asia director at HRW voiced concerns over the bill and […] The post Rights group calls for Armenia to amend phone registration bill over data privacy concerns appeared first on JURIST - News .",
+  "date": "2026-12-16T05:06:50+00:00",
+  "image": "",
+  "tier": "yellow",
+  "score": 6,
+  "found": "2026-12-16T05:48:05.966010+00:00"
  }
 ]
