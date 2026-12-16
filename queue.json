@@ -1,41 +1,5 @@
 [
  {
-  "source": "SCOTUSblog",
-  "region": "USA",
-  "title": "The Roberts court’s treatment of precedent",
-  "url": "https://www.scotusblog.com/2026/12/the-roberts-courts-treatment-of-precedent/",
-  "summary": "",
-  "date": "2026-12-08T14:30:00+00:00",
-  "image": "https://cdn.sanity.io/images/pito4za5/production/dccdbb1d3104ca0206c9b19b54216d8d6cfb0999-1024x683.jpg?w=1200&fit=max",
-  "tier": "grey",
-  "score": 6,
-  "found": "2026-12-08T15:14:06.642180+00:00"
- },
- {
-  "source": "SCOTUSblog",
-  "region": "USA",
-  "title": "Opinion(s) coming on Wednesday",
-  "url": "https://www.scotusblog.com/2026/12/opinion-announcements-coming-on-wednesday/",
-  "summary": "Plus, key takeaways from Monday’s order list",
-  "date": "2026-12-08T14:00:00+00:00",
-  "image": "https://cdn.sanity.io/images/pito4za5/production/d9859e7706474213efb48f53e5f281d6f579f544-2560x1708.jpg?w=1200&fit=max",
-  "tier": "yellow",
-  "score": 6,
-  "found": "2026-12-08T15:14:06.642180+00:00"
- },
- {
-  "source": "Above the Law",
-  "region": "USA",
-  "title": "Morning Docket: 12.08.26",
-  "url": "https://abovethelaw.com/2026/12/morning-docket-12-08-26/",
-  "summary": "* Cleveland pitcher convicted in gambling case. [ Law360 ] * Supreme Court considered if parents should have more of a say over kids who’ve already been driven away by their parents. [ Bloomberg Law News ] * Nvidia chief legal officer has… no idea what Jensen Huang was thinking. [ CNBC ] * Trump plans to use TikTok settlement to fund his various vanity projects, which is… not legal. [ NBC ] * New permitting law already being invoked to allow Trump to destroy golf course. Just amazing work by the",
-  "date": "2026-12-08T13:58:17+00:00",
-  "image": "",
-  "tier": "grey",
-  "score": 4,
-  "found": "2026-12-08T15:14:06.642180+00:00"
- },
- {
   "source": "JURIST",
   "region": "World",
   "title": "UN Secretary-General calls for increased collaboration to guarantee water security for all countries",
@@ -3550,5 +3514,41 @@
   "tier": "grey",
   "score": 5,
   "found": "2026-12-16T14:56:13.613481+00:00"
+ },
+ {
+  "source": "Courthouse News",
+  "region": "USA",
+  "title": "Big Pharma cries foul over Tennessee law on federal drug discounts",
+  "url": "https://www.courthousenews.com/big-pharma-cries-foul-over-tennessee-law-on-federal-drug-discounts/",
+  "summary": "AbbVie, the maker of Botox, sued the state over what it claims is meddling with a federal prescription rebate program.",
+  "date": "2026-12-16T15:27:07+00:00",
+  "image": "",
+  "tier": "yellow",
+  "score": 6,
+  "found": "2026-12-16T15:47:37.005736+00:00"
+ },
+ {
+  "source": "SCOTUSblog",
+  "region": "USA",
+  "title": "How best to resolve the court’s latest election law case",
+  "url": "https://www.scotusblog.com/2026/12/how-best-to-resolve-the-courts-latest-election-law-case/",
+  "summary": "",
+  "date": "2026-12-16T15:00:00+00:00",
+  "image": "https://cdn.sanity.io/images/pito4za5/production/60e331bbfd4610feb3856c023e3a2c7c7601a2cf-4032x2690.jpg?w=1200&fit=max",
+  "tier": "yellow",
+  "score": 6,
+  "found": "2026-12-16T15:47:37.005736+00:00"
+ },
+ {
+  "source": "Above the Law",
+  "region": "USA",
+  "title": "IP Powerhouse Rings In 2027 With Associate Salaries Up To $455K",
+  "url": "https://abovethelaw.com/2026/12/ip-powerhouse-rings-in-2027-with-associate-salaries-up-to-455k/",
+  "summary": "Finnegan is matching Milbank for all U.S. associates starting January 1. The post IP Powerhouse Rings In 2027 With Associate Salaries Up To $455K appeared first on Above the Law .",
+  "date": "2026-12-16T15:43:00+00:00",
+  "image": "",
+  "tier": "grey",
+  "score": 4,
+  "found": "2026-12-16T15:47:37.005736+00:00"
  }
 ]
