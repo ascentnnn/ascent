@@ -2,66 +2,6 @@
  {
   "source": "Courthouse News",
   "region": "USA",
-  "title": "Trial opens for soldier who won $400,000 betting on Maduro capture",
-  "url": "https://www.courthousenews.com/trial-opens-for-soldier-who-won-400000-betting-on-maduro-capture/",
-  "summary": "Federal prosecutors say a veteran Army solider involved in the top secret January raid and arrest of Nicolas Maduro abused his insider knowledge about the raid to place highly profitable bets on Polymarket.",
-  "date": "2026-12-08T23:37:03+00:00",
-  "image": "",
-  "tier": "yellow",
-  "score": 7,
-  "found": "2026-12-09T00:08:38.369613+00:00"
- },
- {
-  "source": "Courthouse News",
-  "region": "USA",
-  "title": "Ninth Circuit holds firm in ruling Noem unlawfully ended Venezuelan migrant protections",
-  "url": "https://www.courthousenews.com/ninth-circuit-holds-firm-in-ruling-noem-unlawfully-ended-venezuelan-migrant-protections/",
-  "summary": "In a case that has ping-ponged between California federal courts and SCOTUS, the appellate court maintains that vacating Venezuela’s TPS designation was unlawful.",
-  "date": "2026-12-08T23:09:58+00:00",
-  "image": "",
-  "tier": "yellow",
-  "score": 6,
-  "found": "2026-12-09T00:08:38.369613+00:00"
- },
- {
-  "source": "Above the Law",
-  "region": "USA",
-  "title": "The Wall Street Law Firm That Sent Its Name Partner To The White House",
-  "url": "https://abovethelaw.com/2026/12/the-wall-street-law-firm-that-sent-its-name-partner-to-the-white-house/",
-  "summary": "It was a future president's 'relaunching pad.' The post The Wall Street Law Firm That Sent Its Name Partner To The White House appeared first on Above the Law .",
-  "date": "2026-12-08T23:31:00+00:00",
-  "image": "",
-  "tier": "grey",
-  "score": 4,
-  "found": "2026-12-09T00:08:38.369613+00:00"
- },
- {
-  "source": "Above the Law",
-  "region": "USA",
-  "title": "Milbank Responds To Associate Compensation Wars",
-  "url": "https://abovethelaw.com/2026/12/milbank-responds-to-associate-compensation-wars/",
-  "summary": "Of course Milbank did the math. The post Milbank Responds To Associate Compensation Wars appeared first on Above the Law .",
-  "date": "2026-12-08T23:08:36+00:00",
-  "image": "",
-  "tier": "yellow",
-  "score": 6,
-  "found": "2026-12-09T00:08:38.369613+00:00"
- },
- {
-  "source": "Above the Law",
-  "region": "USA",
-  "title": "Disrupting The AI ‘Advantage’",
-  "url": "https://abovethelaw.com/2026/12/disrupting-the-ai-advantage/",
-  "summary": "Breaking the link between classroom (mis)use and exam. The post Disrupting The AI ‘Advantage’ appeared first on Above the Law .",
-  "date": "2026-12-08T21:01:00+00:00",
-  "image": "",
-  "tier": "grey",
-  "score": 3,
-  "found": "2026-12-09T00:08:38.369613+00:00"
- },
- {
-  "source": "Courthouse News",
-  "region": "USA",
   "title": "TV writer’s attorney argues encounters were consensual",
   "url": "https://www.courthousenews.com/tv-writers-attorney-argues-encounters-were-consensual/",
   "summary": "Prosecutors say Eric Weinberg lured eight women to his home, promising to tastefully photograph them, and then proceeded to assault them.",
@@ -3550,5 +3490,41 @@
   "tier": "grey",
   "score": 4,
   "found": "2026-12-16T23:40:46.235224+00:00"
+ },
+ {
+  "source": "JURIST",
+  "region": "World",
+  "title": "UN experts urge Ghana to honor its anti-torture commitments after a decade of inaction",
+  "url": "https://www.jurist.org/news/2026/12/un-experts-challenge-ghana-to-honour-its-anti-torture-commitments-after-a-decade-of-inaction/",
+  "summary": "United Nations (UN) human rights experts on Tuesday renewed calls for the government of Ghana to establish an independent National Preventive Mechanism (NPM) to safeguard the dignity and fundamental rights of persons deprived of their liberty, ten years after Ghana ratified an international treaty aimed at preventing torture and other forms of inhuman treatment. Notably, […] The post UN experts urge Ghana to honor its anti-torture commitments after a decade of inaction appeared first on JURIST -",
+  "date": "2026-12-16T23:56:19+00:00",
+  "image": "",
+  "tier": "grey",
+  "score": 5,
+  "found": "2026-12-17T01:02:33.056170+00:00"
+ },
+ {
+  "source": "The Guardian",
+  "region": "World",
+  "title": "Lower the bar for compensation for those wrongfully convicted, says Law Commission",
+  "url": "https://www.theguardian.com/law/2026/dec/17/compensation-wrongfully-convicted-law-commission",
+  "summary": "Proposed changes set out ‘principled and humane response’ to miscarriages of justice including removal of caps on payments People who have been wrongfully convicted should no longer have to prove their innocence to get compensation, the Law Commission is urging. Currently, people who have had their conviction overturned have to prove beyond reasonable doubt that they did not commit an offence. Continue reading...",
+  "date": "2026-12-17T00:01:58+00:00",
+  "image": "https://i.guim.co.uk/img/media/00c1de4ba03f6807582e6a7932fadc08aaf73c71/704_0_6662_5331/master/6662.jpg?width=140&quality=85&auto=format&fit=max&s=56d1921851173799d86cc3bc1eb07852",
+  "tier": "yellow",
+  "score": 7,
+  "found": "2026-12-17T01:02:33.056170+00:00"
+ },
+ {
+  "source": "Courthouse News",
+  "region": "USA",
+  "title": "Republicans take aim at court packing as Democrats hint at reform in new Congress",
+  "url": "https://www.courthousenews.com/republicans-take-aim-at-court-packing-as-democrats-hint-at-court-reform-in-new-congress/",
+  "summary": "A group of three experts agreed before the Senate Judiciary Committee that expanding the court would not address public’s distrust in the high court, but could not agree on potential changes that could.",
+  "date": "2026-12-17T00:44:04+00:00",
+  "image": "",
+  "tier": "yellow",
+  "score": 6,
+  "found": "2026-12-17T01:02:33.056170+00:00"
  }
 ]
