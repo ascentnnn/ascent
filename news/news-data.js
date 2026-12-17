@@ -1,6 +1,16 @@
 /* Generated automatically by automation/update_news.py — do not edit by hand */
 window.ASCENT_NEWS = [
   {
+    "id": "2026-12-17-judge-weighs-maduro-s-bid-for-head-of-state-immunity-in-us-drug-and-to",
+    "title": "Judge weighs Maduro's bid for head-of-state immunity in US drug and torture case",
+    "dek": "A Manhattan federal judge heard arguments on whether Nicolás Maduro's former office shields him from prosecution and reserved her decision.",
+    "date_label": "17 December 2026",
+    "source": "Courthouse News",
+    "cover": "images/news.jpg",
+    "image": "https://imagedelivery.net/wKQ19LTSBT0ARz08tkssqQ/www.courthousenews.com/2025/01/nicolas-maduro-and-wife-at-swearing-in-venezuela.jpg/w=1096,h=731,fit=scale-down",
+    "tier": "red"
+  },
+  {
     "id": "2026-12-16-supreme-court-weighs-arizona-s-proof-of-citizenship-rules-for-voter-re",
     "title": "Supreme Court weighs Arizona's proof-of-citizenship rules for voter registration",
     "dek": "Justices heard more than two hours of argument on whether Arizona's 2022 citizenship checks and roll removals fit within the National Voter Registration Act.",
