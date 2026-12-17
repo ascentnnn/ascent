@@ -3562,5 +3562,29 @@
   "tier": "yellow",
   "score": 6,
   "found": "2026-12-17T14:54:17.689690+00:00"
+ },
+ {
+  "source": "SCOTUSblog",
+  "region": "USA",
+  "title": "Who writes the Supreme Court's unsigned emergency orders?",
+  "url": "https://www.scotusblog.com/2026/12/who-writes-the-supreme-courts-unsigned-emergency-orders/",
+  "summary": "",
+  "date": "2026-12-17T15:00:00+00:00",
+  "image": "https://cdn.sanity.io/images/pito4za5/production/0f828e99fd126f3b86c792dc6fd0de4c8bf8443c-1024x683.jpg?w=1200&fit=max",
+  "tier": "yellow",
+  "score": 6,
+  "found": "2026-12-17T15:47:36.518995+00:00"
+ },
+ {
+  "source": "Above the Law",
+  "region": "USA",
+  "title": "What Should Healthcare Leaders Learn From California’s New Workplace Violence Law?",
+  "url": "https://medcitynews.com/2026/12/what-should-healthcare-leaders-learn-from-californias-new-workplace-violence-law/",
+  "summary": "Under the new state law, hospitals will be required to implement automated weapons screenings and maintain security staffing at their main public entrance, emergency department entrance, and labor and delivery entrance. The post What Should Healthcare Leaders Learn From California’s New Workplace Violence Law? appeared first on Above the Law .",
+  "date": "2026-12-17T15:04:00+00:00",
+  "image": "",
+  "tier": "yellow",
+  "score": 6,
+  "found": "2026-12-17T15:47:36.518995+00:00"
  }
 ]
