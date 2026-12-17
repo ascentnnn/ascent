@@ -2,42 +2,6 @@
  {
   "source": "Courthouse News",
   "region": "USA",
-  "title": "Ex-NBA guard Malik Beasley pleads guilty in gambling scheme",
-  "url": "https://www.courthousenews.com/ex-nba-guard-malik-beasley-pleads-guilty-in-gambling-scheme/",
-  "summary": "Prosecutors say Beasley agreed to change his performance in 2024 games in exchange for bribes.",
-  "date": "2026-12-09T20:24:11+00:00",
-  "image": "",
-  "tier": "grey",
-  "score": 5,
-  "found": "2026-12-09T20:30:13.847533+00:00"
- },
- {
-  "source": "Courthouse News",
-  "region": "USA",
-  "title": "Man who planned church shooting over involuntary celibacy argues for lower sentence",
-  "url": "https://www.courthousenews.com/man-who-planned-church-shooting-over-involuntary-celibacy-argues-for-lower-sentence/",
-  "summary": "A senior appellate judge seemed unconvinced that planning to shoot churchgoers didn't amount to religious obstruction.",
-  "date": "2026-12-09T19:35:47+00:00",
-  "image": "",
-  "tier": "yellow",
-  "score": 6,
-  "found": "2026-12-09T20:30:13.847533+00:00"
- },
- {
-  "source": "Above the Law",
-  "region": "USA",
-  "title": "Debevoise Delivers A $155K Holiday Bonus Package",
-  "url": "https://abovethelaw.com/2026/12/debevoise-delivers-a-155k-holiday-bonus-package/",
-  "summary": "The firm matches Cravath’s year-end and special bonus scales and sets 2027 base salaries up to $455,000. The post Debevoise Delivers A $155K Holiday Bonus Package appeared first on Above the Law .",
-  "date": "2026-12-09T19:32:00+00:00",
-  "image": "",
-  "tier": "grey",
-  "score": 5,
-  "found": "2026-12-09T20:30:13.847533+00:00"
- },
- {
-  "source": "Courthouse News",
-  "region": "USA",
   "title": "Minnesota Supreme Court lowers bar for workplace whistleblower retaliation claims",
   "url": "https://www.courthousenews.com/minnesota-supreme-court-lowers-bar-for-proving-workplace-whistleblower-retaliation/",
   "summary": "The previous framework was established in 1973 and has been controversial among courts and worker advocacy groups for years.",
@@ -3550,5 +3514,65 @@
   "tier": "grey",
   "score": 4,
   "found": "2026-12-17T19:45:22.528988+00:00"
+ },
+ {
+  "source": "Courthouse News",
+  "region": "USA",
+  "title": "‘Like a slot machine’: EU fines TikTok $2B over addictive design",
+  "url": "https://www.courthousenews.com/like-a-slot-machine-eu-fines-tiktok-2b-over-addictive-design/",
+  "summary": "European regulators are using an online safety law to curb TikTok addiction as millions of Europeans spend hours each day scrolling through TikTok's short videos.",
+  "date": "2026-12-17T20:42:18+00:00",
+  "image": "",
+  "tier": "yellow",
+  "score": 8,
+  "found": "2026-12-17T20:46:20.448418+00:00"
+ },
+ {
+  "source": "Courthouse News",
+  "region": "USA",
+  "title": "Interest rate spike, AI effects not disclosed in business development company merger: Lawsuit",
+  "url": "https://www.courthousenews.com/interest-rate-spike-ai-effects-not-disclosed-in-business-development-company-merger-lawsuit/",
+  "summary": "Shareholders say a New York company failed to reflect the increased credit risk borrowers would face after a spike in interest rates, as well as the effects of artificial intelligence, in connection to a merger.",
+  "date": "2026-12-17T20:23:42+00:00",
+  "image": "",
+  "tier": "grey",
+  "score": 5,
+  "found": "2026-12-17T20:46:20.448418+00:00"
+ },
+ {
+  "source": "Courthouse News",
+  "region": "USA",
+  "title": "Senate blasts Commerce secretary over failures in Nvidia microchip smuggling scandal",
+  "url": "https://www.courthousenews.com/senate-blasts-commerce-secretary-over-failures-in-nvidia-microchip-smuggling-scandal/",
+  "summary": "Republicans clapped back at Secretary Howard Lutnick’s suggestion that it was unnecessary to add MegaSpeed, the AI company at the heart of the scandal, to a government blacklist.",
+  "date": "2026-12-17T20:12:22+00:00",
+  "image": "",
+  "tier": "grey",
+  "score": 4,
+  "found": "2026-12-17T20:46:20.448418+00:00"
+ },
+ {
+  "source": "Courthouse News",
+  "region": "USA",
+  "title": "Federal judge sentences Colorado man who planned to join ISIS to 4.5 years in prison",
+  "url": "https://www.courthousenews.com/federal-judge-sentences-colorado-man-who-planned-to-join-isis-to-4-5-years-in-prison/",
+  "summary": "Law enforcement arrested Davin Daniel Meyer three years ago at Denver International Airport, where he planned to travel to Iraq via Turkey to join the terrorist organization ISIS.",
+  "date": "2026-12-17T20:03:04+00:00",
+  "image": "",
+  "tier": "grey",
+  "score": 5,
+  "found": "2026-12-17T20:46:20.448418+00:00"
+ },
+ {
+  "source": "Above the Law",
+  "region": "USA",
+  "title": "Jenner & Block Makes History With New Co-Chair After Trump Fight",
+  "url": "https://abovethelaw.com/2026/12/jenner-block-makes-history-with-new-co-chair-after-trump-fight/",
+  "summary": "Katya Jestin will become the first woman to lead the firm as it moves to a two-chair model. The post Jenner & Block Makes History With New Co-Chair After Trump Fight appeared first on Above the Law .",
+  "date": "2026-12-17T20:15:00+00:00",
+  "image": "",
+  "tier": "yellow",
+  "score": 6,
+  "found": "2026-12-17T20:46:20.448418+00:00"
  }
 ]
