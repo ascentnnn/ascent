@@ -3574,5 +3574,65 @@
   "tier": "yellow",
   "score": 6,
   "found": "2026-12-17T20:46:20.448418+00:00"
+ },
+ {
+  "source": "Courthouse News",
+  "region": "USA",
+  "title": "New York high court bars judges from requiring appeal waivers",
+  "url": "https://www.courthousenews.com/new-york-high-court-bars-judges-from-requiring-appeal-waivers/",
+  "summary": "The court barred the practice to prevent trial judges from appearing to advocate for a particular outcome or shield their rulings from appellate review.",
+  "date": "2026-12-17T21:37:19+00:00",
+  "image": "",
+  "tier": "yellow",
+  "score": 7,
+  "found": "2026-12-17T21:45:16.059591+00:00"
+ },
+ {
+  "source": "Courthouse News",
+  "region": "USA",
+  "title": "California sues feds for over $2 billion in delayed Medicaid funding",
+  "url": "https://www.courthousenews.com/california-sues-feds-for-over-2-billion-in-delayed-medicaid-funding/",
+  "summary": "The state claims the federal government is punishing its political opposition by deferring funding for in-home care.",
+  "date": "2026-12-17T21:10:18+00:00",
+  "image": "",
+  "tier": "yellow",
+  "score": 6,
+  "found": "2026-12-17T21:45:16.059591+00:00"
+ },
+ {
+  "source": "Courthouse News",
+  "region": "USA",
+  "title": "Fifth Circuit rules Media Matters doesn’t have to hand over donor records in X lawsuit",
+  "url": "https://www.courthousenews.com/fifth-circuit-rules-media-matters-doesnt-have-to-hand-over-donor-records-in-x-lawsuit/",
+  "summary": "The watchdog group objected to having to reveal the identities of its donors to Elon Musk's social media company.",
+  "date": "2026-12-17T21:05:13+00:00",
+  "image": "",
+  "tier": "yellow",
+  "score": 6,
+  "found": "2026-12-17T21:45:16.059591+00:00"
+ },
+ {
+  "source": "Courthouse News",
+  "region": "USA",
+  "title": "Deliberations begin in Army soldier’s Polymarket insider trading trial",
+  "url": "https://www.courthousenews.com/deliberations-begin-in-army-soldiers-polymarket-insider-trading-trial/",
+  "summary": "Prosecutors say an Army Special Forces master sergeant is guilty of using classified and nonpublic military information to enrich himself through online wagers that won him a 1,200% return.",
+  "date": "2026-12-17T20:59:14+00:00",
+  "image": "",
+  "tier": "yellow",
+  "score": 7,
+  "found": "2026-12-17T21:45:16.059591+00:00"
+ },
+ {
+  "source": "Above the Law",
+  "region": "USA",
+  "title": "Sometimes Your Mentor Is Opposing Counsel",
+  "url": "https://abovethelaw.com/2026/12/sometimes-your-mentor-is-opposing-counsel/",
+  "summary": "If you’re a young litigator looking for a mentor, take a look at the service list. The post Sometimes Your Mentor Is Opposing Counsel appeared first on Above the Law .",
+  "date": "2026-12-17T21:04:00+00:00",
+  "image": "",
+  "tier": "grey",
+  "score": 4,
+  "found": "2026-12-17T21:45:16.059591+00:00"
  }
 ]
