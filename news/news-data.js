@@ -1,6 +1,16 @@
 /* Generated automatically by automation/update_news.py — do not edit by hand */
 window.ASCENT_NEWS = [
   {
+    "id": "2026-12-17-congress-overrides-trump-veto-making-epstein-records-bill-law",
+    "title": "Congress overrides Trump veto, making Epstein records bill law",
+    "dek": "Lawmakers in both chambers voted overwhelmingly to enact a bill expanding enforcement of Epstein disclosures, and the Justice Department has signaled a court fight.",
+    "date_label": "17 December 2026",
+    "source": "Courthouse News",
+    "cover": "images/news.jpg",
+    "image": "https://www.courthousenews.com/wp-content/uploads/2026/12/congress-epstein.jpg",
+    "tier": "red"
+  },
+  {
     "id": "2026-12-17-judge-weighs-maduro-s-bid-for-head-of-state-immunity-in-us-drug-and-to",
     "title": "Judge weighs Maduro's bid for head-of-state immunity in US drug and torture case",
     "dek": "A Manhattan federal judge heard arguments on whether Nicolás Maduro's former office shields him from prosecution and reserved her decision.",
