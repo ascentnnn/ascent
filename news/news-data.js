@@ -1,6 +1,16 @@
 /* Generated automatically by automation/update_news.py — do not edit by hand */
 window.ASCENT_NEWS = [
   {
+    "id": "2026-12-18-french-high-court-weighs-le-pen-s-constitutional-challenge-ahead-of-el",
+    "title": "French high court weighs Le Pen's constitutional challenge ahead of election",
+    "dek": "The Court of Cassation must decide whether to send Marine Le Pen's challenge to the Constitutional Council, a step that could shift her appeal past the vote.",
+    "date_label": "18 December 2026",
+    "source": "Courthouse News",
+    "cover": "images/news.jpg",
+    "image": "https://www.courthousenews.com/wp-content/uploads/2026/12/supporters-greet-marine-le-pen-on-french-island.jpg",
+    "tier": "yellow"
+  },
+  {
     "id": "2026-12-17-congress-overrides-trump-veto-making-epstein-records-bill-law",
     "title": "Congress overrides Trump veto, making Epstein records bill law",
     "dek": "Lawmakers in both chambers voted overwhelmingly to enact a bill expanding enforcement of Epstein disclosures, and the Justice Department has signaled a court fight.",
