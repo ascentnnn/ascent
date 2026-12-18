@@ -1,5 +1,24 @@
 [
   {
+    "id": "2026-12-18-supreme-court-of-canada-strikes-down-quebec-s-power-to-stop-drivers-wi",
+    "title": "Supreme Court of Canada strikes down Quebec's power to stop drivers without grounds",
+    "dek": "In a 6-2 ruling, the court found that Quebec police stops made without any justification breached the Charter and fell disproportionately on Black drivers.",
+    "paragraphs": [
+      "The Supreme Court of Canada ruled on Friday that a provision of Quebec's highway safety code letting police pull over motorists without any justification violates the Canadian Charter of Rights and Freedoms. The vote was six to two. The case was brought by Joseph-Christopher Luamba, a Montreal resident who had been stopped many times, both behind the wheel and as a passenger, without ever receiving a ticket. He believed his race explained the stops.",
+      "The law did not require officers to show any grounds for a stop and gave them no criteria for choosing whom to stop. Writing for the majority, Justices Andromache Karakatsanis and Mahmud Jamal concluded that this open-ended discretion resulted in racial profiling. They found that the evidence of racial disparity was strong and had not been challenged. Because the Charter guards against arbitrary detention, a power to detain drivers without reasonable grounds could not stand. The ruling confirms a 2022 decision by a Quebec court, which had already struck the provision down.",
+      "The most significant feature of the judgment for lawyers and students is its treatment of precedent. Quebec's law once required reasonable grounds for a stop. Ontario later removed that requirement, and the Supreme Court approved the change in a 1990 decision, after which Quebec did the same. The court has now held that fresh evidence of racial discrimination justified departing from that earlier ruling. The case is a clear example of how social facts that come to light over time can lead a top court to revisit settled constitutional law.",
+      "The decision leaves Ontario's statute in force for now. It could, however, face a legal challenge unless the province amends it to reflect the court's reasoning."
+    ],
+    "date": "2026-12-18T17:42:08.362619+00:00",
+    "date_label": "18 December 2026",
+    "source": "The Guardian",
+    "source_url": "https://www.theguardian.com/world/2026/dec/18/canada-court-racial-profiling-police",
+    "tier": "red",
+    "image": "https://i.guim.co.uk/img/media/9a7d855fc69e741316920971e3b70e7ece2aad10/0_0_4132_3281/master/4132.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=85d7dfa6da801383bb01b3a49ccc3f2e",
+    "image_checked": true,
+    "cover": "images/news.jpg"
+  },
+  {
     "id": "2026-12-18-french-high-court-weighs-le-pen-s-constitutional-challenge-ahead-of-el",
     "title": "French high court weighs Le Pen's constitutional challenge ahead of election",
     "dek": "The Court of Cassation must decide whether to send Marine Le Pen's challenge to the Constitutional Council, a step that could shift her appeal past the vote.",

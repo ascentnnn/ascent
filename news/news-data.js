@@ -1,6 +1,16 @@
 /* Generated automatically by automation/update_news.py — do not edit by hand */
 window.ASCENT_NEWS = [
   {
+    "id": "2026-12-18-supreme-court-of-canada-strikes-down-quebec-s-power-to-stop-drivers-wi",
+    "title": "Supreme Court of Canada strikes down Quebec's power to stop drivers without grounds",
+    "dek": "In a 6-2 ruling, the court found that Quebec police stops made without any justification breached the Charter and fell disproportionately on Black drivers.",
+    "date_label": "18 December 2026",
+    "source": "The Guardian",
+    "cover": "images/news.jpg",
+    "image": "https://i.guim.co.uk/img/media/9a7d855fc69e741316920971e3b70e7ece2aad10/0_0_4132_3281/master/4132.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=85d7dfa6da801383bb01b3a49ccc3f2e",
+    "tier": "red"
+  },
+  {
     "id": "2026-12-18-french-high-court-weighs-le-pen-s-constitutional-challenge-ahead-of-el",
     "title": "French high court weighs Le Pen's constitutional challenge ahead of election",
     "dek": "The Court of Cassation must decide whether to send Marine Le Pen's challenge to the Constitutional Council, a step that could shift her appeal past the vote.",
