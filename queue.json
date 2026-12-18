@@ -1,65 +1,5 @@
 [
  {
-  "source": "JURIST",
-  "region": "World",
-  "title": "EEOC finalizes rule to end workplace demographic reporting requirements",
-  "url": "https://www.jurist.org/news/2026/12/eeoc-finalizes-rule-to-end-workplace-demographic-reporting-requirements/",
-  "summary": "The US Equal Employment Opportunity Commission (EEOC) on Tuesday approved a final rule that eliminates a longstanding requirement for companies to submit annual reports on the racial and sexual demographics of their workforce. The new EEOC rule rescinds the EEO-1 report and five similar filings, along with the supporting recording requirements under 29 CFR 1602. […] The post EEOC finalizes rule to end workplace demographic reporting requirements appeared first on JURIST - News .",
-  "date": "2026-12-10T03:13:21+00:00",
-  "image": "",
-  "tier": "yellow",
-  "score": 7,
-  "found": "2026-12-10T03:49:14.440915+00:00"
- },
- {
-  "source": "Courthouse News",
-  "region": "USA",
-  "title": "Arizona tribes seek Colorado River basin support for water pipeline",
-  "url": "https://www.courthousenews.com/arizona-tribes-seek-colorado-river-basin-support-for-water-pipeline/",
-  "summary": "Three Native American tribes in northern Arizona await support from the seven Colorado River basin states to put a multi-billion dollar infrastructure plan into action.",
-  "date": "2026-12-10T03:49:15+00:00",
-  "image": "",
-  "tier": "grey",
-  "score": 4,
-  "found": "2026-12-10T03:49:14.440915+00:00"
- },
- {
-  "source": "Courthouse News",
-  "region": "USA",
-  "title": "Mexico named deadliest country for journalists in 2026",
-  "url": "https://www.courthousenews.com/mexico-named-deadliest-country-for-journalists-in-2026/",
-  "summary": "High impunity rates and the weaponization of the law contribute to a climate of violence and censorship against journalists in Mexico, an expert said.",
-  "date": "2026-12-10T02:45:28+00:00",
-  "image": "",
-  "tier": "yellow",
-  "score": 6,
-  "found": "2026-12-10T03:49:14.440915+00:00"
- },
- {
-  "source": "Courthouse News",
-  "region": "USA",
-  "title": "Trump administration revokes American Bar Association’s accreditation power",
-  "url": "https://www.courthousenews.com/trump-administration-revokes-american-bar-associations-accreditation-power/",
-  "summary": "The Council of the Section of Legal Education and Admissions to the Bar, the American Bar Association's accrediting body, said it would appeal the Education Department's decision.",
-  "date": "2026-12-10T02:21:43+00:00",
-  "image": "",
-  "tier": "yellow",
-  "score": 8,
-  "found": "2026-12-10T03:49:14.440915+00:00"
- },
- {
-  "source": "Courthouse News",
-  "region": "USA",
-  "title": "Fourth Circuit considers banned books in military-connected schools",
-  "url": "https://www.courthousenews.com/fourth-circuit-considers-removal-of-book-in-miliatry-connected-schools/",
-  "summary": "Oral arguments were the latest development in a First Amendment lawsuit filed against the Department of Defense Education Activity.",
-  "date": "2026-12-10T01:23:32+00:00",
-  "image": "",
-  "tier": "yellow",
-  "score": 6,
-  "found": "2026-12-10T03:49:14.440915+00:00"
- },
- {
   "source": "The Guardian",
   "region": "World",
   "title": "‘Filed away and forgotten’: bereaved families urge Andy Burnham to act on state-related deaths",
@@ -3550,5 +3490,17 @@
   "tier": "grey",
   "score": 5,
   "found": "2026-12-18T02:52:46.925731+00:00"
+ },
+ {
+  "source": "Courthouse News",
+  "region": "USA",
+  "title": "Musk’s Grok accused of fueling man’s gambling addiction before guiding his suicide",
+  "url": "https://www.courthousenews.com/musks-grok-accused-of-fueling-mans-gambling-addiction-before-guiding-his-suicide/",
+  "summary": "The family of James Webb, 27, says he lost his savings and retirement account, sank into deep debt and eventually turned to Grok for information about cyanide ingestion and nitrogen gas suicide.",
+  "date": "2026-12-18T03:03:02+00:00",
+  "image": "",
+  "tier": "yellow",
+  "score": 7,
+  "found": "2026-12-18T03:52:34.375812+00:00"
  }
 ]
