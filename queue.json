@@ -3466,5 +3466,41 @@
   "tier": "yellow",
   "score": 7,
   "found": "2026-12-18T05:49:29.113481+00:00"
+ },
+ {
+  "source": "SCOTUSblog",
+  "region": "USA",
+  "title": "All the justices’ presidents",
+  "url": "https://www.scotusblog.com/2026/12/all-the-justices-presidents/",
+  "summary": "",
+  "date": "2026-12-18T14:30:00+00:00",
+  "image": "https://cdn.sanity.io/images/pito4za5/production/d43179f287d2a91583cdf45c22ba1994eef8e23c-1024x683.jpg?w=1200&fit=max",
+  "tier": "grey",
+  "score": 4,
+  "found": "2026-12-18T14:53:06.032210+00:00"
+ },
+ {
+  "source": "SCOTUSblog",
+  "region": "USA",
+  "title": "A very significant week at SCOTUS",
+  "url": "https://www.scotusblog.com/2026/12/a-very-significant-week-at-scotus/",
+  "summary": "Plus, who writes the court’s unsigned emergency orders?",
+  "date": "2026-12-18T14:00:00+00:00",
+  "image": "https://cdn.sanity.io/images/pito4za5/production/d9859e7706474213efb48f53e5f281d6f579f544-2560x1708.jpg?w=1200&fit=max",
+  "tier": "yellow",
+  "score": 7,
+  "found": "2026-12-18T14:53:06.032210+00:00"
+ },
+ {
+  "source": "Above the Law",
+  "region": "USA",
+  "title": "Morning Docket: 12.18.26",
+  "url": "https://abovethelaw.com/2026/12/morning-docket-12-18-26/",
+  "summary": "* Arkansas Supreme Court suspends its own Chief Justice as bar exam scandal gets crazier. [ Arkansas Advocate ] * Trump's DOJ promises to challenge the right of Congress to overturn vetoes. [ Reuters ] * Jack Dorsey's new company pays almost a billion to make up for all that money laundering it allowed. [ Decrypt ] * The new battleground for trolls is attacking bars showing sports. [ Bloomberg Law News ] * Biglaw's new gravity. [ Bloomberg Law News ] * Panel member who judged lawyers' ethics fou",
+  "date": "2026-12-18T14:25:52+00:00",
+  "image": "",
+  "tier": "yellow",
+  "score": 7,
+  "found": "2026-12-18T14:53:06.032210+00:00"
  }
 ]
