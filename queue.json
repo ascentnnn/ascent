@@ -3502,5 +3502,29 @@
   "tier": "yellow",
   "score": 7,
   "found": "2026-12-18T14:53:06.032210+00:00"
+ },
+ {
+  "source": "SCOTUSblog",
+  "region": "USA",
+  "title": "The Federal Constitutional Court of Pakistan",
+  "url": "https://www.scotusblog.com/2026/12/the-federal-constitutional-court-of-pakistan/",
+  "summary": "",
+  "date": "2026-12-18T15:00:00+00:00",
+  "image": "https://cdn.sanity.io/images/pito4za5/production/016f8a7b3960b75ab24a7a34152634e4859b0aa3-1024x683.jpg?w=1200&fit=max",
+  "tier": "grey",
+  "score": 4,
+  "found": "2026-12-18T15:44:12.361191+00:00"
+ },
+ {
+  "source": "Above the Law",
+  "region": "USA",
+  "title": "How Appealing Weekly Roundup",
+  "url": "https://abovethelaw.com/2026/12/how-appealing-weekly-roundup-198/",
+  "summary": "The week in appellate news. The post How Appealing Weekly Roundup appeared first on Above the Law .",
+  "date": "2026-12-18T15:04:00+00:00",
+  "image": "",
+  "tier": "grey",
+  "score": 3,
+  "found": "2026-12-18T15:44:12.361191+00:00"
  }
 ]
