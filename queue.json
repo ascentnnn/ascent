@@ -1,53 +1,5 @@
 [
  {
-  "source": "Courthouse News",
-  "region": "USA",
-  "title": "Witnesses detail harmful shelter overcrowding in Albuquerque homeless class action",
-  "url": "https://www.courthousenews.com/witnesses-detail-harmful-shelter-overcrowding-in-albuquerque-homeless-class-action/",
-  "summary": "Expert witnesses assert that Albuquerque's largest homeless shelter has overcrowding issues, exacerbating the mental health disorders of residents.",
-  "date": "2026-12-10T01:56:37+00:00",
-  "image": "",
-  "tier": "yellow",
-  "score": 5,
-  "found": "2026-12-10T01:58:40.777147+00:00"
- },
- {
-  "source": "Courthouse News",
-  "region": "USA",
-  "title": "Fourth Circuit considers First Amendment challenge to school book removals",
-  "url": "https://www.courthousenews.com/fourth-circuit-considers-first-amendment-challenge-to-school-book-removals/",
-  "summary": "Oral arguments were the latest development in a First Amendment lawsuit filed against the Department of Defense Education Activity.",
-  "date": "2026-12-10T01:23:32+00:00",
-  "image": "",
-  "tier": "yellow",
-  "score": 6,
-  "found": "2026-12-10T01:58:40.777147+00:00"
- },
- {
-  "source": "Courthouse News",
-  "region": "USA",
-  "title": "BYD Motors may prevail in challenge to US lobbying ban",
-  "url": "https://www.courthousenews.com/byd-motors-may-prevail-in-challenge-to-us-lobbying-ban/",
-  "summary": "A federal judge expressed doubts that a law that bars the Pentagon from contracting with companies that use the same lobbying firms as designated Chinese military companies isn't a content based restriction on free speech.",
-  "date": "2026-12-10T00:50:30+00:00",
-  "image": "",
-  "tier": "yellow",
-  "score": 6,
-  "found": "2026-12-10T01:58:40.777147+00:00"
- },
- {
-  "source": "Courthouse News",
-  "region": "USA",
-  "title": "More sex abuse survivors sue groups for allegedly covering for César Chávez",
-  "url": "https://www.courthousenews.com/more-sex-abuse-survivors-sue-groups-for-allegedly-covering-for-cesar-chavez/",
-  "summary": "They allege Chávez, who died in 1993, groomed them and sexually abused them while they were minors.",
-  "date": "2026-12-10T00:48:24+00:00",
-  "image": "",
-  "tier": "yellow",
-  "score": 6,
-  "found": "2026-12-10T01:58:40.777147+00:00"
- },
- {
   "source": "JURIST",
   "region": "World",
   "title": "EEOC finalizes rule to end workplace demographic reporting requirements",
@@ -3574,5 +3526,29 @@
   "tier": "yellow",
   "score": 6,
   "found": "2026-12-18T01:57:28.059850+00:00"
+ },
+ {
+  "source": "Courthouse News",
+  "region": "USA",
+  "title": "Internet ICE critics lose bid to keep anonymity in grand jury investigation",
+  "url": "https://www.courthousenews.com/internet-ice-critics-lose-bid-to-keep-anonymity-in-grand-jury-investigation/",
+  "summary": "A group of posters on Bluesky, Instagram and X say the government is trying to stifle free speech by investigating their offline identities.",
+  "date": "2026-12-18T02:23:53+00:00",
+  "image": "",
+  "tier": "yellow",
+  "score": 7,
+  "found": "2026-12-18T02:52:46.925731+00:00"
+ },
+ {
+  "source": "Courthouse News",
+  "region": "USA",
+  "title": "Shelter operations officer testifies in Albuquerque homeless civil rights trial",
+  "url": "https://www.courthousenews.com/shelter-operations-officer-testifies-in-albuquerque-homeless-civil-rights-trial/",
+  "summary": "Homeless residents sued the city, saying it violated their civil rights, in part due to a lack of beds in city-run shelter facilities.",
+  "date": "2026-12-18T02:04:25+00:00",
+  "image": "",
+  "tier": "grey",
+  "score": 5,
+  "found": "2026-12-18T02:52:46.925731+00:00"
  }
 ]
