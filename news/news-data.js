@@ -1,6 +1,26 @@
 /* Generated automatically by automation/update_news.py — do not edit by hand */
 window.ASCENT_NEWS = [
   {
+    "id": "2026-12-20-supreme-court-weighs-whether-to-take-up-kalshi-sports-contract-dispute",
+    "title": "Supreme Court weighs whether to take up Kalshi sports-contract dispute",
+    "dek": "A split among four federal appeals courts over whether sports event contracts are federally regulated swaps may soon reach the justices.",
+    "date_label": "20 December 2026",
+    "source": "SCOTUSblog",
+    "cover": "images/news.jpg",
+    "image": "https://cdn.sanity.io/images/pito4za5/production/2f5c4b3202b808e54b444bcacd074c30c9651fa4-2048x1360.jpg?rect=0,145,2048,1070&w=1200&h=627&fit=crop",
+    "tier": "yellow"
+  },
+  {
+    "id": "2026-12-20-new-book-revisits-the-reporter-behind-the-supreme-court-s-1972-ruling",
+    "title": "New book revisits the reporter behind the Supreme Court's 1972 ruling on confidential sources",
+    "dek": "Lee Levine's history of Earl Caldwell's case argues that Branzburg v. Hayes was shaped by race, government bad faith and a contested vote.",
+    "date_label": "20 December 2026",
+    "source": "SCOTUSblog",
+    "cover": "images/news.jpg",
+    "image": "https://cdn.sanity.io/images/pito4za5/production/70d0c89396fe1f9718d1c92418076774c04407ca-1164x629.jpg?rect=0,7,1164,608&w=1200&h=627&fit=crop",
+    "tier": "grey"
+  },
+  {
     "id": "2026-12-18-supreme-court-of-canada-strikes-down-quebec-s-power-to-stop-drivers-wi",
     "title": "Supreme Court of Canada strikes down Quebec's power to stop drivers without grounds",
     "dek": "In a 6-2 ruling, the court found that Quebec police stops made without any justification breached the Charter and fell disproportionately on Black drivers.",

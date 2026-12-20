@@ -1,5 +1,43 @@
 [
   {
+    "id": "2026-12-20-supreme-court-weighs-whether-to-take-up-kalshi-sports-contract-dispute",
+    "title": "Supreme Court weighs whether to take up Kalshi sports-contract dispute",
+    "dek": "A split among four federal appeals courts over whether sports event contracts are federally regulated swaps may soon reach the justices.",
+    "paragraphs": [
+      "The Supreme Court is expected to decide early next year whether to review litigation over online prediction markets such as Kalshi, which began offering contracts on sporting events in January 2025. After regulators in several states, including Ohio, Tennessee, New Jersey, Nevada and Maryland, told the company it must follow their gambling rules, Kalshi sued in federal court to block enforcement. The Commodity Futures Trading Commission has supported the company as amicus. A commentary by Aziz Huq of the University of Chicago Law School, published on SCOTUSblog, lays out the dispute.",
+      "Kalshi must win on two points. It argues that its sports contracts qualify as swaps under the Commodity Exchange Act, as amended by Dodd-Frank, and so may be traded on a federally designated contract market. It also contends that federal law displaces state gambling regulation, invoking the CFTC's exclusive jurisdiction, field preemption and conflict preemption. The 3rd Circuit, by a 2-1 vote, accepted both arguments. The 9th, 6th and 4th Circuits sided with the states, though each reasoned differently about the statutory text and preemption.",
+      "For lawyers and students, the case touches several live doctrines: textualist reading of a sprawling statutory definition, the continued force of the presumption against preemption after the 2016 Franklin decision, the weight owed to states' traditional police powers, and deference to an expert agency. The stakes are practical too. A ruling for the states could require platforms to restrict access by location, while a ruling for Kalshi could, as the 9th Circuit observed, imply that ordinary sports wagers placed off federal exchanges violate the act.",
+      "The CFTC finalized a rule on December 4 replacing its blanket ban on gaming contracts with case-by-case review, which may also bear on the litigation. Given the deep appellate division, the commentary suggests review is likely."
+    ],
+    "date": "2026-12-20T10:39:59.839792+00:00",
+    "date_label": "20 December 2026",
+    "source": "SCOTUSblog",
+    "source_url": "https://www.scotusblog.com/2026/12/a-collision-between-markets-the-kalshi-litigation-before-the-court/",
+    "tier": "yellow",
+    "image": "https://cdn.sanity.io/images/pito4za5/production/2f5c4b3202b808e54b444bcacd074c30c9651fa4-2048x1360.jpg?rect=0,145,2048,1070&w=1200&h=627&fit=crop",
+    "image_checked": true,
+    "cover": "images/news.jpg"
+  },
+  {
+    "id": "2026-12-20-new-book-revisits-the-reporter-behind-the-supreme-court-s-1972-ruling",
+    "title": "New book revisits the reporter behind the Supreme Court's 1972 ruling on confidential sources",
+    "dek": "Lee Levine's history of Earl Caldwell's case argues that Branzburg v. Hayes was shaped by race, government bad faith and a contested vote.",
+    "paragraphs": [
+      "Lee Levine, a retired media lawyer who argued two cases before the Supreme Court, has published In Bad Faith: Earl Caldwell and the Fight for a Free Press, released on November 15. In an interview with Ronald Collins for SCOTUSblog, Levine described how Caldwell, an early Black reporter at The New York Times, was ordered to tell a federal grand jury what he knew about the Black Panther Party, a dispute that reached the justices alongside Branzburg v. Hayes.",
+      "The legal issue was whether the First Amendment lets journalists refuse to disclose confidential sources and information when the government demands them. A federal district judge had first sided with Caldwell, and the 9th Circuit also ruled in his favor. In 1972, however, the Supreme Court held 5-4 that reporters have no constitutional privilege against compelled grand jury testimony, subject to an exception for subpoenas pursued in bad faith.",
+      "Drawing on justices' papers and FBI and Justice Department records, some obtained through two Freedom of Information Act suits, Levine contends the government targeted Caldwell because his reporting undercut the FBI's portrayal of the Panthers. He also notes that William Rehnquist, before joining the Court, helped shape the Justice Department's position on the privilege, then voted in the case; had he stepped aside, a 4-4 split would have left the appellate ruling intact.",
+      "For lawyers and students, the account matters because Branzburg remains the Court's only decision on a reporter's privilege, and its good-faith limitation may gain renewed attention as the Justice Department prepares revised media procedures. Levine is scheduled to discuss the book with journalist Jess Bravin in Washington on February 3."
+    ],
+    "date": "2026-12-20T10:39:59.839792+00:00",
+    "date_label": "20 December 2026",
+    "source": "SCOTUSblog",
+    "source_url": "https://www.scotusblog.com/2026/12/the-reporter-the-black-panthers-and-press-freedom-a-qa-with-lee-levine-on-his-book-about-earl-ca/",
+    "tier": "grey",
+    "image": "https://cdn.sanity.io/images/pito4za5/production/70d0c89396fe1f9718d1c92418076774c04407ca-1164x629.jpg?rect=0,7,1164,608&w=1200&h=627&fit=crop",
+    "image_checked": true,
+    "cover": "images/news.jpg"
+  },
+  {
     "id": "2026-12-18-supreme-court-of-canada-strikes-down-quebec-s-power-to-stop-drivers-wi",
     "title": "Supreme Court of Canada strikes down Quebec's power to stop drivers without grounds",
     "dek": "In a 6-2 ruling, the court found that Quebec police stops made without any justification breached the Charter and fell disproportionately on Black drivers.",
