@@ -2,30 +2,6 @@
  {
   "source": "Courthouse News",
   "region": "USA",
-  "title": "New law bans Japanese princess from becoming empress; her fans are taking to the streets to protest",
-  "url": "https://www.courthousenews.com/new-law-bans-japanese-princess-from-becoming-empress-her-fans-are-taking-to-the-streets-to-protest/",
-  "summary": "Supporters of Princess Aiko are rallying against restrictions that prevent the emperor’s only child from inheriting the throne.",
-  "date": "2026-12-13T15:43:42+00:00",
-  "image": "",
-  "tier": "yellow",
-  "score": 7,
-  "found": "2026-12-13T16:21:27.203355+00:00"
- },
- {
-  "source": "Courthouse News",
-  "region": "USA",
-  "title": "Judge blocks Trump’s DC golf course redo in latest setback for the president’s Washington revamp",
-  "url": "https://www.courthousenews.com/judge-blocks-trumps-dc-golf-course-redo-in-latest-setback-for-the-presidents-washington-revamp/",
-  "summary": "A federal court has temporarily halted plans to overhaul a historic public golf course as Trump faces legal challenges to his efforts to reshape the nation’s capital.",
-  "date": "2026-12-13T15:19:08+00:00",
-  "image": "",
-  "tier": "yellow",
-  "score": 7,
-  "found": "2026-12-13T16:21:27.203355+00:00"
- },
- {
-  "source": "Courthouse News",
-  "region": "USA",
   "title": "Hawaii Supreme Court rejects retirees’ health benefits claims after 20-year fight",
   "url": "https://www.courthousenews.com/hawaii-supreme-court-rejects-retirees-health-benefits-claims-after-20-year-fight/",
   "summary": "The state's high court said retired public workers didn’t prove the state cut their protected health benefits.",
@@ -2878,5 +2854,17 @@
   "tier": "yellow",
   "score": 6,
   "found": "2026-12-21T15:55:00.083700+00:00"
+ },
+ {
+  "source": "Above the Law",
+  "region": "USA",
+  "title": "Nothing To See Here: Supreme Court Walls Off ‘The Justices’ Actions In Response To The Dobbs Leak’",
+  "url": "https://abovethelaw.com/2026/12/nothing-to-see-here-supreme-court-walls-off-the-justices-actions-in-response-to-the-dobbs-leak/",
+  "summary": "The institution that called the leak a 'singular and egregious breach' would really prefer you didn't look too closely. The post Nothing To See Here: Supreme Court Walls Off ‘The Justices’ Actions In Response To The Dobbs Leak’ appeared first on Above the Law .",
+  "date": "2026-12-21T16:31:00+00:00",
+  "image": "",
+  "tier": "yellow",
+  "score": 6,
+  "found": "2026-12-21T16:54:17.575337+00:00"
  }
 ]
