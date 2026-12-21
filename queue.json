@@ -2926,5 +2926,41 @@
   "tier": "yellow",
   "score": 6,
   "found": "2026-12-21T19:50:45.265579+00:00"
+ },
+ {
+  "source": "Courthouse News",
+  "region": "USA",
+  "title": "California claims DraftKings runs an illegal gambling operation",
+  "url": "https://www.courthousenews.com/california-claims-draftkings-runs-an-illegal-gambling-operation/",
+  "summary": "California sued DraftKings Monday.",
+  "date": "2026-12-21T20:04:34+00:00",
+  "image": "",
+  "tier": "yellow",
+  "score": 7,
+  "found": "2026-12-21T20:48:44.085669+00:00"
+ },
+ {
+  "source": "Courthouse News",
+  "region": "USA",
+  "title": "Clearblue website accused of allowing third party tracking after users opt out",
+  "url": "https://www.courthousenews.com/clearblue-website-accused-of-allowing-third-party-tracking-after-users-opt-out/",
+  "summary": "A website user seeks to represent all California residents who opted out of targeting cookies on the site and whose information was shared with third parties.",
+  "date": "2026-12-21T19:58:58+00:00",
+  "image": "",
+  "tier": "grey",
+  "score": 5,
+  "found": "2026-12-21T20:48:44.085669+00:00"
+ },
+ {
+  "source": "Above the Law",
+  "region": "USA",
+  "title": "Freshfields Loses Its Abu Dhabi Partnership After That Insulting Email About Middle Eastern Money",
+  "url": "https://abovethelaw.com/2026/12/freshfields-loses-its-abu-dhabi-partnership-after-that-insulting-email-about-middle-eastern-money/",
+  "summary": "The apology didn't take. The post Freshfields Loses Its Abu Dhabi Partnership After That Insulting Email About Middle Eastern Money appeared first on Above the Law .",
+  "date": "2026-12-21T20:15:00+00:00",
+  "image": "",
+  "tier": "yellow",
+  "score": 6,
+  "found": "2026-12-21T20:48:44.085669+00:00"
  }
 ]
