@@ -1,17 +1,5 @@
 [
  {
-  "source": "JURIST",
-  "region": "World",
-  "title": "US appeals court upholds temporary block on Pentagon discipline of Sen. Mark Kelly",
-  "url": "https://www.jurist.org/news/2026/12/us-appeals-court-upholds-temporary-block-on-pentagon-discipline-of-sen-mark-kelly/",
-  "summary": "A divided panel of the US Court of Appeals for the District of Columbia Circuit on Friday upheld a preliminary injunction blocking the Pentagon from enforcing its censure of Democratic Sen. Mark Kelly or continuing proceedings that could reduce his retired rank and pay. The panel ruled 2–1 that Kelly was likely to succeed on […] The post US appeals court upholds temporary block on Pentagon discipline of Sen. Mark Kelly appeared first on JURIST - News .",
-  "date": "2026-12-13T15:09:43+00:00",
-  "image": "",
-  "tier": "yellow",
-  "score": 7,
-  "found": "2026-12-13T15:16:44.234803+00:00"
- },
- {
   "source": "Courthouse News",
   "region": "USA",
   "title": "New law bans Japanese princess from becoming empress; her fans are taking to the streets to protest",
@@ -2854,5 +2842,41 @@
   "tier": "yellow",
   "score": 6,
   "found": "2026-12-21T14:58:24.738591+00:00"
+ },
+ {
+  "source": "SCOTUSblog",
+  "region": "USA",
+  "title": "Should the court find a friend to defend a conviction?",
+  "url": "https://www.scotusblog.com/2026/12/should-the-court-find-a-friend-to-defend-a-conviction/",
+  "summary": "",
+  "date": "2026-12-21T15:00:00+00:00",
+  "image": "https://cdn.sanity.io/images/pito4za5/production/1c41115f33e352d6c68b20bddd2c6651e36cdb88-5712x4284.jpg?w=1200&fit=max",
+  "tier": "grey",
+  "score": 6,
+  "found": "2026-12-21T15:55:00.083700+00:00"
+ },
+ {
+  "source": "Above the Law",
+  "region": "USA",
+  "title": "Biglaw Firm Delivers On Raises Just In Time For The Holidays",
+  "url": "https://abovethelaw.com/2026/12/biglaw-firm-delivers-on-raises-just-in-time-for-the-holidays/",
+  "summary": "More money is on the way for associates at this global law firm. The post Biglaw Firm Delivers On Raises Just In Time For The Holidays appeared first on Above the Law .",
+  "date": "2026-12-21T15:42:00+00:00",
+  "image": "",
+  "tier": "grey",
+  "score": 5,
+  "found": "2026-12-21T15:55:00.083700+00:00"
+ },
+ {
+  "source": "Above the Law",
+  "region": "USA",
+  "title": "Good American Must Pay $9 Million To Fired Employee",
+  "url": "https://fashionista.com/2026/12/good-american-9-million-fired-employee-lawsuit",
+  "summary": "Good American has said it will appeal. The post Good American Must Pay $9 Million To Fired Employee appeared first on Above the Law .",
+  "date": "2026-12-21T15:02:00+00:00",
+  "image": "",
+  "tier": "yellow",
+  "score": 6,
+  "found": "2026-12-21T15:55:00.083700+00:00"
  }
 ]
