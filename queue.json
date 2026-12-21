@@ -1,17 +1,5 @@
 [
  {
-  "source": "Courthouse News",
-  "region": "USA",
-  "title": "Hawaii Supreme Court rejects retirees’ health benefits claims after 20-year fight",
-  "url": "https://www.courthousenews.com/hawaii-supreme-court-rejects-retirees-health-benefits-claims-after-20-year-fight/",
-  "summary": "The state's high court said retired public workers didn’t prove the state cut their protected health benefits.",
-  "date": "2026-12-13T21:58:49+00:00",
-  "image": "",
-  "tier": "yellow",
-  "score": 6,
-  "found": "2026-12-13T22:17:49.000248+00:00"
- },
- {
   "source": "Above the Law",
   "region": "USA",
   "title": "Running Up That Cahill — See Generally",
@@ -2974,5 +2962,29 @@
   "tier": "grey",
   "score": 5,
   "found": "2026-12-21T21:48:06.718982+00:00"
+ },
+ {
+  "source": "Courthouse News",
+  "region": "USA",
+  "title": "Guilty verdict in hate crime killing of Black people at a New York supermarket may lead to execution",
+  "url": "https://www.courthousenews.com/guilty-verdict-in-hate-crime-killing-of-black-people-at-a-new-york-supermarket-may-lead-to-execution/",
+  "summary": "Payton Gendron is already serving a life prison sentence after pleading guilty in state court to murder.",
+  "date": "2026-12-21T22:25:20+00:00",
+  "image": "",
+  "tier": "yellow",
+  "score": 7,
+  "found": "2026-12-21T22:46:57.180429+00:00"
+ },
+ {
+  "source": "Above the Law",
+  "region": "USA",
+  "title": "The AI Fee Proposal Should Explain What The Client Gets To Keep",
+  "url": "https://abovethelaw.com/2026/12/the-ai-fee-proposal-should-explain-what-the-client-gets-to-keep/",
+  "summary": "Someone has to specify what the client is buying and what remains usable afterward. The post The AI Fee Proposal Should Explain What The Client Gets To Keep appeared first on Above the Law .",
+  "date": "2026-12-21T22:35:00+00:00",
+  "image": "",
+  "tier": "grey",
+  "score": 4,
+  "found": "2026-12-21T22:46:57.180429+00:00"
  }
 ]
