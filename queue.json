@@ -2,30 +2,6 @@
  {
   "source": "Courthouse News",
   "region": "USA",
-  "title": "Justices dodge Ten Commandments school fight, leaving state laws on the books",
-  "url": "https://www.courthousenews.com/justices-dodge-ten-commandments-school-fight-leaving-state-laws-on-the-books/",
-  "summary": "The clash over church-state relations won’t make the high court’s 2026 docket, but legal experts predict the justices will eventually have to weigh in on mandating the religious text in public schools.",
-  "date": "2026-12-14T17:33:01+00:00",
-  "image": "",
-  "tier": "yellow",
-  "score": 7,
-  "found": "2026-12-14T18:28:57.420906+00:00"
- },
- {
-  "source": "Above the Law",
-  "region": "USA",
-  "title": "Kirkland Warns Companies To Beware Anyone ‘Claiming To Be From Kirkland & Ellis’… Good Advice!",
-  "url": "https://abovethelaw.com/2026/12/kirkland-warns-companies-to-beware-anyone-claiming-to-be-from-kirkland-ellis-good-advice/",
-  "summary": "Kirkland sent out a data breach notice disclosing an October incident. The post Kirkland Warns Companies To Beware Anyone ‘Claiming To Be From Kirkland & Ellis’… Good Advice! appeared first on Above the Law .",
-  "date": "2026-12-14T17:12:00+00:00",
-  "image": "",
-  "tier": "grey",
-  "score": 4,
-  "found": "2026-12-14T18:28:57.420906+00:00"
- },
- {
-  "source": "Courthouse News",
-  "region": "USA",
   "title": "British leader says Russia was behind a cyberattack on the UK energy sector in June",
   "url": "https://www.courthousenews.com/british-leader-says-russia-was-behind-a-cyberattack-on-the-uk-energy-sector-in-june/",
   "summary": "The U.K. sanctioned the FSB's Center 16 on Monday in response. Sanctions typically involve asset freezes and travel bans.",
@@ -3070,5 +3046,77 @@
   "tier": "yellow",
   "score": 7,
   "found": "2026-12-22T16:56:23.279465+00:00"
+ },
+ {
+  "source": "Courthouse News",
+  "region": "USA",
+  "title": "Germany’s Merz rejects study group on banning far-right AfD",
+  "url": "https://www.courthousenews.com/germanys-merz-rejects-study-group-on-banning-far-right-afd/",
+  "summary": "Under Germany's postwar constitution, the legal hurdles to banning a political party are extremely high.",
+  "date": "2026-12-22T18:38:39+00:00",
+  "image": "",
+  "tier": "grey",
+  "score": 6,
+  "found": "2026-12-22T18:57:31.467522+00:00"
+ },
+ {
+  "source": "Courthouse News",
+  "region": "USA",
+  "title": "Fights over building power lines to data centers could test the question of who benefits from AI",
+  "url": "https://www.courthousenews.com/fights-over-building-power-lines-to-data-centers-could-test-the-question-of-who-benefits-from-ai/",
+  "summary": "America's AI boom is accelerating the buildout of high-voltage transmission lines around the U.S. and launching a wave of eminent domain cases.",
+  "date": "2026-12-22T18:28:20+00:00",
+  "image": "",
+  "tier": "yellow",
+  "score": 6,
+  "found": "2026-12-22T18:57:31.467522+00:00"
+ },
+ {
+  "source": "Courthouse News",
+  "region": "USA",
+  "title": "Facing AI fears, Trump task force says in new memo it will enforce laws to protect Americans",
+  "url": "https://www.courthousenews.com/facing-ai-fears-trump-task-force-says-in-new-memo-it-will-enforce-laws-to-protect-americans/",
+  "summary": "The memo lands as tech leaders warn AI can evolve away from human control.",
+  "date": "2026-12-22T18:24:33+00:00",
+  "image": "",
+  "tier": "grey",
+  "score": 5,
+  "found": "2026-12-22T18:57:31.467522+00:00"
+ },
+ {
+  "source": "Courthouse News",
+  "region": "USA",
+  "title": "Georgia judge overturns victory of Democratic state House candidate after eligibility challenge",
+  "url": "https://www.courthousenews.com/georgia-judge-overturns-victory-of-democratic-state-house-candidate-after-eligibility-challenge/",
+  "summary": "David Dillie's victory had helped Democrats win a narrow majority in the Georgia House for the first time in more than 20 years.",
+  "date": "2026-12-22T18:11:51+00:00",
+  "image": "",
+  "tier": "yellow",
+  "score": 7,
+  "found": "2026-12-22T18:57:31.467522+00:00"
+ },
+ {
+  "source": "Courthouse News",
+  "region": "USA",
+  "title": "European Union and the Netherlands push back on new US chip restrictions in latest trade dispute",
+  "url": "https://www.courthousenews.com/european-union-and-the-netherlands-push-back-on-new-us-chip-restrictions-in-latest-trade-dispute/",
+  "summary": "The MATCH Act hits the Netherlands particularly hard as it is home to semiconductor machine maker ASML, one of Europe's most profitable tech companies.",
+  "date": "2026-12-22T18:07:19+00:00",
+  "image": "",
+  "tier": "grey",
+  "score": 5,
+  "found": "2026-12-22T18:57:31.467522+00:00"
+ },
+ {
+  "source": "Above the Law",
+  "region": "USA",
+  "title": "DOJ Official: Bonuses For Lawyers Committing Enough Misconduct To Get Benchslapped",
+  "url": "https://abovethelaw.com/2026/12/doj-official-bonuses-for-lawyers-committing-enough-misconduct-to-get-benchslapped/",
+  "summary": "Stonewall with a straight face and get a check! The post DOJ Official: Bonuses For Lawyers Committing Enough Misconduct To Get Benchslapped appeared first on Above the Law .",
+  "date": "2026-12-22T18:01:00+00:00",
+  "image": "",
+  "tier": "grey",
+  "score": 6,
+  "found": "2026-12-22T18:57:31.467522+00:00"
  }
 ]
