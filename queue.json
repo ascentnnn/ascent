@@ -2,78 +2,6 @@
  {
   "source": "Courthouse News",
   "region": "USA",
-  "title": "10th Circuit rejects activist’s claim Utah prosecutors targeted her",
-  "url": "https://www.courthousenews.com/10th-circuit-rejects-activists-claim-utah-prosecutors-targeted-her/",
-  "summary": "A federal appeals court ruled Rosalie Chilcoat failed to prove San Juan County commissioners orchestrated criminal charges against her following a 2017 dispute with a local rancher.",
-  "date": "2026-12-14T22:14:47+00:00",
-  "image": "",
-  "tier": "grey",
-  "score": 4,
-  "found": "2026-12-14T22:15:14.928092+00:00"
- },
- {
-  "source": "Courthouse News",
-  "region": "USA",
-  "title": "10th Circuit undoes injunction on detainee transfers",
-  "url": "https://www.courthousenews.com/10th-circuit-undoes-injunction-on-detainee-transfers/",
-  "summary": "DENVER — The 10th Circuit ruled that a Colorado federal court did not have the authority to issue an injunction preventing the federal government from transferring proposed class members, who are being held in immigration detention facilities in Colorado, to other states’ facilities.",
-  "date": "2026-12-14T22:13:58+00:00",
-  "image": "",
-  "tier": "yellow",
-  "score": 6,
-  "found": "2026-12-14T22:15:14.928092+00:00"
- },
- {
-  "source": "Courthouse News",
-  "region": "USA",
-  "title": "German wind company payoff spurs state suit against Trump administration",
-  "url": "https://www.courthousenews.com/german-wind-company-payoff-spurs-state-suit-against-trump-administration/",
-  "summary": "President Donald Trump has spent at least $4 billion buying out offshore wind leases, requiring the companies behind them invest in fossil fuel projects instead.",
-  "date": "2026-12-14T21:32:39+00:00",
-  "image": "",
-  "tier": "yellow",
-  "score": 7,
-  "found": "2026-12-14T22:15:14.928092+00:00"
- },
- {
-  "source": "Courthouse News",
-  "region": "USA",
-  "title": "Real estate agents hit Zillow with antitrust class action",
-  "url": "https://www.courthousenews.com/real-estate-agents-hit-zillow-with-antitrust-class-action/",
-  "summary": "From hefty commission cuts to required loan peddling, real estate agents accuse Zillow of taking advantage of its monopoly power.",
-  "date": "2026-12-14T21:02:14+00:00",
-  "image": "",
-  "tier": "yellow",
-  "score": 6,
-  "found": "2026-12-14T22:15:14.928092+00:00"
- },
- {
-  "source": "Courthouse News",
-  "region": "USA",
-  "title": "Venezuelan man gets seven years for role in Colorado murder-for-hire plot",
-  "url": "https://www.courthousenews.com/venezuelan-man-gets-seven-years-for-role-in-colorado-murder-for-hire-plot/",
-  "summary": "Following a nine-month investigation, federal prosecutors pursued criminal charges against three Tren de Aragua leaders, five gang members and 22 people believed to be affiliated with the South American group that came to symbolize Donald Trump’s vision of strongarm immigration policy on the 2024 campaign trail.",
-  "date": "2026-12-14T20:33:32+00:00",
-  "image": "",
-  "tier": "grey",
-  "score": 3,
-  "found": "2026-12-14T22:15:14.928092+00:00"
- },
- {
-  "source": "Above the Law",
-  "region": "USA",
-  "title": "You’ve Made The Lateral Move. Now What? Your First 90 Days To Build Business At Your New Firm",
-  "url": "https://abovethelaw.com/2026/12/youve-made-the-lateral-move-now-what-your-first-90-days-to-build-business-at-your-new-firm/",
-  "summary": "You only get one opportunity to launch at a new firm. Make it count. The post You’ve Made The Lateral Move. Now What? Your First 90 Days To Build Business At Your New Firm appeared first on Above the Law .",
-  "date": "2026-12-14T21:00:11+00:00",
-  "image": "",
-  "tier": "grey",
-  "score": 3,
-  "found": "2026-12-14T22:15:14.928092+00:00"
- },
- {
-  "source": "Courthouse News",
-  "region": "USA",
   "title": "Trump’s attempt to prosecute Comey thwarted again",
   "url": "https://www.courthousenews.com/trumps-attempt-to-prosecute-comey-thwarted-again/",
   "summary": "The ruling is the second major roadblock for Trump, who seeks to prosecute a longtime political foe.",
@@ -3094,5 +3022,29 @@
   "tier": "yellow",
   "score": 7,
   "found": "2026-12-22T21:43:59.780746+00:00"
+ },
+ {
+  "source": "Courthouse News",
+  "region": "USA",
+  "title": "Judge punts on protection for Alabama fish",
+  "url": "https://www.courthousenews.com/judge-punts-on-protection-for-alabama-fish/",
+  "summary": "The coal darter, a species of fish endemic to Alabama, could join 76 other species to get court-ordered environmental protection from the government.",
+  "date": "2026-12-22T22:11:39+00:00",
+  "image": "",
+  "tier": "grey",
+  "score": 5,
+  "found": "2026-12-22T22:45:05.953401+00:00"
+ },
+ {
+  "source": "Above the Law",
+  "region": "USA",
+  "title": "Are You A ‘Survivorman’ Lawyer? 5 Survival Skills For Building A Book Of Business",
+  "url": "https://abovethelaw.com/2026/12/are-you-a-survivorman-lawyer-5-survival-skills-for-building-a-book-of-business/",
+  "summary": "Building a book of business works like survival in the wild: use what you already have, then double down on what brings in clients. The post Are You A ‘Survivorman’ Lawyer? 5 Survival Skills For Building A Book Of Business appeared first on Above the Law .",
+  "date": "2026-12-22T22:35:00+00:00",
+  "image": "",
+  "tier": "grey",
+  "score": 3,
+  "found": "2026-12-22T22:45:05.953401+00:00"
  }
 ]
