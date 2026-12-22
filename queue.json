@@ -2,30 +2,6 @@
  {
   "source": "SCOTUSblog",
   "region": "USA",
-  "title": "Court takes up horseracing and U.S. attorney appointment disputes",
-  "url": "https://www.scotusblog.com/2026/12/court-takes-up-horseracing-and-us-attorney-appointment-disputes/",
-  "summary": "Plus, the White House is expected to hold its Lisa Cook hearing today – with or without the Fed governor.",
-  "date": "2026-12-14T14:00:00+00:00",
-  "image": "https://cdn.sanity.io/images/pito4za5/production/d9859e7706474213efb48f53e5f281d6f579f544-2560x1708.jpg?w=1200&fit=max",
-  "tier": "yellow",
-  "score": 7,
-  "found": "2026-12-14T15:02:17.737259+00:00"
- },
- {
-  "source": "Above the Law",
-  "region": "USA",
-  "title": "Morning Docket: 12.14.26",
-  "url": "https://abovethelaw.com/2026/12/morning-docket-12-14-26/",
-  "summary": "* Cravath looks to expand as market turns against traditional grow-from-within approach. [ Reuters ] * Evaluating Nvidia's legal exposure to... well, everything its been up to. [ MS Now ] * Trump's golf course demolition plan blocked. [ NPR ] * How Alina Habba ended up firmly under Trump's bus. [ Daily Beast ] * Supreme Court agrees to hear argument over illegally appointed U.S. Attorneys. [ Law360 ] * Law professors debate the merits of Supreme Court reform. [ NY Times ] * Arkansas bar exam cri",
-  "date": "2026-12-14T14:00:30+00:00",
-  "image": "",
-  "tier": "grey",
-  "score": 5,
-  "found": "2026-12-14T15:02:17.737259+00:00"
- },
- {
-  "source": "SCOTUSblog",
-  "region": "USA",
   "title": "Court declines to hear cases on Ten Commandments in public schools",
   "url": "https://www.scotusblog.com/2026/12/court-declines-to-hear-cases-on-ten-commandments-in-public-schools/",
   "summary": "",
@@ -3070,5 +3046,41 @@
   "tier": "grey",
   "score": 4,
   "found": "2026-12-22T14:56:44.385679+00:00"
+ },
+ {
+  "source": "SCOTUSblog",
+  "region": "USA",
+  "title": "When the Democrats refused to pack the court",
+  "url": "https://www.scotusblog.com/2026/12/when-the-democrats-refused-to-pack-the-court/",
+  "summary": "",
+  "date": "2026-12-22T15:30:00+00:00",
+  "image": "https://cdn.sanity.io/images/pito4za5/production/5e9fb377a39c6ae03c2ec6a6e2466010ff4161d2-1024x806.jpg?w=1200&fit=max",
+  "tier": "grey",
+  "score": 5,
+  "found": "2026-12-22T15:54:48.802059+00:00"
+ },
+ {
+  "source": "Above the Law",
+  "region": "USA",
+  "title": "Dreaming Of A White (& Case) Christmas: Biglaw Giant’s Associates Are Seeing Green",
+  "url": "https://abovethelaw.com/2026/12/dreaming-of-a-white-case-christmas-biglaw-giants-associates-are-seeing-green/",
+  "summary": "The global powerhouse is matching the market on salaries and bonuses. The post Dreaming Of A White (& Case) Christmas: Biglaw Giant’s Associates Are Seeing Green appeared first on Above the Law .",
+  "date": "2026-12-22T15:44:00+00:00",
+  "image": "",
+  "tier": "grey",
+  "score": 4,
+  "found": "2026-12-22T15:54:48.802059+00:00"
+ },
+ {
+  "source": "Above the Law",
+  "region": "USA",
+  "title": "Biglaw Firm Is Doling Out Bonuses Of More Than $200K To Its Hardest-Working Associates",
+  "url": "https://abovethelaw.com/2026/12/biglaw-firm-is-doling-out-bonuses-of-more-than-200k-to-its-hardest-working-associates/",
+  "summary": "There's quite a bit of extra cash on the table for associates who went above and beyond this year. The post Biglaw Firm Is Doling Out Bonuses Of More Than $200K To Its Hardest-Working Associates appeared first on Above the Law .",
+  "date": "2026-12-22T15:03:00+00:00",
+  "image": "",
+  "tier": "grey",
+  "score": 3,
+  "found": "2026-12-22T15:54:48.802059+00:00"
  }
 ]
