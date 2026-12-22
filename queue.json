@@ -1,53 +1,5 @@
 [
  {
-  "source": "SCOTUSblog",
-  "region": "USA",
-  "title": "Court declines to hear cases on Ten Commandments in public schools",
-  "url": "https://www.scotusblog.com/2026/12/court-declines-to-hear-cases-on-ten-commandments-in-public-schools/",
-  "summary": "",
-  "date": "2026-12-14T16:17:38+00:00",
-  "image": "https://cdn.sanity.io/images/pito4za5/production/0ddbe1ec856bf01ebb78fa34848cd98cb45183a5-1024x683.jpg?w=1200&fit=max",
-  "tier": "yellow",
-  "score": 7,
-  "found": "2026-12-14T16:46:10.882860+00:00"
- },
- {
-  "source": "Above the Law",
-  "region": "USA",
-  "title": "Judge Reyes Tees Off On Trump Again",
-  "url": "https://abovethelaw.com/2026/12/judge-reyes-tees-off-on-trump-again/",
-  "summary": "Making municipal golf courses great again. The post Judge Reyes Tees Off On Trump Again appeared first on Above the Law .",
-  "date": "2026-12-14T16:33:57+00:00",
-  "image": "",
-  "tier": "grey",
-  "score": 4,
-  "found": "2026-12-14T16:46:10.882860+00:00"
- },
- {
-  "source": "Above the Law",
-  "region": "USA",
-  "title": "Biglaw Firm Sweetens The Deal For Senior Associates With $465K Salaries",
-  "url": "https://abovethelaw.com/2026/12/biglaw-firm-sweetens-the-deal-for-senior-associates-with-465k-salaries/",
-  "summary": "It's a match on all fronts, and the firm is taking a page from the Ropes & Gray pay playbook for its eldest associates. The post Biglaw Firm Sweetens The Deal For Senior Associates With $465K Salaries appeared first on Above the Law .",
-  "date": "2026-12-14T15:42:38+00:00",
-  "image": "",
-  "tier": "yellow",
-  "score": 7,
-  "found": "2026-12-14T16:46:10.882860+00:00"
- },
- {
-  "source": "Above the Law",
-  "region": "USA",
-  "title": "New HIPAA Rule Makes Data Easily Shareable, But Will It Keep It Safe?",
-  "url": "https://medcitynews.com/2026/12/new-hipaa-rule-makes-data-easily-shareable-but-will-it-keep-it-safe/",
-  "summary": "Under the new HHS rule, patients will be able to access and share their health information more easily, including with third-party apps. But given this year's hundreds of major healthcare data breaches, the personal information they share might not be fully secure. The post New HIPAA Rule Makes Data Easily Shareable, But Will It Keep It Safe? appeared first on Above the Law .",
-  "date": "2026-12-14T15:03:00+00:00",
-  "image": "",
-  "tier": "yellow",
-  "score": 6,
-  "found": "2026-12-14T16:46:10.882860+00:00"
- },
- {
   "source": "Courthouse News",
   "region": "USA",
   "title": "Justices dodge Ten Commandments school fight, leaving state laws on the books",
@@ -3082,5 +3034,41 @@
   "tier": "grey",
   "score": 3,
   "found": "2026-12-22T15:54:48.802059+00:00"
+ },
+ {
+  "source": "Courthouse News",
+  "region": "USA",
+  "title": "SantaCon organizer pleads guilty to lesser tax charge in fraud case",
+  "url": "https://www.courthousenews.com/santacon-organizer-pleads-guilty-to-lesser-tax-charge-in-fraud-case/",
+  "summary": "Former SantaCon promoter Stefan Pildes was accused of skimming Christmas-themed charity drive funds for lavish personal expenses.",
+  "date": "2026-12-22T16:50:01+00:00",
+  "image": "",
+  "tier": "grey",
+  "score": 4,
+  "found": "2026-12-22T16:56:23.279465+00:00"
+ },
+ {
+  "source": "Courthouse News",
+  "region": "USA",
+  "title": "Ohio court docs are subject to Public Records Act",
+  "url": "https://www.courthousenews.com/ohio-court-docs-are-subject-to-public-records-act/",
+  "summary": "COLUMBUS, Ohio — The Ohio Supreme Court determined that court records are governed by the Ohio Public Records Act and that the state judiciary’s own administrative rules do not supersede the law, as previously held in “egregiously wrong” precedent that constituted a “breathtaking usurpation of legislative authority,” the high court ruled. The case was brought by a Cincinnati-area citizen seeking documents relating to a downtown brawl. He didn’t receive them until three months later because defen",
+  "date": "2026-12-22T16:17:13+00:00",
+  "image": "",
+  "tier": "yellow",
+  "score": 7,
+  "found": "2026-12-22T16:56:23.279465+00:00"
+ },
+ {
+  "source": "Courthouse News",
+  "region": "USA",
+  "title": "Six health professionals sentenced for negligence in death of soccer star Diego Maradona",
+  "url": "https://www.courthousenews.com/six-health-professionals-sentenced-for-negligence-in-death-of-soccer-star-diego-maradona/",
+  "summary": "The legendary Argentine player's sudden death in 2020 led to a drawn-out legal battle.",
+  "date": "2026-12-22T16:11:16+00:00",
+  "image": "",
+  "tier": "yellow",
+  "score": 7,
+  "found": "2026-12-22T16:56:23.279465+00:00"
  }
 ]
