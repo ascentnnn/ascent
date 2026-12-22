@@ -1,5 +1,24 @@
 [
   {
+    "id": "2026-12-22-supreme-court-agrees-to-review-how-the-administration-has-filled-u-s-a",
+    "title": "Supreme Court agrees to review how the administration has filled U.S. Attorney posts",
+    "dek": "The justices will hear two cases testing whether interim U.S. Attorneys can keep serving as acting officials after their 120-day terms expire.",
+    "paragraphs": [
+      "On Friday, the Supreme Court granted review in two cases challenging how the Trump administration has kept its chosen prosecutors in charge of U.S. Attorney's offices without Senate confirmation. United States v. Jackson concerns Sigal Chattah in Nevada, and United States v. Office of the New York State Attorney General concerns John Sarcone III in the Northern District of New York. The cases will be argued together early next year, with a ruling expected by the end of the term.",
+      "The dispute centers on 28 U.S.C. § 546, which lets the attorney general name an interim U.S. Attorney for 120 days, after which the district court may make the appointment. In several districts, once that period ended, the interim official stepped down, was redesignated as first assistant or special attorney, and was then treated by the Justice Department as acting U.S. Attorney under the Federal Vacancies Reform Act. The Ninth Circuit rejected that approach in Chattah's case, with Judge Eric Miller describing the statute's text and structure as unambiguous. A divided Second Circuit reached the same result as to Sarcone.",
+      "Notably, the lower courts are not split. Judges appointed by presidents of both parties have ruled against the government in New Jersey, Nevada, Los Angeles, Virginia, New Mexico and elsewhere. Solicitor General D. John Sauer argues the practice has been used for about 25 years without meaningful objection, while former Solicitor General Donald Verrilli, representing the New York attorney general's office, frames it as an Appointments Clause problem.",
+      "For practitioners and students, the case touches on statutory interpretation, the interplay between two vacancy statutes, and the constitutional limits on appointments. The outcome may also affect the validity of subpoenas, indictments and other actions taken by officials whose authority has been questioned."
+    ],
+    "date": "2026-12-22T09:54:59.095720+00:00",
+    "date_label": "22 December 2026",
+    "source": "Above the Law",
+    "source_url": "https://abovethelaw.com/2026/12/supreme-court-will-decide-whether-trumps-fake-u-s-attorneys-are-real/",
+    "tier": "yellow",
+    "image": "https://abovethelaw.com/wp-content/uploads/sites/4/2022/10/GettyImages-1243619362-scaled.jpg",
+    "image_checked": true,
+    "cover": "images/news.jpg"
+  },
+  {
     "id": "2026-12-20-supreme-court-weighs-whether-to-take-up-kalshi-sports-contract-dispute",
     "title": "Supreme Court weighs whether to take up Kalshi sports-contract dispute",
     "dek": "A split among four federal appeals courts over whether sports event contracts are federally regulated swaps may soon reach the justices.",

@@ -1,6 +1,16 @@
 /* Generated automatically by automation/update_news.py — do not edit by hand */
 window.ASCENT_NEWS = [
   {
+    "id": "2026-12-22-supreme-court-agrees-to-review-how-the-administration-has-filled-u-s-a",
+    "title": "Supreme Court agrees to review how the administration has filled U.S. Attorney posts",
+    "dek": "The justices will hear two cases testing whether interim U.S. Attorneys can keep serving as acting officials after their 120-day terms expire.",
+    "date_label": "22 December 2026",
+    "source": "Above the Law",
+    "cover": "images/news.jpg",
+    "image": "https://abovethelaw.com/wp-content/uploads/sites/4/2022/10/GettyImages-1243619362-scaled.jpg",
+    "tier": "yellow"
+  },
+  {
     "id": "2026-12-20-supreme-court-weighs-whether-to-take-up-kalshi-sports-contract-dispute",
     "title": "Supreme Court weighs whether to take up Kalshi sports-contract dispute",
     "dek": "A split among four federal appeals courts over whether sports event contracts are federally regulated swaps may soon reach the justices.",
