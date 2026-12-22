@@ -1,17 +1,5 @@
 [
  {
-  "source": "Above the Law",
-  "region": "USA",
-  "title": "Running Up That Cahill — See Generally",
-  "url": "https://abovethelaw.com/2026/12/running-up-that-cahill-see-generally/",
-  "summary": "Hogan Lovells Has A Type: After talks with DLA Piper fell apart, Cahill Gordon agreed to combine with Hogan Lovells Cadwalader, the firm that already absorbed Stroock refugees and Wall Street's oldest law firm. Dig Up, Stupid: DHS General Counsel James Percival accused Judge Noël Wise of leaking sealed ICE bodycam footage, only for the judge to point out that the government filed it publicly in the first place . BUT WAIT, THERE'S MORE! Then Percival (and one of his predecessors, Chad Mizelle) we",
-  "date": "2026-12-14T00:12:14+00:00",
-  "image": "",
-  "tier": "grey",
-  "score": 4,
-  "found": "2026-12-14T01:48:46.093673+00:00"
- },
- {
   "source": "JURIST",
   "region": "World",
   "title": "HRW calls for war crimes investigation into deadly shelling in southern Tigray",
@@ -3058,5 +3046,17 @@
   "tier": "grey",
   "score": 4,
   "found": "2026-12-22T01:06:14.084100+00:00"
+ },
+ {
+  "source": "Courthouse News",
+  "region": "USA",
+  "title": "Jury enters 11th day of deliberations in ex-Oakland mayor’s corruption trial",
+  "url": "https://www.courthousenews.com/jury-enters-11th-day-of-deliberations-in-ex-oakland-mayors-corruption-trial/",
+  "summary": "Jurors will spend Christmas Eve in a courthouse if they don't reach a verdict by then.",
+  "date": "2026-12-22T01:58:14+00:00",
+  "image": "",
+  "tier": "yellow",
+  "score": 6,
+  "found": "2026-12-22T02:07:53.164013+00:00"
  }
 ]
