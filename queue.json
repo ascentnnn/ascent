@@ -2878,5 +2878,41 @@
   "tier": "grey",
   "score": 5,
   "found": "2026-12-23T19:51:58.375837+00:00"
+ },
+ {
+  "source": "Courthouse News",
+  "region": "USA",
+  "title": "Texas wins $8.9M judgment against would-be utopian",
+  "url": "https://www.courthousenews.com/texas-wins-8-9m-judgment-against-would-be-utopian/",
+  "summary": "MENTONE, Texas — A Texas state court assessed $8.9 million in civil penalties and attorney fees against an Indiana-based social media influencer who “made 100 deceptive representations to 200,000 individuals,” or 20 million violations of state law, by advertising free homes and $5,000 monthly stipends to anyone who moved into undeveloped land he bought in Loving County. Prosecutors described the act as false advertising and an effort to stage a political takeover in the county.",
+  "date": "2026-12-23T20:39:52+00:00",
+  "image": "",
+  "tier": "yellow",
+  "score": 6,
+  "found": "2026-12-23T20:48:07.337205+00:00"
+ },
+ {
+  "source": "Courthouse News",
+  "region": "USA",
+  "title": "TikTok’s parental controls violate Texas law",
+  "url": "https://www.courthousenews.com/tiktoks-parental-controls-violate-texas-law/",
+  "summary": "AUSTIN, Texas — A Texas court found TikTok violated the state’s Securing Children Online through Parental Empowerment Act because the app’s Family Pairing tool does not comply with the law’s requirements, e.g. it does not verify parents’ relationship with their kids and children can unlink their connection to their parents at any time. The court declines to decide how many violations of the law TikTok has engaged in, in part because there are factual disputes concerning whether TikTok shared min",
+  "date": "2026-12-23T20:07:17+00:00",
+  "image": "",
+  "tier": "yellow",
+  "score": 7,
+  "found": "2026-12-23T20:48:07.337205+00:00"
+ },
+ {
+  "source": "Courthouse News",
+  "region": "USA",
+  "title": "Judge won’t block California’s minimum wage for seasonal farmworkers",
+  "url": "https://www.courthousenews.com/judge-wont-block-californias-minimum-wage-for-seasonal-farmworkers/",
+  "summary": "The judge said an agricultural trade association had waited too long to file its motion for a temporary restraining order.",
+  "date": "2026-12-23T19:56:01+00:00",
+  "image": "",
+  "tier": "grey",
+  "score": 4,
+  "found": "2026-12-23T20:48:07.337205+00:00"
  }
 ]
