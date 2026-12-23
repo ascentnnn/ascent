@@ -2962,5 +2962,53 @@
   "tier": "yellow",
   "score": 7,
   "found": "2026-12-22T23:42:49.696037+00:00"
+ },
+ {
+  "source": "Courthouse News",
+  "region": "USA",
+  "title": "Advocates file lawsuit challenging Trump administration’s plan to deport Somali refugees",
+  "url": "https://www.courthousenews.com/advocates-file-lawsuit-challenging-trump-administrations-plan-to-deport-somali-refugees/",
+  "summary": "The lawsuit argues that it is the first time the government has declared an entire class of refugees to be a national security threat based on their national origin and ordered their removal.",
+  "date": "2026-12-23T00:55:08+00:00",
+  "image": "",
+  "tier": "yellow",
+  "score": 8,
+  "found": "2026-12-23T01:09:13.430799+00:00"
+ },
+ {
+  "source": "Courthouse News",
+  "region": "USA",
+  "title": "Jury convicts former Oakland mayor and others in bribery scheme",
+  "url": "https://www.courthousenews.com/jury-convicts-former-oakland-mayor-and-others-in-bribery-scheme/",
+  "summary": "OAKLAND, Calif. (CN) — A 12-person jury convicted four defendants, including former Oakland mayor Sheng Thao, Tuesday after 12 days of deliberation in a high-profile criminal trial that featured the prosecution’s star witness admitting to lying on the stand and the defense filing last-minute motions accusing the government of misconduct. Throughout the eight-week trial, defense",
+  "date": "2026-12-23T00:45:05+00:00",
+  "image": "",
+  "tier": "yellow",
+  "score": 6,
+  "found": "2026-12-23T01:09:13.430799+00:00"
+ },
+ {
+  "source": "Above the Law",
+  "region": "USA",
+  "title": "Blanche Blanked — See Also",
+  "url": "https://abovethelaw.com/2026/12/blanche-blanked-see-also/",
+  "summary": "Todd Blanche Got Past The Senate, The Metropolitan Club Was Another Story: Turns out 50-49 doesn't cut it everywhere. The Weil Diaspora Has A New Leader: Skadden overtakes Simpson Thacher. Contempt Pays : DOJ official teases bonuses for government attorneys that earn benchslaps . Very Merry Money : Katten and White & Case are showing associates love with big bags of bonus cash. The post Blanche Blanked — See Also appeared first on Above the Law .",
+  "date": "2026-12-23T00:32:00+00:00",
+  "image": "",
+  "tier": "grey",
+  "score": 5,
+  "found": "2026-12-23T01:09:13.430799+00:00"
+ },
+ {
+  "source": "Above the Law",
+  "region": "USA",
+  "title": "Meet The Judge Who Can’t Stop Quoting Himself",
+  "url": "https://abovethelaw.com/2026/12/meet-the-judge-who-cant-stop-quoting-himself/",
+  "summary": "A new study of citation habits crowns the federal bench's top self-citer. The post Meet The Judge Who Can’t Stop Quoting Himself appeared first on Above the Law .",
+  "date": "2026-12-23T00:01:00+00:00",
+  "image": "",
+  "tier": "grey",
+  "score": 6,
+  "found": "2026-12-23T01:09:13.430799+00:00"
  }
 ]
