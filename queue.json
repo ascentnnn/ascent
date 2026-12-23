@@ -2,78 +2,6 @@
  {
   "source": "Courthouse News",
   "region": "USA",
-  "title": "Government settles mass layoff suit, agrees to offer hiring priority to former employees",
-  "url": "https://www.courthousenews.com/government-settles-mass-layoff-suit-agrees-to-offer-hiring-priority-to-former-employees/",
-  "summary": "The settlement resolves claims brought by a coalition of cities, labor unions and nonprofits over DOGE’s efforts to overhaul the federal government.",
-  "date": "2026-12-15T01:26:25+00:00",
-  "image": "",
-  "tier": "yellow",
-  "score": 7,
-  "found": "2026-12-15T01:47:17.768168+00:00"
- },
- {
-  "source": "Courthouse News",
-  "region": "USA",
-  "title": "California judge rules against abortion pill reversal advocates in landmark trial verdict",
-  "url": "https://www.courthousenews.com/california-judge-rules-against-abortion-pill-reversal-advocates-in-landmark-trial-verdict/",
-  "summary": "The state argued Californians have the right to access safe and legal abortions, the right to facts about the procedure and the right to make informed decisions.",
-  "date": "2026-12-15T00:28:09+00:00",
-  "image": "",
-  "tier": "yellow",
-  "score": 7,
-  "found": "2026-12-15T01:47:17.768168+00:00"
- },
- {
-  "source": "Courthouse News",
-  "region": "USA",
-  "title": "Massachusetts high court says Kalshi can be regulated by state gambling laws",
-  "url": "https://www.courthousenews.com/massachusetts-high-court-says-kalshi-can-be-regulated-by-state-gambling-laws/",
-  "summary": "Appellate courts have split over if states have authority to regulate Kalshi and other online prediction markets.",
-  "date": "2026-12-15T00:27:58+00:00",
-  "image": "",
-  "tier": "yellow",
-  "score": 7,
-  "found": "2026-12-15T01:47:17.768168+00:00"
- },
- {
-  "source": "Courthouse News",
-  "region": "USA",
-  "title": "Eighth Circuit pressed over due process in mandatory detention fight",
-  "url": "https://www.courthousenews.com/eighth-circuit-pressed-over-due-process-in-mandatory-detention-fight/",
-  "summary": "The hearing marks the first major test for the court since it backed the Trump administration's policy against bond hearings for immigrants lacking permanent status.",
-  "date": "2026-12-15T00:14:04+00:00",
-  "image": "",
-  "tier": "yellow",
-  "score": 6,
-  "found": "2026-12-15T01:47:17.768168+00:00"
- },
- {
-  "source": "Above the Law",
-  "region": "USA",
-  "title": "Law School Exams Crash And Burn — See Also",
-  "url": "https://abovethelaw.com/2026/12/law-school-exams-crash-and-burn-see-also/",
-  "summary": "ExamSoft Is Down Right In The Middle Of Law School Finals: Blue books are having a renaissance. Trained Seals : Yale Law's Jed Rubenfeld does his little act for the amusement of the right-wing grievance audience . Every Court Says Trump's U.S. Attorney Workaround Is Illegal, So Naturally SCOTUS Wants A Look: E ight districts, a dozen losses, and one court left to try. Bigger Salaries For Senior Associates : Akin goes up to $465K for the Class of 2018+, following in Ropes & Gray's footsteps . Bew",
-  "date": "2026-12-15T00:32:00+00:00",
-  "image": "",
-  "tier": "grey",
-  "score": 4,
-  "found": "2026-12-15T01:47:17.768168+00:00"
- },
- {
-  "source": "Above the Law",
-  "region": "USA",
-  "title": "The Firm Behind Gotye’s Fight Over ‘Somebody That I Used To Know’",
-  "url": "https://abovethelaw.com/2026/12/the-firm-behind-gotyes-fight-over-somebody-that-i-used-to-know/",
-  "summary": "Music sample showdown has a top-flight entertainment practice behind it. The post The Firm Behind Gotye’s Fight Over ‘Somebody That I Used To Know’ appeared first on Above the Law .",
-  "date": "2026-12-15T00:02:00+00:00",
-  "image": "",
-  "tier": "grey",
-  "score": 5,
-  "found": "2026-12-15T01:47:17.768168+00:00"
- },
- {
-  "source": "Courthouse News",
-  "region": "USA",
   "title": "Judge renews orders for Trump administration to restart 2027 green card lottery",
   "url": "https://www.courthousenews.com/judge-renews-orders-for-trump-administration-to-restart-2027-green-card-lottery/",
   "summary": "Federal immigration law requires the government accept Diversity Visa program applications each year, but advocates maintain the government is purposefully dragging its feet.",
@@ -3010,5 +2938,17 @@
   "tier": "grey",
   "score": 6,
   "found": "2026-12-23T01:09:13.430799+00:00"
+ },
+ {
+  "source": "Courthouse News",
+  "region": "USA",
+  "title": "Dr. ChatGPT",
+  "url": "https://www.courthousenews.com/dr-chatgpt/",
+  "summary": "SAN FRANCISCO — A woman says OpenAI illegally practiced medicine when it caused her to taper off her psychiatric medication. She consulted its ChatGPT chatbot, which fabricated the medication as the reason for her miscarriage. She later went through withdrawal symptoms including suicidal ideation as a result of the taper.",
+  "date": "2026-12-23T01:43:33+00:00",
+  "image": "",
+  "tier": "yellow",
+  "score": 7,
+  "found": "2026-12-23T02:06:48.199289+00:00"
  }
 ]
