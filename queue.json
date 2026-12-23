@@ -1,101 +1,5 @@
 [
  {
-  "source": "Courthouse News",
-  "region": "USA",
-  "title": "San Diego County must face claims that employees sexually abused teens in juvenile lockups",
-  "url": "https://www.courthousenews.com/san-diego-county-must-face-claims-that-employees-sexually-abused-teens-in-juvenile-lockups/",
-  "summary": "A federal judge allowed key claims to proceed in a lawsuit accusing San Diego County employees of sexually abusing six former juvenile detainees.",
-  "date": "2026-12-15T20:58:20+00:00",
-  "image": "",
-  "tier": "yellow",
-  "score": 6,
-  "found": "2026-12-15T21:19:49.077534+00:00"
- },
- {
-  "source": "Courthouse News",
-  "region": "USA",
-  "title": "Attorneys take fight over ‘judge shopping’ sanctions to 11th Circuit",
-  "url": "https://www.courthousenews.com/attorneys-take-fight-over-judge-shopping-sanctions-to-11th-circuit/",
-  "summary": "Three attorneys were sanctioned in transgender care litigation in what a federal court characterized as a \"bad-faith scheme.\"",
-  "date": "2026-12-15T20:52:36+00:00",
-  "image": "",
-  "tier": "yellow",
-  "score": 7,
-  "found": "2026-12-15T21:19:49.077534+00:00"
- },
- {
-  "source": "Courthouse News",
-  "region": "USA",
-  "title": "Trump wins fight to curb federal workers’ bargaining rights",
-  "url": "https://www.courthousenews.com/trump-wins-fight-to-curb-federal-workers-bargaining-rights/",
-  "summary": "The D.C. Circuit majority's central reason for overturning the lower court's ruling on federal workers' bargaining rights was that the unions filed their claims in the wrong court.",
-  "date": "2026-12-15T20:07:17+00:00",
-  "image": "",
-  "tier": "yellow",
-  "score": 7,
-  "found": "2026-12-15T21:19:49.077534+00:00"
- },
- {
-  "source": "Courthouse News",
-  "region": "USA",
-  "title": "Le Pen-backed bid fails to undo EU asylum-sharing rules",
-  "url": "https://www.courthousenews.com/le-pen-backed-bid-fails-to-undo-eu-asylum-sharing-rules/",
-  "summary": "European governments have to accept people, send money or provide staff to countries overloaded with asylum requests — measures the far right uses as ammunition in its anti-immigrant stance.",
-  "date": "2026-12-15T19:58:49+00:00",
-  "image": "",
-  "tier": "yellow",
-  "score": 7,
-  "found": "2026-12-15T21:19:49.077534+00:00"
- },
- {
-  "source": "Above the Law",
-  "region": "USA",
-  "title": "Arkansas Chief Justice Blasts ‘Least Qualified Judicial Candidate’ Hiland. Senate Confirms Him Anyway.",
-  "url": "https://abovethelaw.com/2026/12/arkansas-chief-justice-blasts-least-qualified-judicial-candidate-hiland-senate-confirms-him-anyway/",
-  "summary": "And misspells his name in the process. The post Arkansas Chief Justice Blasts ‘Least Qualified Judicial Candidate’ Hiland. Senate Confirms Him Anyway. appeared first on Above the Law .",
-  "date": "2026-12-15T21:16:00+00:00",
-  "image": "",
-  "tier": "grey",
-  "score": 5,
-  "found": "2026-12-15T21:19:49.077534+00:00"
- },
- {
-  "source": "Above the Law",
-  "region": "USA",
-  "title": "Donald Trump May Have Just Dictated The Worst Written DOJ Brief Of All Time",
-  "url": "https://abovethelaw.com/2026/12/donald-trump-may-have-just-dictated-the-worst-written-doj-brief-of-all-time/",
-  "summary": "The latest filing in the triumphal arch case is atrociously bad. The post Donald Trump May Have Just Dictated The Worst Written DOJ Brief Of All Time appeared first on Above the Law .",
-  "date": "2026-12-15T20:48:00+00:00",
-  "image": "",
-  "tier": "grey",
-  "score": 4,
-  "found": "2026-12-15T21:19:49.077534+00:00"
- },
- {
-  "source": "Above the Law",
-  "region": "USA",
-  "title": "Biglaw Is Betting Big On AI. Are First-Year Associates About To Pay The Price?",
-  "url": "https://abovethelaw.com/2026/12/biglaw-is-betting-big-on-ai-are-first-year-associates-about-to-pay-the-price/",
-  "summary": "Biglaw’s associate classes could get leaner as firms pour millions into AI. The post Biglaw Is Betting Big On AI. Are First-Year Associates About To Pay The Price? appeared first on Above the Law .",
-  "date": "2026-12-15T20:15:00+00:00",
-  "image": "",
-  "tier": "grey",
-  "score": 6,
-  "found": "2026-12-15T21:19:49.077534+00:00"
- },
- {
-  "source": "Above the Law",
-  "region": "USA",
-  "title": "Axinn Keeps Beating Biglaw On Salaries, And Announces Year-End And Supplemental Bonuses",
-  "url": "https://abovethelaw.com/2026/12/axinn-keeps-keeps-beating-biglaw-on-salaries-and-announces-year-end-and-supplemental-bonuses/",
-  "summary": "Market is just the starting point. The post Axinn Keeps Beating Biglaw On Salaries, And Announces Year-End And Supplemental Bonuses appeared first on Above the Law .",
-  "date": "2026-12-15T19:42:00+00:00",
-  "image": "",
-  "tier": "grey",
-  "score": 5,
-  "found": "2026-12-15T21:19:49.077534+00:00"
- },
- {
   "source": "The Guardian",
   "region": "World",
   "title": "Mother of Henry Nowak’s killer faces deportation from UK",
@@ -2914,5 +2818,17 @@
   "tier": "grey",
   "score": 4,
   "found": "2026-12-23T20:48:07.337205+00:00"
+ },
+ {
+  "source": "Above the Law",
+  "region": "USA",
+  "title": "The Anti-Antitrust Division",
+  "url": "https://abovethelaw.com/2026/12/the-anti-antitrust-division/",
+  "summary": "DOJ pulls lawyers off policing monopolies to clean up immigration messes. The post The Anti-Antitrust Division appeared first on Above the Law .",
+  "date": "2026-12-23T21:32:00+00:00",
+  "image": "",
+  "tier": "yellow",
+  "score": 6,
+  "found": "2026-12-23T21:45:29.676828+00:00"
  }
 ]
