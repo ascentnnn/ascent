@@ -2926,5 +2926,29 @@
   "tier": "grey",
   "score": 6,
   "found": "2026-12-23T14:05:31.099024+00:00"
+ },
+ {
+  "source": "SCOTUSblog",
+  "region": "USA",
+  "title": "What the Democrats poised to lead Congress have said about court reform",
+  "url": "https://www.scotusblog.com/2026/12/what-the-democrats-poised-to-lead-congress-have-said-about-court-reform/",
+  "summary": "",
+  "date": "2026-12-23T14:30:00+00:00",
+  "image": "https://cdn.sanity.io/images/pito4za5/production/cff35607ecde3f0d88a12dc4fb38fe43400cbc43-1024x683.jpg?w=1200&fit=max",
+  "tier": "grey",
+  "score": 5,
+  "found": "2026-12-23T14:58:42.228779+00:00"
+ },
+ {
+  "source": "SCOTUSblog",
+  "region": "USA",
+  "title": "Senator proposes new limits on Supreme Court service",
+  "url": "https://www.scotusblog.com/2026/12/senator-proposes-new-limits-on-supreme-court-service/",
+  "summary": "Plus, what explains the decrease in interim docket activity?",
+  "date": "2026-12-23T14:00:00+00:00",
+  "image": "https://cdn.sanity.io/images/pito4za5/production/d9859e7706474213efb48f53e5f281d6f579f544-2560x1708.jpg?w=1200&fit=max",
+  "tier": "yellow",
+  "score": 6,
+  "found": "2026-12-23T14:58:42.228779+00:00"
  }
 ]
