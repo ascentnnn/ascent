@@ -1,5 +1,24 @@
 [
   {
+    "id": "2026-12-24-supreme-court-agrees-to-review-westfall-act-question-in-carroll-defama",
+    "title": "Supreme Court agrees to review Westfall Act question in Carroll defamation case",
+    "dek": "The justices will consider whether federal employee immunity should have protected Trump from E. Jean Carroll's $83.3 million defamation judgment.",
+    "paragraphs": [
+      "The Supreme Court has agreed to hear a Justice Department appeal that could undo the $83.3 million defamation judgment E. Jean Carroll won against President Donald Trump. A jury reached that verdict in January 2024. It awarded $18.3 million in compensatory damages and $65 million in punitive damages over statements in which Trump denied her rape allegation and called her a liar. The case is known as Carroll I.",
+      "At issue is the Westfall Act. The statute lets the United States take the place of a federal employee as the defendant in tort suits over conduct within the scope of that employee's official duties. In 2020, then-Attorney General William Barr certified that Trump's remarks had been made in his official capacity. The next administration's attorney general withdrew that certification, and the case went forward against Trump personally. After Trump returned to office, former Attorney General Pam Bondi sought to recertify the statements. A lower court ruled in 2025 that the department could not step in once the trial had ended. The justices will now decide whether she should have been allowed to intervene.",
+      "The case raises questions that matter to practitioners: whether a scope-of-employment certification can be withdrawn and later revived, and how late in litigation the government may intervene. The government argues that the risk of personal liability could deter officials from exercising their duties. Carroll counters that the government missed the statute's deadline and that the dispute is unlikely to recur.",
+      "The Court took no action on Trump's separate petition. That petition argues presidential immunity should have shaped the evidence heard at trial, a defense the Second Circuit found he had waived. The government has suggested the Court could resolve the appeal on statutory grounds and leave those constitutional questions undecided."
+    ],
+    "date": "2026-12-24T09:02:11.519808+00:00",
+    "date_label": "24 December 2026",
+    "source": "Courthouse News",
+    "source_url": "https://www.courthousenews.com/supreme-court-to-consider-tossing-e-jean-carroll-83-3m-defamation-verdict-against-trump/",
+    "tier": "yellow",
+    "image": "https://www.courthousenews.com/wp-content/uploads/2026/08/e-jean-carroll-in-sunglasses-at-trump-trial.jpg",
+    "image_checked": true,
+    "cover": "images/news.jpg"
+  },
+  {
     "id": "2026-12-22-supreme-court-agrees-to-review-how-the-administration-has-filled-u-s-a",
     "title": "Supreme Court agrees to review how the administration has filled U.S. Attorney posts",
     "dek": "The justices will hear two cases testing whether interim U.S. Attorneys can keep serving as acting officials after their 120-day terms expire.",

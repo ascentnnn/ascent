@@ -1,6 +1,16 @@
 /* Generated automatically by automation/update_news.py — do not edit by hand */
 window.ASCENT_NEWS = [
   {
+    "id": "2026-12-24-supreme-court-agrees-to-review-westfall-act-question-in-carroll-defama",
+    "title": "Supreme Court agrees to review Westfall Act question in Carroll defamation case",
+    "dek": "The justices will consider whether federal employee immunity should have protected Trump from E. Jean Carroll's $83.3 million defamation judgment.",
+    "date_label": "24 December 2026",
+    "source": "Courthouse News",
+    "cover": "images/news.jpg",
+    "image": "https://www.courthousenews.com/wp-content/uploads/2026/08/e-jean-carroll-in-sunglasses-at-trump-trial.jpg",
+    "tier": "yellow"
+  },
+  {
     "id": "2026-12-22-supreme-court-agrees-to-review-how-the-administration-has-filled-u-s-a",
     "title": "Supreme Court agrees to review how the administration has filled U.S. Attorney posts",
     "dek": "The justices will hear two cases testing whether interim U.S. Attorneys can keep serving as acting officials after their 120-day terms expire.",
