@@ -2506,5 +2506,41 @@
   "tier": "yellow",
   "score": 6,
   "found": "2026-12-23T23:44:29.137203+00:00"
+ },
+ {
+  "source": "UN News",
+  "region": "World",
+  "title": "UN urges ratification of cybercrime treaty as threat grows",
+  "url": "https://news.un.org/feed/view/en/story/2026/12/1169069",
+  "summary": "Countries must urgently raise awareness of the dangers of online fraud, recruitment and human trafficking and strengthen cooperation to combat these cross-border threats, the UN Office on Drugs and Crime (UNODC) said on Thursday.",
+  "date": "2026-12-24T12:00:00+00:00",
+  "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/07-02-2025-UNODC-Cambodia-02.jpg/image560x340cropped.jpg",
+  "tier": "yellow",
+  "score": 6,
+  "found": "2026-12-24T14:55:46.909288+00:00"
+ },
+ {
+  "source": "SCOTUSblog",
+  "region": "USA",
+  "title": "A history of the Supreme Court’s surprisingly controversial Christmas party",
+  "url": "https://www.scotusblog.com/2026/12/a-history-of-the-supreme-courts-surprisingly-controversial-christmas-party/",
+  "summary": "",
+  "date": "2026-12-24T14:30:00+00:00",
+  "image": "https://cdn.sanity.io/images/pito4za5/production/a6918f55ea96882d67d59af02d17630ee3f4431b-480x640.jpg?w=1200&fit=max",
+  "tier": "grey",
+  "score": 5,
+  "found": "2026-12-24T14:55:46.909288+00:00"
+ },
+ {
+  "source": "SCOTUSblog",
+  "region": "USA",
+  "title": "Heading into Christmas break",
+  "url": "https://www.scotusblog.com/2026/12/heading-into-christmas-break/",
+  "summary": "Plus, what the Democrats poised to lead Congress have said about court reform.",
+  "date": "2026-12-24T14:00:00+00:00",
+  "image": "https://cdn.sanity.io/images/pito4za5/production/d9859e7706474213efb48f53e5f281d6f579f544-2560x1708.jpg?w=1200&fit=max",
+  "tier": "grey",
+  "score": 5,
+  "found": "2026-12-24T14:55:46.909288+00:00"
  }
 ]
