@@ -2,42 +2,6 @@
  {
   "source": "Courthouse News",
   "region": "USA",
-  "title": "Nvidia wins EU fight over AI startup, but regulators see a larger victory",
-  "url": "https://www.courthousenews.com/nvidia-wins-eu-fight-over-ai-startup-but-regulators-see-a-larger-victory/",
-  "summary": "Europe’s competition watchdogs can still scrutinize buyouts of small companies that don't rise to the EU’s usual revenue thresholds.",
-  "date": "2026-12-16T16:42:57+00:00",
-  "image": "",
-  "tier": "yellow",
-  "score": 7,
-  "found": "2026-12-16T16:49:01.684197+00:00"
- },
- {
-  "source": "SCOTUSblog",
-  "region": "USA",
-  "title": "Supreme Court vacates lower court ruling that found Alabama congressional map to be racially discriminatory",
-  "url": "https://www.scotusblog.com/2026/12/supreme-court-vacates-lower-court-ruling-finding-alabama-congressional-map-to-be-racially-discri/",
-  "summary": "",
-  "date": "2026-12-16T16:28:58+00:00",
-  "image": "https://cdn.sanity.io/images/pito4za5/production/f29ac0e7ca44e46b0b94a9fe9488f320fd0f7311-1024x683.jpg?w=1200&fit=max",
-  "tier": "yellow",
-  "score": 8,
-  "found": "2026-12-16T16:49:01.684197+00:00"
- },
- {
-  "source": "SCOTUSblog",
-  "region": "USA",
-  "title": "Court agrees to decide whether federal government may take President Trump’s place in E. Jean Carroll suit",
-  "url": "https://www.scotusblog.com/2026/12/court-agrees-to-decide-whether-federal-government-may-take-president-trumps-place-in-and-dispose/",
-  "summary": "",
-  "date": "2026-12-16T15:44:45+00:00",
-  "image": "https://cdn.sanity.io/images/pito4za5/production/00ef52a65bd297c5dceb233d38fdbcecf8eaaa2a-2560x1707.jpg?w=1200&fit=max",
-  "tier": "yellow",
-  "score": 7,
-  "found": "2026-12-16T16:49:01.684197+00:00"
- },
- {
-  "source": "Courthouse News",
-  "region": "USA",
   "title": "States blast AI companies for ‘playing Russian roulette’ with the public",
   "url": "https://www.courthousenews.com/states-blast-ai-companies-for-playing-russian-roulette-with-the-public/",
   "summary": "A bipartisan four-state coalition is suing several AI developers to pressure them to implement guardrails on their technology.",
@@ -2494,5 +2458,17 @@
   "tier": "yellow",
   "score": 6,
   "found": "2026-12-24T15:54:09.039693+00:00"
+ },
+ {
+  "source": "Above the Law",
+  "region": "USA",
+  "title": "House Democrats Recruit Biglaw Heavyweight To Take On Trump’s ‘Abuse Of Power’",
+  "url": "https://abovethelaw.com/2026/12/house-democrats-recruit-biglaw-heavyweight-to-take-on-trumps-abuse-of-power/",
+  "summary": "This Debevoise partner is assembling a legal dream team to hold the administration accountable. The post House Democrats Recruit Biglaw Heavyweight To Take On Trump’s ‘Abuse Of Power’ appeared first on Above the Law .",
+  "date": "2026-12-24T16:27:00+00:00",
+  "image": "",
+  "tier": "grey",
+  "score": 5,
+  "found": "2026-12-24T16:54:31.112129+00:00"
  }
 ]
