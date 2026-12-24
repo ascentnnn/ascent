@@ -2,102 +2,6 @@
  {
   "source": "Courthouse News",
   "region": "USA",
-  "title": "Labcorp hit with class action lawsuits after hackers claim responsibility for data breach",
-  "url": "https://www.courthousenews.com/labcorp-hit-with-class-action-lawsuits-after-hackers-claim-responsibility-for-data-breach/",
-  "summary": "Cybercriminal group Inception has claimed responsibility for a cyberattack on Labcorp.",
-  "date": "2026-12-16T19:28:23+00:00",
-  "image": "",
-  "tier": "yellow",
-  "score": 6,
-  "found": "2026-12-16T19:45:21.820939+00:00"
- },
- {
-  "source": "Courthouse News",
-  "region": "USA",
-  "title": "EU, India formally sign ‘mother of all’ trade deals",
-  "url": "https://www.courthousenews.com/eu-india-formally-sign-mother-of-all-trade-deals/",
-  "summary": "New Delhi sees the European bloc as an important source of much-needed technology and investment to rapidly upscale its infrastructure and create much-needed jobs.",
-  "date": "2026-12-16T19:00:41+00:00",
-  "image": "",
-  "tier": "yellow",
-  "score": 7,
-  "found": "2026-12-16T19:45:21.820939+00:00"
- },
- {
-  "source": "Courthouse News",
-  "region": "USA",
-  "title": "Fight over Minnesota voter rolls reaches Eighth Circuit as Trump losses mount",
-  "url": "https://www.courthousenews.com/fight-over-minnesota-voter-rolls-reaches-eighth-circuit-as-trump-losses-mount/",
-  "summary": "The Trump administration's pursuit of unredacted state voter rolls has run into a wall of federal court dismissals.",
-  "date": "2026-12-16T18:59:26+00:00",
-  "image": "",
-  "tier": "yellow",
-  "score": 6,
-  "found": "2026-12-16T19:45:21.820939+00:00"
- },
- {
-  "source": "Courthouse News",
-  "region": "USA",
-  "title": "Arkansas defends parole board against class action at Eighth Circuit",
-  "url": "https://www.courthousenews.com/arkansas-defends-parole-board-against-class-action-at-eighth-circuit/",
-  "summary": "Plaintiffs say they didn't get a fair shake at hearings to revoke their parole, but the state argues they don't have standing since their injuries weren't imminent or concrete.",
-  "date": "2026-12-16T18:55:21+00:00",
-  "image": "",
-  "tier": "grey",
-  "score": 5,
-  "found": "2026-12-16T19:45:21.820939+00:00"
- },
- {
-  "source": "Courthouse News",
-  "region": "USA",
-  "title": "Alaska officials close investigation into US Senate race, find no criminal laws broken",
-  "url": "https://www.courthousenews.com/alaska-officials-close-investigation-into-us-senate-race-find-no-criminal-laws-broken/",
-  "summary": "Mary Peltola defeated two-term Sen. Dan Sullivan last month in what had been one of the nation’s most closely watched races. The race also featured a second Dan Sullivan.",
-  "date": "2026-12-16T18:54:53+00:00",
-  "image": "",
-  "tier": "grey",
-  "score": 4,
-  "found": "2026-12-16T19:45:21.820939+00:00"
- },
- {
-  "source": "Above the Law",
-  "region": "USA",
-  "title": "Global Law Firm Partner Writes Original Songs To Get You Through The Bar Exam",
-  "url": "https://abovethelaw.com/2026/12/global-law-firm-partner-writes-original-songs-to-get-you-through-the-bar-exam/",
-  "summary": "Hearsay has a hook now. The post Global Law Firm Partner Writes Original Songs To Get You Through The Bar Exam appeared first on Above the Law .",
-  "date": "2026-12-16T19:42:00+00:00",
-  "image": "",
-  "tier": "grey",
-  "score": 4,
-  "found": "2026-12-16T19:45:21.820939+00:00"
- },
- {
-  "source": "Above the Law",
-  "region": "USA",
-  "title": "Relativity’s Latest Study: Our Judges Are Strangers In A Strange Land",
-  "url": "https://abovethelaw.com/2026/12/relativitys-latest-study-our-judges-are-strangers-in-a-strange-land/",
-  "summary": "Return to the blinking VCR clock era of yesteryear ... but this time, with judges and AI! The post Relativity’s Latest Study: Our Judges Are Strangers In A Strange Land appeared first on Above the Law .",
-  "date": "2026-12-16T19:13:00+00:00",
-  "image": "",
-  "tier": "grey",
-  "score": 6,
-  "found": "2026-12-16T19:45:21.820939+00:00"
- },
- {
-  "source": "Above the Law",
-  "region": "USA",
-  "title": "Putting James Comey In Prison: The DOJ’s Select Your Own Misadventure",
-  "url": "https://abovethelaw.com/2026/12/putting-james-comey-in-prison/",
-  "summary": "Can you successfully put Comey in prison for the president? (Spoiler: No.) The post Putting James Comey In Prison: The DOJ’s Select Your Own Misadventure appeared first on Above the Law .",
-  "date": "2026-12-16T18:49:00+00:00",
-  "image": "",
-  "tier": "yellow",
-  "score": 6,
-  "found": "2026-12-16T19:45:21.820939+00:00"
- },
- {
-  "source": "Courthouse News",
-  "region": "USA",
   "title": "Florida fights $133K legal fee award to voting rights groups",
   "url": "https://www.courthousenews.com/florida-fights-133k-legal-fee-award-to-voting-rights-groups/",
   "summary": "A federal judge blocked enforcement of changes made to Florida's voting laws, but the 11th Circuit overturned many portions of the order.",
@@ -2434,5 +2338,17 @@
   "tier": "yellow",
   "score": 6,
   "found": "2026-12-24T18:53:59.750018+00:00"
+ },
+ {
+  "source": "Above the Law",
+  "region": "USA",
+  "title": "Clio’s Joshua Lenon On What The 2026 Legal Trends Report Reveals About AI’s ROI For Law Firms",
+  "url": "https://www.lawnext.com/2026/12/clios-joshua-lenon-on-what-the-2026-legal-trends-report-reveals-about-ais-roi-for-law-firms.html",
+  "summary": "Lawyers are on pace to bill 42% of their workday this year, a three-point jump from 2025 and the biggest in the report’s history. The post Clio’s Joshua Lenon On What The 2026 Legal Trends Report Reveals About AI’s ROI For Law Firms appeared first on Above the Law .",
+  "date": "2026-12-24T19:32:00+00:00",
+  "image": "",
+  "tier": "yellow",
+  "score": 6,
+  "found": "2026-12-24T19:49:15.591926+00:00"
  }
 ]
