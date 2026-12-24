@@ -2,30 +2,6 @@
  {
   "source": "Courthouse News",
   "region": "USA",
-  "title": "States blast AI companies for ‘playing Russian roulette’ with the public",
-  "url": "https://www.courthousenews.com/states-blast-ai-companies-for-playing-russian-roulette-with-the-public/",
-  "summary": "A bipartisan four-state coalition is suing several AI developers to pressure them to implement guardrails on their technology.",
-  "date": "2026-12-16T17:11:46+00:00",
-  "image": "",
-  "tier": "yellow",
-  "score": 7,
-  "found": "2026-12-16T17:42:09.428144+00:00"
- },
- {
-  "source": "SCOTUSblog",
-  "region": "USA",
-  "title": "Supreme Court to decide constitutionality of large-capacity magazines",
-  "url": "https://www.scotusblog.com/2026/12/supreme-court-to-decide-constitutionality-of-large-capacity-magazines/",
-  "summary": "",
-  "date": "2026-12-16T17:17:44+00:00",
-  "image": "https://cdn.sanity.io/images/pito4za5/production/76908e97ef1e5d478bfa09aee0ddeb21768a6dd2-1024x683.jpg?w=1200&fit=max",
-  "tier": "yellow",
-  "score": 8,
-  "found": "2026-12-16T17:42:09.428144+00:00"
- },
- {
-  "source": "Courthouse News",
-  "region": "USA",
   "title": "Google settles with FTC over AI-related search for schools",
   "url": "https://www.courthousenews.com/google-settles-with-ftc-over-ai-related-search-for-schools/",
   "summary": "The tech giant also agreed to pay $1 billion to settle claims with the Federal Trade Commission.",
