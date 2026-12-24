@@ -2,78 +2,6 @@
  {
   "source": "Courthouse News",
   "region": "USA",
-  "title": "Florida fights $133K legal fee award to voting rights groups",
-  "url": "https://www.courthousenews.com/florida-fights-133k-legal-fee-award-to-voting-rights-groups/",
-  "summary": "A federal judge blocked enforcement of changes made to Florida's voting laws, but the 11th Circuit overturned many portions of the order.",
-  "date": "2026-12-16T20:45:41+00:00",
-  "image": "",
-  "tier": "yellow",
-  "score": 6,
-  "found": "2026-12-16T20:49:15.448694+00:00"
- },
- {
-  "source": "Courthouse News",
-  "region": "USA",
-  "title": "Trump administration sues Houston over order limiting police cooperation with ICE",
-  "url": "https://www.courthousenews.com/trump-administration-sues-houston-over-order-limiting-police-cooperation-with-ice/",
-  "summary": "Mayor John Whitmire’s November executive order prevents Houston police from contacting ICE agents in stops that find civil immigration warrants but do not result in arrests.",
-  "date": "2026-12-16T20:40:38+00:00",
-  "image": "",
-  "tier": "yellow",
-  "score": 7,
-  "found": "2026-12-16T20:49:15.448694+00:00"
- },
- {
-  "source": "Courthouse News",
-  "region": "USA",
-  "title": "NASA scientists’ mission to restore shuttered library dead on arrival",
-  "url": "https://www.courthousenews.com/nasa-scientists-mission-to-restore-shuttered-library-dead-on-arrival/",
-  "summary": "Gripes as to how NASA manages the resources available to its employees don't belong in federal court, a judge ruled.",
-  "date": "2026-12-16T20:26:38+00:00",
-  "image": "",
-  "tier": "grey",
-  "score": 5,
-  "found": "2026-12-16T20:49:15.448694+00:00"
- },
- {
-  "source": "Courthouse News",
-  "region": "USA",
-  "title": "Amazon escapes some labor violations but can’t challenge rule banning captive audience meetings",
-  "url": "https://www.courthousenews.com/amazon-escapes-some-labor-violations-but-cant-challenge-rule-banning-captive-audience-meetings/",
-  "summary": "Amazon cannot challenge a labor ruling that bars employers from requiring workers to attend meetings where they share their views on unionization.",
-  "date": "2026-12-16T19:52:43+00:00",
-  "image": "",
-  "tier": "yellow",
-  "score": 6,
-  "found": "2026-12-16T20:49:15.448694+00:00"
- },
- {
-  "source": "Courthouse News",
-  "region": "USA",
-  "title": "Labcorp hit with class actions after hackers claim responsibility for data breach",
-  "url": "https://www.courthousenews.com/labcorp-hit-with-class-actions-after-hackers-claim-responsibility-for-data-breach/",
-  "summary": "Cybercriminal group Inception has claimed responsibility for a cyberattack on Labcorp.",
-  "date": "2026-12-16T19:28:23+00:00",
-  "image": "",
-  "tier": "grey",
-  "score": 5,
-  "found": "2026-12-16T20:49:15.448694+00:00"
- },
- {
-  "source": "Above the Law",
-  "region": "USA",
-  "title": "Law School Enrollment Hits A 14-Year High As Entry-Level Hiring Uncertainty Looms",
-  "url": "https://abovethelaw.com/2026/12/law-school-enrollment-hits-a-14-year-high-as-entry-level-hiring-uncertainty-looms/",
-  "summary": "The real question for law schools: What kind of legal market are they preparing students to enter? The post Law School Enrollment Hits A 14-Year High As Entry-Level Hiring Uncertainty Looms appeared first on Above the Law .",
-  "date": "2026-12-16T20:30:00+00:00",
-  "image": "",
-  "tier": "grey",
-  "score": 6,
-  "found": "2026-12-16T20:49:15.448694+00:00"
- },
- {
-  "source": "Courthouse News",
-  "region": "USA",
   "title": "LA utility sidesteps inverse condemnation liability for Palisades Fire",
   "url": "https://www.courthousenews.com/la-utility-sidesteps-inverse-condemnation-liability-for-palisades-fire/",
   "summary": "A California appeal court let the water side of the Los Angeles Department of Water and Power off the hook, but the power side may still have to face a lawsuit over the massive blaze.",
@@ -2362,5 +2290,17 @@
   "tier": "grey",
   "score": 6,
   "found": "2026-12-24T20:47:16.077651+00:00"
+ },
+ {
+  "source": "Above the Law",
+  "region": "USA",
+  "title": "The One About Prompt Portability When Lawyers Depart A Firm",
+  "url": "https://www.myshingle.com/2026/12/the-one-about-prompt-portability-when-lawyers-depart-a-firm/",
+  "summary": "Lawyers should take appropriate measures to preserve their rights to use AI-related resources and methodologies following departure. The post The One About Prompt Portability When Lawyers Depart A Firm appeared first on Above the Law .",
+  "date": "2026-12-24T21:04:00+00:00",
+  "image": "",
+  "tier": "grey",
+  "score": 6,
+  "found": "2026-12-24T21:44:28.665190+00:00"
  }
 ]
