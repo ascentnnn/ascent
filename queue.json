@@ -1,41 +1,5 @@
 [
  {
-  "source": "JURIST",
-  "region": "World",
-  "title": "UN experts urge Ghana to honor its anti-torture commitments after a decade of inaction",
-  "url": "https://www.jurist.org/news/2026/12/un-experts-challenge-ghana-to-honour-its-anti-torture-commitments-after-a-decade-of-inaction/",
-  "summary": "United Nations (UN) human rights experts on Tuesday renewed calls for the government of Ghana to establish an independent National Preventive Mechanism (NPM) to safeguard the dignity and fundamental rights of persons deprived of their liberty, ten years after Ghana ratified an international treaty aimed at preventing torture and other forms of inhuman treatment. Notably, […] The post UN experts urge Ghana to honor its anti-torture commitments after a decade of inaction appeared first on JURIST -",
-  "date": "2026-12-16T23:56:19+00:00",
-  "image": "",
-  "tier": "grey",
-  "score": 5,
-  "found": "2026-12-17T01:02:33.056170+00:00"
- },
- {
-  "source": "The Guardian",
-  "region": "World",
-  "title": "Lower the bar for compensation for those wrongfully convicted, says Law Commission",
-  "url": "https://www.theguardian.com/law/2026/dec/17/compensation-wrongfully-convicted-law-commission",
-  "summary": "Proposed changes set out ‘principled and humane response’ to miscarriages of justice including removal of caps on payments People who have been wrongfully convicted should no longer have to prove their innocence to get compensation, the Law Commission is urging. Currently, people who have had their conviction overturned have to prove beyond reasonable doubt that they did not commit an offence. Continue reading...",
-  "date": "2026-12-17T00:01:58+00:00",
-  "image": "https://i.guim.co.uk/img/media/00c1de4ba03f6807582e6a7932fadc08aaf73c71/704_0_6662_5331/master/6662.jpg?width=140&quality=85&auto=format&fit=max&s=56d1921851173799d86cc3bc1eb07852",
-  "tier": "yellow",
-  "score": 7,
-  "found": "2026-12-17T01:02:33.056170+00:00"
- },
- {
-  "source": "Courthouse News",
-  "region": "USA",
-  "title": "Republicans take aim at court packing as Democrats hint at reform in new Congress",
-  "url": "https://www.courthousenews.com/republicans-take-aim-at-court-packing-as-democrats-hint-at-court-reform-in-new-congress/",
-  "summary": "A group of three experts agreed before the Senate Judiciary Committee that expanding the court would not address public’s distrust in the high court, but could not agree on potential changes that could.",
-  "date": "2026-12-17T00:44:04+00:00",
-  "image": "",
-  "tier": "yellow",
-  "score": 6,
-  "found": "2026-12-17T01:02:33.056170+00:00"
- },
- {
   "source": "Courthouse News",
   "region": "USA",
   "title": "California court to weigh US jurisdiction in lawsuits against OpenAI over Canadian mass shooting",
@@ -2278,5 +2242,17 @@
   "tier": "yellow",
   "score": 6,
   "found": "2026-12-24T23:44:24.120595+00:00"
+ },
+ {
+  "source": "The Guardian",
+  "region": "World",
+  "title": "ICE must disclose location of detainees subject to final removal, judge rules",
+  "url": "https://www.theguardian.com/us-news/2026/dec/24/ice-detainee-location-final-removal",
+  "summary": "Agency, in an unannounced move, had stopped reporting in September where it was holding those in custody US Immigration and Customs Enforcement (ICE) must disclose where it is holding thousands of detainees who are subject to final deportation orders, a judge ruled Thursday, after the federal agency abruptly stopped reporting where the immigrants were being held in September. Allison D Burroughs, a federal judge in Massachusetts, ordered the federal government to halt the unannounced move that h",
+  "date": "2026-12-25T00:02:41+00:00",
+  "image": "https://i.guim.co.uk/img/media/8fb428c7ed445c41bfb3e363344f324cb5321463/106_0_1235_988/master/1235.jpg?width=140&quality=85&auto=format&fit=max&s=46b900c5239c905116e6939c450899e7",
+  "tier": "yellow",
+  "score": 7,
+  "found": "2026-12-25T01:07:49.453725+00:00"
  }
 ]
