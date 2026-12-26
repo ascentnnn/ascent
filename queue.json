@@ -1,53 +1,5 @@
 [
  {
-  "source": "Courthouse News",
-  "region": "USA",
-  "title": "Second ‘Gilbert Goon’ takes plea in Preston Lord murder",
-  "url": "https://www.courthousenews.com/second-gilbert-goon-takes-plea-in-preston-lord-murder/",
-  "summary": "Authorities blame a group called the Gilbert Goons for a string of Phoenix-area beatings, including one that resulted in the death of a 16-year-old.",
-  "date": "2026-12-18T19:44:58+00:00",
-  "image": "",
-  "tier": "grey",
-  "score": 3,
-  "found": "2026-12-18T19:50:14.010477+00:00"
- },
- {
-  "source": "Courthouse News",
-  "region": "USA",
-  "title": "‘Scrubs’ producer convicted of sexual assault",
-  "url": "https://www.courthousenews.com/scrubs-producer-convicted-of-sexual-assault/",
-  "summary": "Seven different women accused Eric Weinberg of assault after he invited them over to his house to be photographed.",
-  "date": "2026-12-18T19:39:36+00:00",
-  "image": "",
-  "tier": "yellow",
-  "score": 5,
-  "found": "2026-12-18T19:50:14.010477+00:00"
- },
- {
-  "source": "Courthouse News",
-  "region": "USA",
-  "title": "He spent 23 years in jail. He’s one of dozens who say a Chicago police detective framed them",
-  "url": "https://www.courthousenews.com/he-spent-23-years-in-jail-hes-one-of-dozens-who-say-a-chicago-police-detective-framed-them/",
-  "summary": "Despite no physical or forensic evidence, Antonio Spraggs was convicted of murder, attempted murder and aggravated carjacking, and sentenced to a combined 103 years in prison.",
-  "date": "2026-12-18T19:00:58+00:00",
-  "image": "",
-  "tier": "yellow",
-  "score": 7,
-  "found": "2026-12-18T19:50:14.010477+00:00"
- },
- {
-  "source": "Above the Law",
-  "region": "USA",
-  "title": "Associates Would Like To Take Their Vacation, Not Attend Your Wellness Webinar",
-  "url": "https://abovethelaw.com/2026/12/associates-would-like-to-take-their-vacation-not-attend-your-wellness-webinar/",
-  "summary": "A look at what actually makes associates stay at their Biglaw firms. The post Associates Would Like To Take Their Vacation, Not Attend Your Wellness Webinar appeared first on Above the Law .",
-  "date": "2026-12-18T19:28:39+00:00",
-  "image": "",
-  "tier": "grey",
-  "score": 5,
-  "found": "2026-12-18T19:50:14.010477+00:00"
- },
- {
   "source": "SCOTUSblog",
   "region": "USA",
   "title": "Venezuelan nationals ask Supreme Court to deny Trump administration’s request to end their protected status",
