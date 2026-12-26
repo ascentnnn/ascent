@@ -372,18 +372,6 @@
   "found": "2026-12-18T22:40:46.520082+00:00"
  },
  {
-  "source": "Above the Law",
-  "region": "USA",
-  "title": "Arkansas Chief Justice Suspended In A Five-Minute Vote As Scandal Reaches Conspiracy Stage",
-  "url": "https://abovethelaw.com/2026/12/arkansas-chief-justice-suspended-in-a-five-minute-vote-as-scandal-reaches-conspiracy-stage/",
-  "summary": "Bar exam debacle becomes full-blown crisis. The post Arkansas Chief Justice Suspended In A Five-Minute Vote As Scandal Reaches Conspiracy Stage appeared first on Above the Law .",
-  "date": "2026-12-18T21:44:00+00:00",
-  "image": "",
-  "tier": "yellow",
-  "score": 8,
-  "found": "2026-12-18T22:40:46.520082+00:00"
- },
- {
   "source": "Courthouse News",
   "region": "USA",
   "title": "Google data center vote violated state law, New Mexico AG says",
@@ -393,18 +381,6 @@
   "image": "",
   "tier": "yellow",
   "score": 7,
-  "found": "2026-12-18T23:37:51.770189+00:00"
- },
- {
-  "source": "Courthouse News",
-  "region": "USA",
-  "title": "Gitmo can’t hold civil immigration detainees",
-  "url": "https://www.courthousenews.com/gitmo-cant-hold-civil-immigration-detainees/",
-  "summary": "WASHINGTON — A federal court in Washington, D.C., found that the Immigration and Nationality Act and the Administrative Procedure Act do not permit the federal government to house civil immigration detainees at the U.S. Naval Station at Guantanamo Bay. The executive branch has considerable, but “not limitless,” authority to decide how to execute removal orders, but the authority to pick general-purpose places of detention “stops at the U.S. border” as a matter of law.",
-  "date": "2026-12-18T22:53:34+00:00",
-  "image": "",
-  "tier": "yellow",
-  "score": 8,
   "found": "2026-12-18T23:37:51.770189+00:00"
  },
  {
@@ -1678,5 +1654,17 @@
   "tier": "yellow",
   "score": 7,
   "found": "2026-12-25T01:07:49.453725+00:00"
+ },
+ {
+  "source": "Ziarul de Gardă",
+  "region": "Moldova",
+  "title": "INSIDE MOLDOVA/ Moldova faces rising mortgage costs | Car Vertical case reaches court | ZdG reveals scale of unused state-owned properties",
+  "url": "https://www.zdg.md/en/inside-moldova-moldova-faces-rising-mortgage-costs-car-vertical-case-reaches-court-zdg-reveals-scale-of-unused-state-owned-properties/",
+  "summary": "Moldova’s main developments this week included discussions on economic cooperation with Romania and Ukraine, new government measures to reduce borrowing costs and concerns over rising mortgage payments. Meanwhile, Moldovan authorities ordered a change in the ownership of the company operating Yandex Go in the country, while President Maia Sandu called for renewed cooperation with Gagauzia.... The post INSIDE MOLDOVA/ Moldova faces rising mortgage costs | Car Vertical case reaches court | ZdG rev",
+  "date": "2026-12-26T08:00:00+00:00",
+  "image": "",
+  "tier": "grey",
+  "score": 3,
+  "found": "2026-12-26T08:49:40.073853+00:00"
  }
 ]
