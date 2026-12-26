@@ -1,5 +1,24 @@
 [
   {
+    "id": "2026-12-26-federal-court-rules-guantanamo-cannot-be-used-to-hold-civil-immigratio",
+    "title": "Federal court rules Guantanamo cannot be used to hold civil immigration detainees",
+    "dek": "A court in Washington, D.C., found that federal immigration and administrative law do not authorize detaining civil immigration detainees at Guantanamo Bay.",
+    "paragraphs": [
+      "A federal court in Washington, D.C., has concluded that the government lacks statutory authority to house civil immigration detainees at the U.S. Naval Station at Guantanamo Bay. The ruling, reported on December 18, 2026, rests on the court's reading of the Immigration and Nationality Act together with the Administrative Procedure Act.",
+      "At the center of the decision is the scope of executive discretion in carrying out removal orders. The court acknowledged that the executive branch enjoys wide latitude in deciding how deportations are implemented, but it held that this latitude has limits. In particular, the court found that the power to designate general-purpose detention sites does not extend beyond the borders of the United States as a matter of law.",
+      "For lawyers and students, the case is a useful illustration of how courts test broad grants of executive power against the text of the statutes that confer it. Rather than treating discretion over removal as open-ended, the court drew a geographic line around one specific function: selecting where detainees may be held. The pairing of the immigration statute with the Administrative Procedure Act also shows how agency action can be challenged as exceeding statutory authority, a recurring theme in administrative law.",
+      "The distinction between civil immigration detention and other forms of custody is worth noting as well, since the ruling addresses civil detainees specifically. The brief report did not indicate whether the government intends to seek further review."
+    ],
+    "date": "2026-12-26T08:49:40.073853+00:00",
+    "date_label": "26 December 2026",
+    "source": "Courthouse News",
+    "source_url": "https://www.courthousenews.com/gitmo-cant-hold-civil-immigration-detainees/",
+    "tier": "yellow",
+    "image": "",
+    "image_checked": true,
+    "cover": "images/news.jpg"
+  },
+  {
     "id": "2026-12-24-supreme-court-agrees-to-review-westfall-act-question-in-carroll-defama",
     "title": "Supreme Court agrees to review Westfall Act question in Carroll defamation case",
     "dek": "The justices will consider whether federal employee immunity should have protected Trump from E. Jean Carroll's $83.3 million defamation judgment.",

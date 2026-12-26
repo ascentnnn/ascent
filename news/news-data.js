@@ -1,6 +1,16 @@
 /* Generated automatically by automation/update_news.py — do not edit by hand */
 window.ASCENT_NEWS = [
   {
+    "id": "2026-12-26-federal-court-rules-guantanamo-cannot-be-used-to-hold-civil-immigratio",
+    "title": "Federal court rules Guantanamo cannot be used to hold civil immigration detainees",
+    "dek": "A court in Washington, D.C., found that federal immigration and administrative law do not authorize detaining civil immigration detainees at Guantanamo Bay.",
+    "date_label": "26 December 2026",
+    "source": "Courthouse News",
+    "cover": "images/news.jpg",
+    "image": "",
+    "tier": "yellow"
+  },
+  {
     "id": "2026-12-24-supreme-court-agrees-to-review-westfall-act-question-in-carroll-defama",
     "title": "Supreme Court agrees to review Westfall Act question in Carroll defamation case",
     "dek": "The justices will consider whether federal employee immunity should have protected Trump from E. Jean Carroll's $83.3 million defamation judgment.",
