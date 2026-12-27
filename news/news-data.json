@@ -1,5 +1,25 @@
 [
   {
+    "id": "2026-12-27-court-suspends-lasting-power-of-attorney-held-by-ranulph-fiennes-wife",
+    "title": "Court suspends lasting power of attorney held by Ranulph Fiennes' wife",
+    "dek": "After relatives raised concerns at the court of protection, a judge paused the explorer's wife's LPA, and her son has called for the system to be reformed.",
+    "paragraphs": [
+      "The court of protection has temporarily suspended the lasting power of attorney that Louise Millington-Cotes held over her husband, the 82-year-old explorer Ranulph Fiennes. The application was brought this month by four of his relatives: his stepson Alex Millington-Cotes, his sister-in-law Arabella McIntyre-Brown, his niece Charlotte Forder, and his cousin and goddaughter Lucilla Ferard. They alleged that the power was not being used appropriately and that family and friends had been prevented from visiting him.",
+      "On Friday, the judge, Stephen Cobb, found that the concerns about Fiennes' care were weighty enough to warrant further inquiry and protective measures in the meantime. The ruling came at the first hearing, which the stepson said had surprised the family. He described bringing proceedings against his own mother as regrettable but, in his view, unavoidable.",
+      "The case shows how the court of protection can step in when those close to a person question the conduct of an attorney. An LPA gives considerable authority to the person appointed, and an interim suspension reflects the court's ability to act before allegations have been fully examined. For practitioners and students, it is a useful example of the threshold for interim protection: the court need not reach final conclusions, only be satisfied that the concerns are serious enough to justify investigation.",
+      "Alex Millington-Cotes has also raised a wider point about how LPAs are structured. He argued that placing the power with a single attorney leaves too little oversight, and suggested that either two attorneys or an independent person should share responsibility. He said he hoped to discuss possible improvements with government.",
+      "The investigation into Fiennes' care is expected to continue while the suspension remains in place."
+    ],
+    "date": "2026-12-27T09:45:37.738515+00:00",
+    "date_label": "27 December 2026",
+    "source": "The Guardian",
+    "source_url": "https://www.theguardian.com/uk-news/2026/dec/20/ranulph-fiennes-stepson-power-of-attorney-overhaul",
+    "tier": "grey",
+    "image": "https://i.guim.co.uk/img/media/247c411c9864ccfa5f266a8e8244386ab52e1a96/442_0_4835_3868/master/4835.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=3e0f3b4a0438ebb76f45c9589314207a",
+    "image_checked": true,
+    "cover": "images/news.jpg"
+  },
+  {
     "id": "2026-12-26-federal-court-rules-guantanamo-cannot-be-used-to-hold-civil-immigratio",
     "title": "Federal court rules Guantanamo cannot be used to hold civil immigration detainees",
     "dek": "A court in Washington, D.C., found that federal immigration and administrative law do not authorize detaining civil immigration detainees at Guantanamo Bay.",

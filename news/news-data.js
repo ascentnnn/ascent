@@ -1,6 +1,16 @@
 /* Generated automatically by automation/update_news.py — do not edit by hand */
 window.ASCENT_NEWS = [
   {
+    "id": "2026-12-27-court-suspends-lasting-power-of-attorney-held-by-ranulph-fiennes-wife",
+    "title": "Court suspends lasting power of attorney held by Ranulph Fiennes' wife",
+    "dek": "After relatives raised concerns at the court of protection, a judge paused the explorer's wife's LPA, and her son has called for the system to be reformed.",
+    "date_label": "27 December 2026",
+    "source": "The Guardian",
+    "cover": "images/news.jpg",
+    "image": "https://i.guim.co.uk/img/media/247c411c9864ccfa5f266a8e8244386ab52e1a96/442_0_4835_3868/master/4835.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=3e0f3b4a0438ebb76f45c9589314207a",
+    "tier": "grey"
+  },
+  {
     "id": "2026-12-26-federal-court-rules-guantanamo-cannot-be-used-to-hold-civil-immigratio",
     "title": "Federal court rules Guantanamo cannot be used to hold civil immigration detainees",
     "dek": "A court in Washington, D.C., found that federal immigration and administrative law do not authorize detaining civil immigration detainees at Guantanamo Bay.",
