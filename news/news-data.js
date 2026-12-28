@@ -1,6 +1,16 @@
 /* Generated automatically by automation/update_news.py — do not edit by hand */
 window.ASCENT_NEWS = [
   {
+    "id": "2026-12-28-lebanon-arrests-nine-former-officials-as-beirut-port-blast-indictment",
+    "title": "Lebanon arrests nine former officials as Beirut port blast indictment is unsealed",
+    "dek": "The judge leading the 2020 port explosion inquiry released his indictment as former army and intelligence chiefs were detained and new warrants issued.",
+    "date_label": "28 December 2026",
+    "source": "Courthouse News",
+    "cover": "images/news.jpg",
+    "image": "https://www.courthousenews.com/wp-content/uploads/2026/12/lebanon-port-blast-probe.jpg",
+    "tier": "yellow"
+  },
+  {
     "id": "2026-12-27-court-suspends-lasting-power-of-attorney-held-by-ranulph-fiennes-wife",
     "title": "Court suspends lasting power of attorney held by Ranulph Fiennes' wife",
     "dek": "After relatives raised concerns at the court of protection, a judge paused the explorer's wife's LPA, and her son has called for the system to be reformed.",
