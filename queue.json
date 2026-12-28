@@ -1222,5 +1222,17 @@
   "tier": "yellow",
   "score": 5,
   "found": "2026-12-28T14:15:36.676530+00:00"
+ },
+ {
+  "source": "SCOTUSblog",
+  "region": "USA",
+  "title": "Trust in numbers (and in the Supreme Court)",
+  "url": "https://www.scotusblog.com/2026/12/trust-in-numbers-and-in-the-supreme-court/",
+  "summary": "",
+  "date": "2026-12-28T14:30:00+00:00",
+  "image": "https://cdn.sanity.io/images/pito4za5/production/337fa2eade0518c6da635f829ca1d6b1f2b7c9f7-1024x659.jpg?w=1200&fit=max",
+  "tier": "grey",
+  "score": 5,
+  "found": "2026-12-28T14:59:36.205461+00:00"
  }
 ]
