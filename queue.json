@@ -1234,5 +1234,29 @@
   "tier": "grey",
   "score": 5,
   "found": "2026-12-28T14:59:36.205461+00:00"
+ },
+ {
+  "source": "SCOTUSblog",
+  "region": "USA",
+  "title": "The Supreme Court’s year of deferring dangerously",
+  "url": "https://www.scotusblog.com/2026/12/the-supreme-courts-year-of-deferring-dangerously/",
+  "summary": "",
+  "date": "2026-12-28T15:00:00+00:00",
+  "image": "https://cdn.sanity.io/images/pito4za5/production/d43179f287d2a91583cdf45c22ba1994eef8e23c-1024x683.jpg?w=1200&fit=max",
+  "tier": "grey",
+  "score": 6,
+  "found": "2026-12-28T15:54:49.935039+00:00"
+ },
+ {
+  "source": "Above the Law",
+  "region": "USA",
+  "title": "New Legislation Aims To Get Breakthrough Medtech To Patients Faster",
+  "url": "https://medcitynews.com/2026/12/new-legislation-aims-to-get-breakthrough-medtech-to-patients-faster/",
+  "summary": "The House and Senate approved legislation earlier this week which would allow for faster Medicare coverage approval for new medical technologies, meaning that patients could benefit sooner. The post New Legislation Aims To Get Breakthrough Medtech To Patients Faster appeared first on Above the Law .",
+  "date": "2026-12-28T15:03:00+00:00",
+  "image": "",
+  "tier": "yellow",
+  "score": 6,
+  "found": "2026-12-28T15:54:49.935039+00:00"
  }
 ]
