@@ -1318,5 +1318,29 @@
   "tier": "yellow",
   "score": 7,
   "found": "2026-12-28T19:53:03.559056+00:00"
+ },
+ {
+  "source": "Courthouse News",
+  "region": "USA",
+  "title": "Minnesota DHS employee claims years of retaliation over fraud warnings",
+  "url": "https://www.courthousenews.com/minnesota-dhs-employee-claims-years-of-retaliation-over-fraud-warnings/",
+  "summary": "Minnesota Department of Human Services employee Faye Bernstein says she has been sidelined and stripped of nearly all of her job responsibilities after reporting fraud concerns later backed by state audits.",
+  "date": "2026-12-28T22:42:43+00:00",
+  "image": "",
+  "tier": "grey",
+  "score": 5,
+  "found": "2026-12-28T22:48:14.098616+00:00"
+ },
+ {
+  "source": "Courthouse News",
+  "region": "USA",
+  "title": "Ninth Circuit won’t revive challenge to California’s assisted dying law",
+  "url": "https://www.courthousenews.com/ninth-circuit-wont-revive-challenge-to-californias-assisted-dying-law/",
+  "summary": "The panel said the organizations lacked standing because the law allowing physician-assisted suicide does not directly interfere with their core business activities.",
+  "date": "2026-12-28T21:50:37+00:00",
+  "image": "",
+  "tier": "yellow",
+  "score": 6,
+  "found": "2026-12-28T22:48:14.098616+00:00"
  }
 ]
