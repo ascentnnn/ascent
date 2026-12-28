@@ -1294,5 +1294,29 @@
   "tier": "yellow",
   "score": 7,
   "found": "2026-12-28T18:55:58.294924+00:00"
+ },
+ {
+  "source": "Courthouse News",
+  "region": "USA",
+  "title": "Trump administration pulls Supreme Court into funding fight over homelessness solutions",
+  "url": "https://www.courthousenews.com/trump-administration-pulls-supreme-court-into-funding-fight-over-homelessness-solutions/",
+  "summary": "Homelessness advocates say the Trump administration’s push to reform federal grant funding could displace 97,000 people who rely on permanent housing programs.",
+  "date": "2026-12-28T19:10:57+00:00",
+  "image": "",
+  "tier": "yellow",
+  "score": 7,
+  "found": "2026-12-28T19:53:03.559056+00:00"
+ },
+ {
+  "source": "SCOTUSblog",
+  "region": "USA",
+  "title": "February argument session will include major immigration dispute, case on race and school admissions",
+  "url": "https://www.scotusblog.com/2026/12/february-argument-session-will-include-major-immigration-dispute-case-on-race-and-school-admissi/",
+  "summary": "",
+  "date": "2026-12-28T19:14:02+00:00",
+  "image": "https://cdn.sanity.io/images/pito4za5/production/0dcbf05519aa9b789b0b047dea55519416e93fcd-1024x683.jpg?w=1200&fit=max",
+  "tier": "yellow",
+  "score": 7,
+  "found": "2026-12-28T19:53:03.559056+00:00"
  }
 ]
