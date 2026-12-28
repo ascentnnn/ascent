@@ -1258,5 +1258,29 @@
   "tier": "yellow",
   "score": 6,
   "found": "2026-12-28T15:54:49.935039+00:00"
+ },
+ {
+  "source": "Courthouse News",
+  "region": "USA",
+  "title": "Singapore charges Megaspeed over alleged illegal transfers of Nvidia AI chips",
+  "url": "https://www.courthousenews.com/singapore-charges-megaspeed-over-alleged-illegal-transfers-of-nvidia-ai-chips/",
+  "summary": "Singapore charged Megaspeed International over the alleged fraudulent transfer of $161.8 million worth of servers containing advanced Nvidia AI chips.",
+  "date": "2026-12-28T17:29:10+00:00",
+  "image": "",
+  "tier": "yellow",
+  "score": 7,
+  "found": "2026-12-28T17:52:01.218390+00:00"
+ },
+ {
+  "source": "Above the Law",
+  "region": "USA",
+  "title": "Cabinet Secretary Doesn’t Let A Little Thing Like A Court Order Stop Her From Religious Holiday Message",
+  "url": "https://abovethelaw.com/2026/12/cabinet-secretary-doesnt-let-a-little-thing-like-a-court-order-stop-her-from-religious-holiday-message/",
+  "summary": "A Ninth Circuit judge had already functionally given her his blessing. The post Cabinet Secretary Doesn’t Let A Little Thing Like A Court Order Stop Her From Religious Holiday Message appeared first on Above the Law .",
+  "date": "2026-12-28T17:20:00+00:00",
+  "image": "",
+  "tier": "yellow",
+  "score": 6,
+  "found": "2026-12-28T17:52:01.218390+00:00"
  }
 ]
