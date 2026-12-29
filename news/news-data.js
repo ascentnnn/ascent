@@ -1,6 +1,16 @@
 /* Generated automatically by automation/update_news.py — do not edit by hand */
 window.ASCENT_NEWS = [
   {
+    "id": "2026-12-29-allies-split-over-how-to-describe-the-legality-of-the-us-strike-on-cub",
+    "title": "Allies split over how to describe the legality of the US strike on Cuba",
+    "dek": "Some governments call the US attack on Cuba unlawful. Others only affirm international law in general terms, exposing a gap between legal rule and diplomacy.",
+    "date_label": "29 December 2026",
+    "source": "The Guardian",
+    "cover": "images/news.jpg",
+    "image": "https://i.guim.co.uk/img/media/04fe48d42fe6b5dde78c0d7b13158bd7569f3963/596_0_3750_3000/master/3750.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=32af0fa97642e148f11b27b494d30bee",
+    "tier": "red"
+  },
+  {
     "id": "2026-12-28-lebanon-arrests-nine-former-officials-as-beirut-port-blast-indictment",
     "title": "Lebanon arrests nine former officials as Beirut port blast indictment is unsealed",
     "dek": "The judge leading the 2020 port explosion inquiry released his indictment as former army and intelligence chiefs were detained and new warrants issued.",

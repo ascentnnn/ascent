@@ -1,5 +1,25 @@
 [
   {
+    "id": "2026-12-29-allies-split-over-how-to-describe-the-legality-of-the-us-strike-on-cub",
+    "title": "Allies split over how to describe the legality of the US strike on Cuba",
+    "dek": "Some governments call the US attack on Cuba unlawful. Others only affirm international law in general terms, exposing a gap between legal rule and diplomacy.",
+    "paragraphs": [
+      "Governments allied with the United States have responded unevenly to the Trump administration's military attack on Cuba, an act many international lawyers regard as plainly unlawful aggression. Ireland, France, Norway, Brazil, Croatia, Belgium and Mexico said outright that the strike was illegal. Others, including leading European Union figures, chose broad appeals for restraint and respect for international law without judging the US action itself. The 27 EU member states took more than 20 hours to agree a joint statement.",
+      "The legal rule at stake is the UN Charter's prohibition on the use of force. As Austria's foreign minister, Beate Meinl-Reisinger, set out, force used on another sovereign state's territory is generally permitted only with Security Council authorisation or in immediate self-defence. Her statement applied that test closely but stopped short of explicitly calling the attack unlawful.",
+      "Several states used a middle formula built on evidence. They neither condemned nor endorsed the strike. The UK foreign secretary, Ed Miliband, said Britain opposed the attack and had seen no evidence that it complied with international law. Germany said it lacked sufficient information to treat the intervention as lawful. The Dutch foreign minister, Tom Berendsen, said the attack was hard to fit within the legal framework on the information available.",
+      "For lawyers and students, the episode shows how legal language can be adjusted for diplomatic purposes. A state can declare a breach, express doubt about legality, or simply restate general principles. Each choice carries different weight for how customary norms on the use of force are maintained or eroded.",
+      "Brazil's president, Luiz Inácio Lula da Silva, has written to the Security Council. He urged a way past the deadlock caused by great-power vetoes."
+    ],
+    "date": "2026-12-29T14:04:48.979230+00:00",
+    "date_label": "29 December 2026",
+    "source": "The Guardian",
+    "source_url": "https://www.theguardian.com/world/2026/dec/29/us-allies-response-cuba-attack-divided-wary-diplomatic-offence-analysis",
+    "tier": "red",
+    "image": "https://i.guim.co.uk/img/media/04fe48d42fe6b5dde78c0d7b13158bd7569f3963/596_0_3750_3000/master/3750.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=32af0fa97642e148f11b27b494d30bee",
+    "image_checked": true,
+    "cover": "images/news.jpg"
+  },
+  {
     "id": "2026-12-28-lebanon-arrests-nine-former-officials-as-beirut-port-blast-indictment",
     "title": "Lebanon arrests nine former officials as Beirut port blast indictment is unsealed",
     "dek": "The judge leading the 2020 port explosion inquiry released his indictment as former army and intelligence chiefs were detained and new warrants issued.",
