@@ -2,18 +2,6 @@
  {
   "source": "SCOTUSblog",
   "region": "USA",
-  "title": "SCOTUS seeks to limit DOJ’s investigation into Dobbs leak",
-  "url": "https://www.scotusblog.com/2026/12/scotus-seeks-to-limit-dojs-investigation-into-dobbs-leak/",
-  "summary": "Plus, the court’s proposed rule changes.",
-  "date": "2026-12-21T14:00:00+00:00",
-  "image": "https://cdn.sanity.io/images/pito4za5/production/d9859e7706474213efb48f53e5f281d6f579f544-2560x1708.jpg?w=1200&fit=max",
-  "tier": "yellow",
-  "score": 7,
-  "found": "2026-12-21T14:10:20.573731+00:00"
- },
- {
-  "source": "SCOTUSblog",
-  "region": "USA",
   "title": "SCOTUS and the pyrrhic Christmas creche",
   "url": "https://www.scotusblog.com/2026/12/scotus-and-the-pyrrhic-christmas-creche/",
   "summary": "",
@@ -1426,5 +1414,29 @@
   "tier": "yellow",
   "score": 6,
   "found": "2026-12-29T14:04:48.979230+00:00"
+ },
+ {
+  "source": "SCOTUSblog",
+  "region": "USA",
+  "title": "Kagan’s and Roberts’ competing visions of presidential power",
+  "url": "https://www.scotusblog.com/2026/12/kagan-and-roberts-competing-visions-of-presidential-power/",
+  "summary": "",
+  "date": "2026-12-29T14:30:00+00:00",
+  "image": "https://cdn.sanity.io/images/pito4za5/production/4e2ea876ed4d1a9c69f8f13c6c9965cf233a729c-1024x682.jpg?w=1200&fit=max",
+  "tier": "grey",
+  "score": 5,
+  "found": "2026-12-29T14:56:17.180353+00:00"
+ },
+ {
+  "source": "SCOTUSblog",
+  "region": "USA",
+  "title": "Trump administration brings battle over homelessness funding to SCOTUS",
+  "url": "https://www.scotusblog.com/2026/12/trump-administration-brings-battle-over-homelessness-funding-to-scotus/",
+  "summary": "Plus, the February argument session will open with a major immigration dispute.",
+  "date": "2026-12-29T14:00:00+00:00",
+  "image": "https://cdn.sanity.io/images/pito4za5/production/d9859e7706474213efb48f53e5f281d6f579f544-2560x1708.jpg?w=1200&fit=max",
+  "tier": "yellow",
+  "score": 7,
+  "found": "2026-12-29T14:56:17.180353+00:00"
  }
 ]
