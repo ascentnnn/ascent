@@ -1,17 +1,5 @@
 [
  {
-  "source": "Above the Law",
-  "region": "USA",
-  "title": "Biglaw Firm Delivers A Holiday Double Whammy With Raises And Bonuses",
-  "url": "https://abovethelaw.com/2026/12/biglaw-firm-delivers-a-holiday-double-whammy-with-raises-and-bonuses/",
-  "summary": "Associates will be bringing home some serious cash in 2027. The post Biglaw Firm Delivers A Holiday Double Whammy With Raises And Bonuses appeared first on Above the Law .",
-  "date": "2026-12-21T18:41:00+00:00",
-  "image": "",
-  "tier": "grey",
-  "score": 5,
-  "found": "2026-12-21T18:55:10.894755+00:00"
- },
- {
   "source": "Courthouse News",
   "region": "USA",
   "title": "Trump administration wants to pay some parents to stay at home with their children",
@@ -1378,5 +1366,41 @@
   "tier": "yellow",
   "score": 6,
   "found": "2026-12-29T15:54:43.823585+00:00"
+ },
+ {
+  "source": "Courthouse News",
+  "region": "USA",
+  "title": "Over 5,700 migrants died trying to reach Spain in 2026",
+  "url": "https://www.courthousenews.com/over-5700-migrants-died-trying-to-reach-spain-in-2026/",
+  "summary": "More than 5,700 migrants died trying to reach Spain in 2026, nearly double last year's toll, a migrant rights group said.",
+  "date": "2026-12-29T18:41:45+00:00",
+  "image": "",
+  "tier": "grey",
+  "score": 4,
+  "found": "2026-12-29T18:57:58.745163+00:00"
+ },
+ {
+  "source": "Courthouse News",
+  "region": "USA",
+  "title": "HUD grant conditions enjoined for 5th time",
+  "url": "https://www.courthousenews.com/hud-grant-conditions-enjoined-for-5th-time/",
+  "summary": "SEATTLE — A federal court in Washington issued a fifth preliminary injunction in cities and counties’ lawsuit against federal agencies over conditions on Housing and Urban Development grants that Congress awarded the municipalities for fiscal year 2024. The Ninth Circuit declined to rehear its partial affirmation of a June 2025 injunction that kept HUD, the Department of Transportation and the Department of Health and Human Services from restricting funds from promoting such objectives as “gende",
+  "date": "2026-12-29T18:27:09+00:00",
+  "image": "",
+  "tier": "yellow",
+  "score": 6,
+  "found": "2026-12-29T18:57:58.745163+00:00"
+ },
+ {
+  "source": "Courthouse News",
+  "region": "USA",
+  "title": "For first time in decades, South Korea’s foreign adoptions are at zero",
+  "url": "https://www.courthousenews.com/for-first-time-in-decades-south-koreas-foreign-adoptions-are-at-zero/",
+  "summary": "South Korea is set to end 2026 without sending a child abroad for adoption for the first time in seven decades.",
+  "date": "2026-12-29T18:19:44+00:00",
+  "image": "",
+  "tier": "grey",
+  "score": 5,
+  "found": "2026-12-29T18:57:58.745163+00:00"
  }
 ]
