@@ -1378,5 +1378,29 @@
   "tier": "yellow",
   "score": 6,
   "found": "2026-12-29T01:53:35.703230+00:00"
+ },
+ {
+  "source": "Courthouse News",
+  "region": "USA",
+  "title": "Fish & Wildlife cleared to kill barred owls to protect spotted owls",
+  "url": "https://www.courthousenews.com/fish-wildlife-cleared-to-kill-barred-owls-to-protect-spotted-owls/",
+  "summary": "A federal judge wasn't persuaded that the 2024 decision to remove barred owls from forests on the West Coast violated the Administrative Procedure Act.",
+  "date": "2026-12-29T02:33:56+00:00",
+  "image": "",
+  "tier": "yellow",
+  "score": 6,
+  "found": "2026-12-29T04:05:54.144737+00:00"
+ },
+ {
+  "source": "Courthouse News",
+  "region": "USA",
+  "title": "Former lawmaker, Sacramento mayor becomes California’s newest state Supreme Court justice",
+  "url": "https://www.courthousenews.com/former-lawmaker-sacramento-mayor-becomes-californias-newest-state-supreme-court-justice/",
+  "summary": "Steinberg's appointment came weeks after Governor Gavin Newsom nominated him for the position.",
+  "date": "2026-12-29T02:08:00+00:00",
+  "image": "",
+  "tier": "yellow",
+  "score": 6,
+  "found": "2026-12-29T04:05:54.144737+00:00"
  }
 ]
