@@ -1,5 +1,24 @@
 [
   {
+    "id": "2026-12-29-greece-to-begin-enforcing-social-media-ban-for-under-15s-on-january-1",
+    "title": "Greece to begin enforcing social media ban for under-15s on January 1",
+    "dek": "A law passed in October requires major platforms to verify users' ages and bars children under 15 from holding accounts, with penalties for noncompliance.",
+    "paragraphs": [
+      "Greece will start enforcing a law on January 1 that prohibits children younger than 15 from holding accounts on major social media services. Prime Minister Kyriakos Mitsotakis announced the start date on Tuesday at a campaign event focused on the issue, saying the country was going ahead with the agreement of the European Commission.",
+      "The legislation, passed by the Greek parliament in October, places the compliance burden on the companies. Platforms must check the ages of their users, and those that fail to do so face penalties. The rules cover networks such as Facebook, Instagram, TikTok and LinkedIn, and extend to the social networking features offered by services including YouTube and Snapchat.",
+      "For lawyers and students, the measure is a useful example of a regulatory approach that has been spreading. Australia, Britain, Italy, France and Norway have also adopted or announced restrictions on children's use of social media. The Greek law shows a national government acting in coordination with the European Commission, and it frames child protection online as a duty of verification owed by the platforms rather than a matter left to parents alone. Supporters point to concerns that addictive design harms young users' mental health, while free speech advocates have objected to such bans and skeptics doubt they will prove effective.",
+      "According to Greece's Digital Governance Ministry, Meta and TikTok have committed to follow the rules and to deactivate existing accounts held by underage users, aiming to finish by the end of February. The ministry expects a first progress report on January 15, followed by updates every two weeks."
+    ],
+    "date": "2026-12-29T18:57:58.745163+00:00",
+    "date_label": "29 December 2026",
+    "source": "Courthouse News",
+    "source_url": "https://www.courthousenews.com/greece-to-enforce-social-media-ban-for-children-from-january-1/",
+    "tier": "red",
+    "image": "https://www.courthousenews.com/wp-content/uploads/2026/01/teenage-girls-paris-metro-on-cell-phones.jpg",
+    "image_checked": true,
+    "cover": "images/news.jpg"
+  },
+  {
     "id": "2026-12-29-allies-split-over-how-to-describe-the-legality-of-the-us-strike-on-cub",
     "title": "Allies split over how to describe the legality of the US strike on Cuba",
     "dek": "Some governments call the US attack on Cuba unlawful. Others only affirm international law in general terms, exposing a gap between legal rule and diplomacy.",

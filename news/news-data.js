@@ -1,6 +1,16 @@
 /* Generated automatically by automation/update_news.py — do not edit by hand */
 window.ASCENT_NEWS = [
   {
+    "id": "2026-12-29-greece-to-begin-enforcing-social-media-ban-for-under-15s-on-january-1",
+    "title": "Greece to begin enforcing social media ban for under-15s on January 1",
+    "dek": "A law passed in October requires major platforms to verify users' ages and bars children under 15 from holding accounts, with penalties for noncompliance.",
+    "date_label": "29 December 2026",
+    "source": "Courthouse News",
+    "cover": "images/news.jpg",
+    "image": "https://www.courthousenews.com/wp-content/uploads/2026/01/teenage-girls-paris-metro-on-cell-phones.jpg",
+    "tier": "red"
+  },
+  {
     "id": "2026-12-29-allies-split-over-how-to-describe-the-legality-of-the-us-strike-on-cub",
     "title": "Allies split over how to describe the legality of the US strike on Cuba",
     "dek": "Some governments call the US attack on Cuba unlawful. Others only affirm international law in general terms, exposing a gap between legal rule and diplomacy.",
