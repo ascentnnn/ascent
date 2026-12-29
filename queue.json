@@ -1354,5 +1354,29 @@
   "tier": "yellow",
   "score": 7,
   "found": "2026-12-28T23:47:17.673751+00:00"
+ },
+ {
+  "source": "Courthouse News",
+  "region": "USA",
+  "title": "Trump signs a law upping compensation for medically retired veterans with combat-related injuries",
+  "url": "https://www.courthousenews.com/trump-signs-a-law-upping-compensation-for-medically-retired-veterans-with-combat-related-injuries/",
+  "summary": "The legislation ends a longstanding reduction in their military retirement pay.",
+  "date": "2026-12-29T00:30:46+00:00",
+  "image": "",
+  "tier": "yellow",
+  "score": 6,
+  "found": "2026-12-29T01:53:35.703230+00:00"
+ },
+ {
+  "source": "Courthouse News",
+  "region": "USA",
+  "title": "California insurer seeks to overturn Medicare Advantage star ratings",
+  "url": "https://www.courthousenews.com/california-insurer-seeks-to-overturn-medicare-advantage-star-ratings/",
+  "summary": "A growing wave of lawsuits against the Centers for Medicare and Medicaid Services highlights how the agency's star-rating system has strayed from its original goals.",
+  "date": "2026-12-29T00:10:55+00:00",
+  "image": "",
+  "tier": "yellow",
+  "score": 6,
+  "found": "2026-12-29T01:53:35.703230+00:00"
  }
 ]
