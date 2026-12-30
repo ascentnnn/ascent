@@ -1330,5 +1330,29 @@
   "tier": "yellow",
   "score": 6,
   "found": "2026-12-29T23:42:41.030663+00:00"
+ },
+ {
+  "source": "Courthouse News",
+  "region": "USA",
+  "title": "Judge: Trump plan to sell early Truth Social access to Wall Street likely unconstitutional",
+  "url": "https://www.courthousenews.com/judge-trump-plan-to-sell-early-truth-social-access-to-wall-street-likely-unconstitutional/",
+  "summary": "President Donald Trump and White House officials offered Wall Street traders a $100,000 subscription for early access to the president's social media posts, in a scheme detractors called an \"out-and-out plan of extortion.\"",
+  "date": "2026-12-29T23:51:16+00:00",
+  "image": "",
+  "tier": "yellow",
+  "score": 7,
+  "found": "2026-12-30T01:05:03.713085+00:00"
+ },
+ {
+  "source": "Courthouse News",
+  "region": "USA",
+  "title": "California rings in 2027 with hundreds of new laws",
+  "url": "https://www.courthousenews.com/california-rings-in-2027-with-hundreds-of-new-laws/",
+  "summary": "California lawmakers introduced numerous bills in 2026 aimed at curbing the Trump administration’s immigration enforcement actions.",
+  "date": "2026-12-29T23:38:22+00:00",
+  "image": "",
+  "tier": "yellow",
+  "score": 6,
+  "found": "2026-12-30T01:05:03.713085+00:00"
  }
 ]
