@@ -2,42 +2,6 @@
  {
   "source": "Courthouse News",
   "region": "USA",
-  "title": "SantaCon organizer pleads guilty to lesser tax charge in fraud case",
-  "url": "https://www.courthousenews.com/santacon-organizer-pleads-guilty-to-lesser-tax-charge-in-fraud-case/",
-  "summary": "Former SantaCon promoter Stefan Pildes was accused of skimming Christmas-themed charity drive funds for lavish personal expenses.",
-  "date": "2026-12-22T16:50:01+00:00",
-  "image": "",
-  "tier": "grey",
-  "score": 4,
-  "found": "2026-12-22T16:56:23.279465+00:00"
- },
- {
-  "source": "Courthouse News",
-  "region": "USA",
-  "title": "Ohio court docs are subject to Public Records Act",
-  "url": "https://www.courthousenews.com/ohio-court-docs-are-subject-to-public-records-act/",
-  "summary": "COLUMBUS, Ohio — The Ohio Supreme Court determined that court records are governed by the Ohio Public Records Act and that the state judiciary’s own administrative rules do not supersede the law, as previously held in “egregiously wrong” precedent that constituted a “breathtaking usurpation of legislative authority,” the high court ruled. The case was brought by a Cincinnati-area citizen seeking documents relating to a downtown brawl. He didn’t receive them until three months later because defen",
-  "date": "2026-12-22T16:17:13+00:00",
-  "image": "",
-  "tier": "yellow",
-  "score": 7,
-  "found": "2026-12-22T16:56:23.279465+00:00"
- },
- {
-  "source": "Courthouse News",
-  "region": "USA",
-  "title": "Six health professionals sentenced for negligence in death of soccer star Diego Maradona",
-  "url": "https://www.courthousenews.com/six-health-professionals-sentenced-for-negligence-in-death-of-soccer-star-diego-maradona/",
-  "summary": "The legendary Argentine player's sudden death in 2020 led to a drawn-out legal battle.",
-  "date": "2026-12-22T16:11:16+00:00",
-  "image": "",
-  "tier": "yellow",
-  "score": 7,
-  "found": "2026-12-22T16:56:23.279465+00:00"
- },
- {
-  "source": "Courthouse News",
-  "region": "USA",
   "title": "Germany’s Merz rejects study group on banning far-right AfD",
   "url": "https://www.courthousenews.com/germanys-merz-rejects-study-group-on-banning-far-right-afd/",
   "summary": "Under Germany's postwar constitution, the legal hurdles to banning a political party are extremely high.",
@@ -1306,5 +1270,29 @@
   "tier": "grey",
   "score": 4,
   "found": "2026-12-30T16:53:24.977603+00:00"
+ },
+ {
+  "source": "The Guardian",
+  "region": "World",
+  "title": "Ed Cape obituary",
+  "url": "https://www.theguardian.com/uk-news/2026/dec/30/ed-cape-obituary",
+  "summary": "My friend Ed Cape, who has died aged 76, was a legal expert specialising in the defence of suspects in police stations, and wrote a book on the subject that has run to nine editions. First published in 1996, Defending Suspects at Police Stations is considered by many to be the “bible” for solicitors working in that context. He wrote the book partly in the hope of reducing the number of cases that had previously resulted in miscarriages of justice, many of them due to oppressive police interrogat",
+  "date": "2026-12-30T17:07:32+00:00",
+  "image": "https://i.guim.co.uk/img/media/ad767e6205450a1dc168663a4182d05cb93060f8/0_92_554_443/master/554.jpg?width=140&quality=85&auto=format&fit=max&s=a169bd56a00e399ad3060210209e00d9",
+  "tier": "grey",
+  "score": 4,
+  "found": "2026-12-30T17:49:07.836475+00:00"
+ },
+ {
+  "source": "Courthouse News",
+  "region": "USA",
+  "title": "Texas voter privacy",
+  "url": "https://www.courthousenews.com/texas-voter-privacy/",
+  "summary": "AUSTIN — Two nonprofits are asking a Travis County District Court judge to stop Texas officials from handing over unredacted voter information to the federal government. The League of United Latin American Citizens and the Texas Alliance for Retired Americans filed a lawsuit against the secretary of state, director of elections and director of public safety over a U.S. Department of Justice notice that it would request backlogged voter registration applications and 2026 voter rolls. The nonprofi",
+  "date": "2026-12-30T17:40:42+00:00",
+  "image": "",
+  "tier": "yellow",
+  "score": 6,
+  "found": "2026-12-30T17:49:07.836475+00:00"
  }
 ]
