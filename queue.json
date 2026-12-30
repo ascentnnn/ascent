@@ -1294,5 +1294,17 @@
   "tier": "yellow",
   "score": 6,
   "found": "2026-12-30T16:05:28.823694+00:00"
+ },
+ {
+  "source": "Courthouse News",
+  "region": "USA",
+  "title": "Europe embraces digital decolonization",
+  "url": "https://www.courthousenews.com/europe-embraces-digital-decolonization/",
+  "summary": "Europe, the birthplace of the Scientific Revolution, is far behind in the tech race. The continent is trying to build a “tech stack” of its own — and confronting the limits of what regulation alone can do.",
+  "date": "2026-12-30T16:08:45+00:00",
+  "image": "",
+  "tier": "grey",
+  "score": 4,
+  "found": "2026-12-30T16:53:24.977603+00:00"
  }
 ]
