@@ -1306,5 +1306,17 @@
   "tier": "yellow",
   "score": 6,
   "found": "2026-12-30T02:05:17.599454+00:00"
+ },
+ {
+  "source": "The Guardian",
+  "region": "World",
+  "title": "Chinese MI6 informant jailed in UK for murder could be freed after 18 years",
+  "url": "https://www.theguardian.com/law/2026/dec/30/chinese-mi6-informant-wang-yam-jailed-uk-murder-could-be-freed",
+  "summary": "Wang Yam, who maintains he had nothing to do with 2006 murder of Allan Chappelow, will face parole hearing in January In a few weeks, a once valued informant for the UK’s foreign intelligence service may finally be released from a British jail. It could be another pivotal moment in the remarkable and troubling story of Wang Yam. Continue reading...",
+  "date": "2026-12-30T07:00:13+00:00",
+  "image": "https://i.guim.co.uk/img/media/8f1114898fa1983a8480ec186c2105887ea9dbd3/0_697_3510_2809/master/3510.jpg?width=140&quality=85&auto=format&fit=max&s=4aeeb9a51ff1611a1f3d92a970bf46ae",
+  "tier": "grey",
+  "score": 5,
+  "found": "2026-12-30T07:12:22.496999+00:00"
  }
 ]
