@@ -2,30 +2,6 @@
  {
   "source": "Courthouse News",
   "region": "USA",
-  "title": "Investor accuses Caterpillar of inflating data center demand",
-  "url": "https://www.courthousenews.com/investor-accuses-caterpillar-of-inflating-data-center-demand/",
-  "summary": "An investor claims the equipment manufacturer's executives made false and misleading statements and enriched themselves in doing so.",
-  "date": "2026-12-22T23:18:27+00:00",
-  "image": "",
-  "tier": "yellow",
-  "score": 6,
-  "found": "2026-12-22T23:42:49.696037+00:00"
- },
- {
-  "source": "Above the Law",
-  "region": "USA",
-  "title": "How Healthcare Leaders Are Reacting To The Passage Of Congress’s Healthcare Package",
-  "url": "https://medcitynews.com/2026/12/how-healthcare-leaders-are-reacting-to-the-passage-of-congress-healthcare-package/",
-  "summary": "The post How Healthcare Leaders Are Reacting To The Passage Of Congress’s Healthcare Package appeared first on Above the Law .",
-  "date": "2026-12-22T23:15:00+00:00",
-  "image": "",
-  "tier": "yellow",
-  "score": 7,
-  "found": "2026-12-22T23:42:49.696037+00:00"
- },
- {
-  "source": "Courthouse News",
-  "region": "USA",
   "title": "Advocates file lawsuit challenging Trump administration’s plan to deport Somali refugees",
   "url": "https://www.courthousenews.com/advocates-file-lawsuit-challenging-trump-administrations-plan-to-deport-somali-refugees/",
   "summary": "The lawsuit argues that it is the first time the government has declared an entire class of refugees to be a national security threat based on their national origin and ordered their removal.",
@@ -1246,5 +1222,17 @@
   "tier": "yellow",
   "score": 7,
   "found": "2026-12-30T22:46:16.389679+00:00"
+ },
+ {
+  "source": "Courthouse News",
+  "region": "USA",
+  "title": "Yellowstone bison plan faces partial setback",
+  "url": "https://www.courthousenews.com/yellowstone-bison-plan-faces-partial-setback/",
+  "summary": "Without vacating a 2024 bison management plan, a federal judge ordered the National Park Service to take a closer look at key disclosures.",
+  "date": "2026-12-30T23:30:14+00:00",
+  "image": "",
+  "tier": "yellow",
+  "score": 5,
+  "found": "2026-12-30T23:43:07.587707+00:00"
  }
 ]
