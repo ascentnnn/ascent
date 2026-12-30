@@ -1,5 +1,24 @@
 [
   {
+    "id": "2026-12-30-spain-s-supreme-court-upholds-rubiales-conviction-over-world-cup-kiss",
+    "title": "Spain's Supreme Court upholds Rubiales conviction over World Cup kiss",
+    "dek": "Spain's highest criminal court rejected Luis Rubiales' appeal, confirming that his kiss on Jenni Hermoso was a sexual assault without consent.",
+    "paragraphs": [
+      "Spain's Supreme Court on Tuesday confirmed the sexual assault conviction of Luis Rubiales, the former head of the Royal Spanish Football Federation. The case concerns the kiss he gave player Jenni Hermoso without her consent at the 2023 Women's World Cup in Australia. The court's Criminal Chamber, the country's top criminal jurisdiction, dismissed his appeal against the verdict handed down in February 2025.",
+      "The incident took place during the awards ceremony in Sydney, after Spain defeated England 1-0 in the final. At trial, Rubiales was fined 10,800 euros and barred from approaching Hermoso for one year. He was also ordered to pay her 3,000 euros in moral damages.",
+      "On appeal, Rubiales contended that the kiss had no sexual character and that, even if it did, he lacked the criminal intent the offence requires. The justices disagreed. In their view, gripping the player's head with both hands and then kissing her on the lips falls objectively within the realm of personal and sexual intimacy, and so differs in kind from an official gesture of congratulation. The court also held that a friendly relationship between the two did not cancel the offence, and that the celebratory mood of those around her did not oblige Hermoso to accept a kiss she had not agreed to.",
+      "For lawyers and students, the ruling is a clear statement on how Spanish courts assess the sexual nature of physical contact. The analysis turns on the objective character of the act rather than on the defendant's account of his motives or the setting in which it occurred. It also confirms that consent cannot be inferred from familiarity or a festive atmosphere, a point likely to inform future cases involving unwanted contact in public or professional settings."
+    ],
+    "date": "2026-12-30T08:14:51.134639+00:00",
+    "date_label": "30 December 2026",
+    "source": "Courthouse News",
+    "source_url": "https://www.courthousenews.com/spains-supreme-court-upholds-rubiales-conviction-for-non-consensual-kiss-on-hermoso-at-world-cup/",
+    "tier": "yellow",
+    "image": "https://imagedelivery.net/wKQ19LTSBT0ARz08tkssqQ/www.courthousenews.com/2025/02/luis-rubiales-in-court.jpeg/w=1096,h=731,fit=scale-down",
+    "image_checked": true,
+    "cover": "images/news.jpg"
+  },
+  {
     "id": "2026-12-29-greece-to-begin-enforcing-social-media-ban-for-under-15s-on-january-1",
     "title": "Greece to begin enforcing social media ban for under-15s on January 1",
     "dek": "A law passed in October requires major platforms to verify users' ages and bars children under 15 from holding accounts, with penalties for noncompliance.",

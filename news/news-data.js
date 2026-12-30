@@ -1,6 +1,16 @@
 /* Generated automatically by automation/update_news.py — do not edit by hand */
 window.ASCENT_NEWS = [
   {
+    "id": "2026-12-30-spain-s-supreme-court-upholds-rubiales-conviction-over-world-cup-kiss",
+    "title": "Spain's Supreme Court upholds Rubiales conviction over World Cup kiss",
+    "dek": "Spain's highest criminal court rejected Luis Rubiales' appeal, confirming that his kiss on Jenni Hermoso was a sexual assault without consent.",
+    "date_label": "30 December 2026",
+    "source": "Courthouse News",
+    "cover": "images/news.jpg",
+    "image": "https://imagedelivery.net/wKQ19LTSBT0ARz08tkssqQ/www.courthousenews.com/2025/02/luis-rubiales-in-court.jpeg/w=1096,h=731,fit=scale-down",
+    "tier": "yellow"
+  },
+  {
     "id": "2026-12-29-greece-to-begin-enforcing-social-media-ban-for-under-15s-on-january-1",
     "title": "Greece to begin enforcing social media ban for under-15s on January 1",
     "dek": "A law passed in October requires major platforms to verify users' ages and bars children under 15 from holding accounts, with penalties for noncompliance.",
