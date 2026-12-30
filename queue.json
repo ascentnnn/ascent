@@ -2,30 +2,6 @@
  {
   "source": "Courthouse News",
   "region": "USA",
-  "title": "Judge punts on protection for Alabama fish",
-  "url": "https://www.courthousenews.com/judge-punts-on-protection-for-alabama-fish/",
-  "summary": "The coal darter, a species of fish endemic to Alabama, could join 76 other species to get court-ordered environmental protection from the government.",
-  "date": "2026-12-22T22:11:39+00:00",
-  "image": "",
-  "tier": "grey",
-  "score": 5,
-  "found": "2026-12-22T22:45:05.953401+00:00"
- },
- {
-  "source": "Above the Law",
-  "region": "USA",
-  "title": "Are You A ‘Survivorman’ Lawyer? 5 Survival Skills For Building A Book Of Business",
-  "url": "https://abovethelaw.com/2026/12/are-you-a-survivorman-lawyer-5-survival-skills-for-building-a-book-of-business/",
-  "summary": "Building a book of business works like survival in the wild: use what you already have, then double down on what brings in clients. The post Are You A ‘Survivorman’ Lawyer? 5 Survival Skills For Building A Book Of Business appeared first on Above the Law .",
-  "date": "2026-12-22T22:35:00+00:00",
-  "image": "",
-  "tier": "grey",
-  "score": 3,
-  "found": "2026-12-22T22:45:05.953401+00:00"
- },
- {
-  "source": "Courthouse News",
-  "region": "USA",
   "title": "Investor accuses Caterpillar of inflating data center demand",
   "url": "https://www.courthousenews.com/investor-accuses-caterpillar-of-inflating-data-center-demand/",
   "summary": "An investor claims the equipment manufacturer's executives made false and misleading statements and enriched themselves in doing so.",
@@ -1258,5 +1234,17 @@
   "tier": "grey",
   "score": 4,
   "found": "2026-12-30T21:46:34.154256+00:00"
+ },
+ {
+  "source": "Courthouse News",
+  "region": "USA",
+  "title": "Snapchat reaches more than $300 million settlement with US states",
+  "url": "https://www.courthousenews.com/after-meta-snapchat-reaches-more-than-300-million-settlement-with-us-states/",
+  "summary": "Snap Inc. has settled a case in which attorneys general from multiple states argued that its popular messaging platform harms teens.",
+  "date": "2026-12-30T21:57:11+00:00",
+  "image": "",
+  "tier": "yellow",
+  "score": 7,
+  "found": "2026-12-30T22:46:16.389679+00:00"
  }
 ]
