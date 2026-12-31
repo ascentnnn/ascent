@@ -1222,5 +1222,17 @@
   "tier": "yellow",
   "score": 6,
   "found": "2026-12-31T03:57:12.396097+00:00"
+ },
+ {
+  "source": "Courthouse News",
+  "region": "USA",
+  "title": "Air standards",
+  "url": "https://www.courthousenews.com/air-standards/",
+  "summary": "SAN FRANCISCO — An environmental advocacy group claims the Environmental Protection Agency has failed to review and update air pollution standards across seven major industries—in some cases for more than three decades. In a watchdog lawsuit, the Ecological Rights Foundation accuses EPA Administrator Lee Zeldin of missing mandatory statutory deadlines to review New Source Performance Standards.",
+  "date": "2026-12-31T05:28:08+00:00",
+  "image": "",
+  "tier": "yellow",
+  "score": 6,
+  "found": "2026-12-31T05:57:43.735365+00:00"
  }
 ]
