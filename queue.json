@@ -1,17 +1,5 @@
 [
  {
-  "source": "Above the Law",
-  "region": "USA",
-  "title": "Quinn Emanuel Bonuses Top $195K For Associates",
-  "url": "https://abovethelaw.com/2026/12/quinn-emanuel-bonuses-top-195k-for-associates/",
-  "summary": "The firm's bonus matrix is out. The post Quinn Emanuel Bonuses Top $195K For Associates appeared first on Above the Law .",
-  "date": "2026-12-23T19:09:25+00:00",
-  "image": "",
-  "tier": "grey",
-  "score": 5,
-  "found": "2026-12-23T19:51:58.375837+00:00"
- },
- {
   "source": "Courthouse News",
   "region": "USA",
   "title": "Texas wins $8.9M judgment against would-be utopian",
@@ -1198,5 +1186,29 @@
   "tier": "yellow",
   "score": 7,
   "found": "2026-12-31T19:48:45.340730+00:00"
+ },
+ {
+  "source": "Courthouse News",
+  "region": "USA",
+  "title": "Ninth Circuit: Lone wild Mexican wolf population in US is ‘nonessential’ to recovery",
+  "url": "https://www.courthousenews.com/ninth-circuit-lone-wild-mexican-wolf-population-in-us-is-nonessential-to-recovery/",
+  "summary": "When Mexican wolves were first reintroduced into the wild three decades ago, the federal government labeled the population as nonessential — a designation that stuck even as their numbers grew and new threats emerged.",
+  "date": "2026-12-31T20:41:44+00:00",
+  "image": "",
+  "tier": "yellow",
+  "score": 6,
+  "found": "2026-12-31T20:47:01.103980+00:00"
+ },
+ {
+  "source": "Courthouse News",
+  "region": "USA",
+  "title": "Cable subscriber sues Fox over TV news market monopoly",
+  "url": "https://www.courthousenews.com/cable-subscriber-sues-fox-over-tv-news-market-monopoly/",
+  "summary": "Cable subscribers accused Fox News of using its market dominance to force cable providers and streamers to overcharge customers for its conservative news and commentary programming.",
+  "date": "2026-12-31T19:48:14+00:00",
+  "image": "",
+  "tier": "yellow",
+  "score": 6,
+  "found": "2026-12-31T20:47:01.103980+00:00"
  }
 ]
