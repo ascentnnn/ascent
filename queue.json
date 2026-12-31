@@ -1222,5 +1222,29 @@
   "tier": "yellow",
   "score": 6,
   "found": "2026-12-31T05:57:43.735365+00:00"
+ },
+ {
+  "source": "The Guardian",
+  "region": "World",
+  "title": "Challenging states, datacentres and fossil fuel offenders: a year of climate court wins",
+  "url": "https://www.theguardian.com/environment/2026/dec/31/challenging-states-datacentres-fossil-fuel-offenders-climate-court-wins-2026",
+  "summary": "With Cop31 stalled, legal action is proving more effective in holding polluters globally to account The Cop31 climate talks in Antalya collapsed in November after an impasse over the mention of fossil fuels. But while international climate diplomacy may have stalled, litigation has not, now surpassing 3,500 cases filed globally. This tactic is proving effective in holding governments, and some corporate polluters, to account. In the past year there had been legal action against datacentres, whil",
+  "date": "2026-12-31T13:30:45+00:00",
+  "image": "https://i.guim.co.uk/img/media/372b472ebcb99e121649edb43f5abc1429f2670c/1_0_4189_3351/master/4189.jpg?width=140&quality=85&auto=format&fit=max&s=441bf34a2704e3d26eefdeb655086c5e",
+  "tier": "grey",
+  "score": 6,
+  "found": "2026-12-31T14:03:21.376164+00:00"
+ },
+ {
+  "source": "The Guardian",
+  "region": "World",
+  "title": "Palestinian-American goes on hunger strike in Israeli detention",
+  "url": "https://www.theguardian.com/world/2026/dec/31/palestinian-american-goes-on-hunger-strike-in-israeli-detention",
+  "summary": "Hatem al-Mohtasib being held without charge in West Bank prison after visiting family in East Jerusalem A Palestinian-American citizen held without charge by Israeli authorities after visiting family in East Jerusalem is on hunger strike in protest at his detention and “very bad conditions” in prison, his lawyer has said. Hatem al-Mohtasib, a Palestinian community leader and solar project manager from California, was returning to the US from East Jerusalem on Sunday when Israeli forces detained ",
+  "date": "2026-12-31T13:24:24+00:00",
+  "image": "https://i.guim.co.uk/img/media/befe92f51a17fccb83948d1197244a9b795168aa/421_236_1085_868/master/1085.jpg?width=140&quality=85&auto=format&fit=max&s=02a9b0b71d6346dd66930a400ef9a13e",
+  "tier": "yellow",
+  "score": 6,
+  "found": "2026-12-31T14:03:21.376164+00:00"
  }
 ]
