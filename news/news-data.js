@@ -1,6 +1,16 @@
 /* Generated automatically by automation/update_news.py — do not edit by hand */
 window.ASCENT_NEWS = [
   {
+    "id": "2026-12-31-unfair-dismissal-qualifying-period-falls-from-two-years-to-six-months",
+    "title": "Unfair dismissal qualifying period falls from two years to six months in Great Britain",
+    "dek": "A staged Employment Rights Act reform cuts the qualifying period for ordinary unfair dismissal claims and removes the compensation cap.",
+    "date_label": "31 December 2026",
+    "source": "The Guardian",
+    "cover": "images/news.jpg",
+    "image": "https://i.guim.co.uk/img/media/d70bd652d69fd7948ba84b902ad63cdf8fc9c80c/909_0_2881_2305/master/2881.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=4c6b6c075f111ec5bb1688ee728bd3dd",
+    "tier": "red"
+  },
+  {
     "id": "2026-12-30-spain-s-supreme-court-upholds-rubiales-conviction-over-world-cup-kiss",
     "title": "Spain's Supreme Court upholds Rubiales conviction over World Cup kiss",
     "dek": "Spain's highest criminal court rejected Luis Rubiales' appeal, confirming that his kiss on Jenni Hermoso was a sexual assault without consent.",

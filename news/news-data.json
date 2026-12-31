@@ -1,5 +1,24 @@
 [
   {
+    "id": "2026-12-31-unfair-dismissal-qualifying-period-falls-from-two-years-to-six-months",
+    "title": "Unfair dismissal qualifying period falls from two years to six months in Great Britain",
+    "dek": "A staged Employment Rights Act reform cuts the qualifying period for ordinary unfair dismissal claims and removes the compensation cap.",
+    "paragraphs": [
+      "Employees in Great Britain will be able to bring ordinary unfair dismissal claims after six months of service, rather than two years, from Friday at the start of January. The change is part of the continuing, staged rollout of the Employment Rights Act, which is expected to run into 2027. According to analysis of official labour force data by the Trades Union Congress, almost six million workers, about a fifth of the workforce, stand to gain. The share is higher among workers aged 16 to 24, at 48 per cent, and among black, Asian and minority ethnic staff, at 26 per cent.",
+      "Ordinary unfair dismissal protection allows a qualifying employee to challenge a dismissal where the employer lacked a fair reason or did not follow a fair procedure. A challenge can be raised internally or taken to an employment tribunal. Alongside the shorter qualifying period, the existing limit on compensation, set at £123,543 or 52 weeks' gross pay, is being removed. The reforms do not extend to Northern Ireland, where employment law is devolved.",
+      "For practitioners and students, the change reshapes early-stage employment advice. Employers will have less time to identify and address performance concerns before statutory protection applies, and the removal of the cap alters the potential value of claims. Government estimates suggest about 100,000 dismissals a year could fall within the new rules. Business groups warn of higher costs and reduced hiring, while unions note that fair dismissals remain lawful.",
+      "The six-month threshold itself reflects a compromise. Labour had promised protection from the first day of employment but softened the policy after business opposition. A forthcoming ban on zero-hours contracts, not yet set out in detail, is the next major element of the Act."
+    ],
+    "date": "2026-12-31T01:01:43.392054+00:00",
+    "date_label": "31 December 2026",
+    "source": "The Guardian",
+    "source_url": "https://www.theguardian.com/law/2026/dec/31/millions-of-workers-to-gain-stronger-unfair-dismissal-rights-from-friday",
+    "tier": "red",
+    "image": "https://i.guim.co.uk/img/media/d70bd652d69fd7948ba84b902ad63cdf8fc9c80c/909_0_2881_2305/master/2881.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=4c6b6c075f111ec5bb1688ee728bd3dd",
+    "image_checked": true,
+    "cover": "images/news.jpg"
+  },
+  {
     "id": "2026-12-30-spain-s-supreme-court-upholds-rubiales-conviction-over-world-cup-kiss",
     "title": "Spain's Supreme Court upholds Rubiales conviction over World Cup kiss",
     "dek": "Spain's highest criminal court rejected Luis Rubiales' appeal, confirming that his kiss on Jenni Hermoso was a sexual assault without consent.",
