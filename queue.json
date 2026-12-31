@@ -2,30 +2,6 @@
  {
   "source": "SCOTUSblog",
   "region": "USA",
-  "title": "What the Democrats poised to lead Congress have said about court reform",
-  "url": "https://www.scotusblog.com/2026/12/what-the-democrats-poised-to-lead-congress-have-said-about-court-reform/",
-  "summary": "",
-  "date": "2026-12-23T14:30:00+00:00",
-  "image": "https://cdn.sanity.io/images/pito4za5/production/cff35607ecde3f0d88a12dc4fb38fe43400cbc43-1024x683.jpg?w=1200&fit=max",
-  "tier": "grey",
-  "score": 5,
-  "found": "2026-12-23T14:58:42.228779+00:00"
- },
- {
-  "source": "SCOTUSblog",
-  "region": "USA",
-  "title": "Senator proposes new limits on Supreme Court service",
-  "url": "https://www.scotusblog.com/2026/12/senator-proposes-new-limits-on-supreme-court-service/",
-  "summary": "Plus, what explains the decrease in interim docket activity?",
-  "date": "2026-12-23T14:00:00+00:00",
-  "image": "https://cdn.sanity.io/images/pito4za5/production/d9859e7706474213efb48f53e5f281d6f579f544-2560x1708.jpg?w=1200&fit=max",
-  "tier": "yellow",
-  "score": 6,
-  "found": "2026-12-23T14:58:42.228779+00:00"
- },
- {
-  "source": "SCOTUSblog",
-  "region": "USA",
   "title": "Machines versus humans in forecasting the Supreme Court",
   "url": "https://www.scotusblog.com/2026/12/machines-versus-humans-in-forecasting-the-supreme-court/",
   "summary": "",
@@ -1246,5 +1222,29 @@
   "tier": "grey",
   "score": 4,
   "found": "2026-12-31T14:57:01.395726+00:00"
+ },
+ {
+  "source": "Above the Law",
+  "region": "USA",
+  "title": "The Alleged Honeypot Was Working In Biglaw",
+  "url": "https://abovethelaw.com/2026/12/the-alleged-honeypot-was-working-in-biglaw/",
+  "summary": "Not the kind of client development the firm had in mind. The post The Alleged Honeypot Was Working In Biglaw appeared first on Above the Law .",
+  "date": "2026-12-31T15:50:00+00:00",
+  "image": "",
+  "tier": "grey",
+  "score": 5,
+  "found": "2026-12-31T15:53:36.806739+00:00"
+ },
+ {
+  "source": "Above the Law",
+  "region": "USA",
+  "title": "Trump’s National Space Security Strategy Aims To Protect Commercial Efforts On Moon, Mars, And Beyond",
+  "url": "https://breakingdefense.com/2026/12/trumps-national-space-security-strategy-aims-to-protect-commercial-efforts-on-moon-mars-and-beyond/",
+  "summary": "Some former US government officials and outside experts expressed concerns about the document's assertion of US 'manifest destiny' in space and rhetoric that seems to be extending President Donald Trump's 'America First' mantra to the heavens. The post Trump’s National Space Security Strategy Aims To Protect Commercial Efforts On Moon, Mars, And Beyond appeared first on Above the Law .",
+  "date": "2026-12-31T15:03:00+00:00",
+  "image": "",
+  "tier": "grey",
+  "score": 5,
+  "found": "2026-12-31T15:53:36.806739+00:00"
  }
 ]
