@@ -1,5 +1,24 @@
 [
   {
+    "id": "2026-12-31-new-federal-law-bars-vehicles-tied-to-china-and-three-other-nations-fo",
+    "title": "New federal law bars vehicles tied to China and three other nations for 15 years",
+    "dek": "The Connected Vehicle Security Act turns a Biden-era rule into statute, widening its reach to Iran, North Korea and in-car AI technology.",
+    "paragraphs": [
+      "President Donald Trump has signed the Connected Vehicle Security Act, legislation that prohibits the import, manufacture and sale in the United States of vehicles linked to China, Russia, Iran or North Korea. The ban also reaches certain automotive software and hardware connected to those countries. Congress passed the measure in December with support from both parties, and the Senate approved it unanimously.",
+      "The law has its roots in a regulation adopted under President Joe Biden, which restricted the sale and import of vehicles and some automotive technology tied to China and Russia on national security grounds. The new statute places that approach on a firmer legislative footing and broadens it, adding Iran and North Korea and making clear that covered technology includes certain artificial intelligence systems used in cars.",
+      "For lawyers and students, the measure is a useful example of how an executive rule can be codified by Congress, giving it greater durability than a regulation that a later administration might revise or withdraw. It also illustrates the expanding use of national security as a legal basis for trade restrictions. China's Foreign Ministry objected that the United States had stretched that concept too far and turned economic matters into weapons, while critics at home argue the ban may keep prices high and weaken domestic automakers' global competitiveness. Supporters, including major automakers, labor unions and trade groups, framed it as protection against subsidized foreign competition.",
+      "The statute is built with a sunset: it lapses automatically after 15 years, though the commerce secretary may extend it in five-year increments when national security is judged to require it. How it interacts with a fragile trade truce between Washington and Beijing, recently extended to July 2027, remains to be seen."
+    ],
+    "date": "2026-12-31T19:48:45.340730+00:00",
+    "date_label": "31 December 2026",
+    "source": "Courthouse News",
+    "source_url": "https://www.courthousenews.com/trump-signs-bill-banning-chinese-autos-from-us-for-at-least-15-years-handing-a-win-to-american-automakers/",
+    "tier": "red",
+    "image": "https://www.courthousenews.com/wp-content/uploads/2026/12/byd-billboard-milan-scaled.jpg",
+    "image_checked": true,
+    "cover": "images/news.jpg"
+  },
+  {
     "id": "2026-12-31-unfair-dismissal-qualifying-period-falls-from-two-years-to-six-months",
     "title": "Unfair dismissal qualifying period falls from two years to six months in Great Britain",
     "dek": "A staged Employment Rights Act reform cuts the qualifying period for ordinary unfair dismissal claims and removes the compensation cap.",

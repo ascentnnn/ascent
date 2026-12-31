@@ -1,6 +1,16 @@
 /* Generated automatically by automation/update_news.py — do not edit by hand */
 window.ASCENT_NEWS = [
   {
+    "id": "2026-12-31-new-federal-law-bars-vehicles-tied-to-china-and-three-other-nations-fo",
+    "title": "New federal law bars vehicles tied to China and three other nations for 15 years",
+    "dek": "The Connected Vehicle Security Act turns a Biden-era rule into statute, widening its reach to Iran, North Korea and in-car AI technology.",
+    "date_label": "31 December 2026",
+    "source": "Courthouse News",
+    "cover": "images/news.jpg",
+    "image": "https://www.courthousenews.com/wp-content/uploads/2026/12/byd-billboard-milan-scaled.jpg",
+    "tier": "red"
+  },
+  {
     "id": "2026-12-31-unfair-dismissal-qualifying-period-falls-from-two-years-to-six-months",
     "title": "Unfair dismissal qualifying period falls from two years to six months in Great Britain",
     "dek": "A staged Employment Rights Act reform cuts the qualifying period for ordinary unfair dismissal claims and removes the compensation cap.",
