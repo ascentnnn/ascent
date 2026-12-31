@@ -2,18 +2,6 @@
  {
   "source": "Courthouse News",
   "region": "USA",
-  "title": "Man who hurled rock at Maui monk seal pleads guilty",
-  "url": "https://www.courthousenews.com/man-who-hurled-rock-at-maui-monk-seal-pleads-guilty/",
-  "summary": "A tourist admitted to harassing a monk seal known to Lahaina residents for more than two decades and now faces sentencing instead of a January trial.",
-  "date": "2026-12-23T22:17:55+00:00",
-  "image": "",
-  "tier": "grey",
-  "score": 6,
-  "found": "2026-12-23T22:46:30.415388+00:00"
- },
- {
-  "source": "Courthouse News",
-  "region": "USA",
   "title": "A 5-year farm bill to expand ethanol in gasoline and delay SNAP changes becomes law",
   "url": "https://www.courthousenews.com/a-5-year-farm-bill-to-expand-ethanol-in-gasoline-and-delay-snap-changes-becomes-law/",
   "summary": "The package won strong bipartisan congressional support.",
@@ -1198,5 +1186,29 @@
   "tier": "grey",
   "score": 5,
   "found": "2026-12-31T22:44:44.193326+00:00"
+ },
+ {
+  "source": "Courthouse News",
+  "region": "USA",
+  "title": "Texas tax fight",
+  "url": "https://www.courthousenews.com/texas-tax-fight/",
+  "summary": "AUSTIN — Several local governments in Texas have sued outgoing Comptroller Don Huffines and his agency in a Travis County district court to block new sales tax exemptions set to take effect Jan. 11. Attorneys for Houston, Dallas, El Paso, Fort Worth, San Antonio and El Paso County argue Huffines overstepped his authority and bypassed state rulemaking procedures by exempting cloud computing, artificial intelligence, streaming services and certain oil, gas and solar equipment—alongside repealing a",
+  "date": "2026-12-31T23:00:35+00:00",
+  "image": "",
+  "tier": "yellow",
+  "score": 6,
+  "found": "2026-12-31T23:41:09.428045+00:00"
+ },
+ {
+  "source": "SCOTUSblog",
+  "region": "USA",
+  "title": "Chief justice’s year-end report warns against “intemperate criticism” of the judiciary",
+  "url": "https://www.scotusblog.com/2026/12/chief-justices-year-end-report-warns-against-intemperate-criticism-of-the-judiciary/",
+  "summary": "",
+  "date": "2026-12-31T23:00:00+00:00",
+  "image": "https://cdn.sanity.io/images/pito4za5/production/0820c22efb4da53346116135341b12b14957664a-1024x683.jpg?w=1200&fit=max",
+  "tier": "yellow",
+  "score": 7,
+  "found": "2026-12-31T23:41:09.428045+00:00"
  }
 ]
