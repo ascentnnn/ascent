@@ -1210,5 +1210,41 @@
   "tier": "grey",
   "score": 5,
   "found": "2026-12-31T17:50:39.044918+00:00"
+ },
+ {
+  "source": "Courthouse News",
+  "region": "USA",
+  "title": "FCC grants second authorization for space data centers",
+  "url": "https://www.courthousenews.com/fcc-grants-second-authorization-for-space-data-centers/",
+  "summary": "The FCC authorized startup Starcloud to deploy 88,000 orbital data centers amid growing public opposition to building such facilities on Earth.",
+  "date": "2026-12-31T18:51:03+00:00",
+  "image": "",
+  "tier": "yellow",
+  "score": 6,
+  "found": "2026-12-31T18:51:59.971722+00:00"
+ },
+ {
+  "source": "Courthouse News",
+  "region": "USA",
+  "title": "No injunction over Meta AI layoffs",
+  "url": "https://www.courthousenews.com/no-injunction-over-meta-ai-layoffs/",
+  "summary": "SAN FRANCISCO — A California federal court denied 25 Meta employees’ motion for a preliminary injunction that would have kept the tech giant from terminating their compensation, benefits and protected-leave status while they arbitrate allegations that AI targeted employees with disabilities or who took protected leave in determining who would be laid off in May 2026. “Discovery in arbitration may ultimately reveal that Meta’s selection process was discriminatory or otherwise unlawful. But on the",
+  "date": "2026-12-31T18:36:09+00:00",
+  "image": "",
+  "tier": "yellow",
+  "score": 6,
+  "found": "2026-12-31T18:51:59.971722+00:00"
+ },
+ {
+  "source": "Courthouse News",
+  "region": "USA",
+  "title": "Western ridged mussel",
+  "url": "https://www.courthousenews.com/western-ridged-mussel/",
+  "summary": "PORTLAND, Ore. — A federal court in Oregon ordered the Fish and Wildlife Service to decide whether the western ridged mussel must be protected under the Endangered Species Act by Nov. 1, 2029. The agency previously settled with the Center for Biological Diversity but missed a deadline for determining whether the mussel needs safeguards; the nonprofit says the mussels are vanishing from Oregon, Washington, California, Idaho and Nevada rivers.",
+  "date": "2026-12-31T18:14:10+00:00",
+  "image": "",
+  "tier": "grey",
+  "score": 5,
+  "found": "2026-12-31T18:51:59.971722+00:00"
  }
 ]
