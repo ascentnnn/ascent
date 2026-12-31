@@ -1234,5 +1234,41 @@
   "tier": "yellow",
   "score": 5,
   "found": "2026-12-30T23:43:07.587707+00:00"
+ },
+ {
+  "source": "Courthouse News",
+  "region": "USA",
+  "title": "Staff at Epstein’s New Mexico ranch saw young women but no red flags, report says",
+  "url": "https://www.courthousenews.com/staff-at-epsteins-new-mexico-ranch-saw-young-women-but-no-red-flags-report-says/",
+  "summary": "The report details how law enforcement and systemic failures allowed Jeffrey Epstein’s sexual abuse and trafficking at Zorro Ranch to go unchecked for years.",
+  "date": "2026-12-31T00:34:06+00:00",
+  "image": "",
+  "tier": "grey",
+  "score": 5,
+  "found": "2026-12-31T01:01:43.392054+00:00"
+ },
+ {
+  "source": "Courthouse News",
+  "region": "USA",
+  "title": "Ex-Panama president hit with 10-year jail term for money laundering",
+  "url": "https://www.courthousenews.com/ex-panama-president-hit-with-10-year-jail-term-for-money-laundering/",
+  "summary": "Ricardo Martinelli was sentenced in absentia to 10 years in prison and fined $11 million in a corruption case involving the Brazilian construction company Odebrecht.",
+  "date": "2026-12-31T00:20:35+00:00",
+  "image": "",
+  "tier": "yellow",
+  "score": 7,
+  "found": "2026-12-31T01:01:43.392054+00:00"
+ },
+ {
+  "source": "Courthouse News",
+  "region": "USA",
+  "title": "Trump administration sues California over laws curbing ICE tactics",
+  "url": "https://www.courthousenews.com/trump-administration-sues-california-over-laws-curbing-ice-tactics/",
+  "summary": "The Ninth Circuit earlier this year agreed with the U.S. Justice Department in a challenge to a California law regulating federal immigration agents.",
+  "date": "2026-12-31T00:02:19+00:00",
+  "image": "",
+  "tier": "yellow",
+  "score": 7,
+  "found": "2026-12-31T01:01:43.392054+00:00"
  }
 ]
