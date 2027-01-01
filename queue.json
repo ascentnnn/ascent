@@ -1222,5 +1222,17 @@
   "tier": "yellow",
   "score": 6,
   "found": "2027-01-01T01:12:13.338607+00:00"
+ },
+ {
+  "source": "Courthouse News",
+  "region": "USA",
+  "title": "Judge says feds unlawfully stripped Arctic land of protections for oil drilling",
+  "url": "https://www.courthousenews.com/judge-says-feds-unlawfully-stripped-arctic-land-of-protections-for-oil-drilling/",
+  "summary": "A federal judge said the Trump administration erased a protected area in Alaska's giant Arctic oil reserve and did not explain how it chose lands to lease.",
+  "date": "2027-01-01T05:59:35+00:00",
+  "image": "",
+  "tier": "yellow",
+  "score": 7,
+  "found": "2027-01-01T06:00:05.870188+00:00"
  }
 ]
