@@ -1,6 +1,16 @@
 /* Generated automatically by automation/update_news.py — do not edit by hand */
 window.ASCENT_NEWS = [
   {
+    "id": "2027-01-01-amsterdam-court-bars-sale-of-meta-smart-glasses-over-privacy-risks",
+    "title": "Amsterdam court bars sale of Meta smart glasses over privacy risks",
+    "dek": "A Dutch court found the glasses make covert filming too easy and ordered a sales halt, backed by daily penalties capped at 10 million euros.",
+    "date_label": "1 January 2027",
+    "source": "Courthouse News",
+    "cover": "images/news.jpg",
+    "image": "https://www.courthousenews.com/wp-content/uploads/2026/12/boxes-of-ray-ban-meta-ai-glasses.jpg",
+    "tier": "yellow"
+  },
+  {
     "id": "2027-01-01-uk-generational-ban-on-tobacco-sales-to-those-born-from-2009-takes-eff",
     "title": "UK generational ban on tobacco sales to those born from 2009 takes effect",
     "dek": "Selling tobacco to anyone born on or after 1 January 2009 is now illegal across the UK, with fines of up to £2,500 for breaches.",

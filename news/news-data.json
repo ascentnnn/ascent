@@ -1,5 +1,24 @@
 [
   {
+    "id": "2027-01-01-amsterdam-court-bars-sale-of-meta-smart-glasses-over-privacy-risks",
+    "title": "Amsterdam court bars sale of Meta smart glasses over privacy risks",
+    "dek": "A Dutch court found the glasses make covert filming too easy and ordered a sales halt, backed by daily penalties capped at 10 million euros.",
+    "paragraphs": [
+      "A court in Amsterdam on Thursday prohibited the sale of Meta's smart glasses in the Netherlands, finding that the devices let wearers film other people too easily without those people realising it. The glasses can take photographs and video, play music, handle phone calls, translate text and connect users to an AI assistant.",
+      "The case was brought by groups arguing that the product breaches the European Union's General Data Protection Regulation. The court found it credible that the glasses would be used to record bystanders without their awareness, which in its view could lead to unlawful privacy intrusions on a broad and systematic scale. It noted that a small light on the front of the frames blinks during recording, but concluded that the unobtrusive appearance of the glasses and the limited impact of that signal made covert filming easier. The court also referred to reports that hundreds of women had been recorded without their knowledge, with the footage later posted on social media.",
+      "For lawyers and students, the ruling is notable because it brings data protection law to bear on the design of a consumer device, not only on how information is handled once collected. It indicates that built-in safeguards such as indicator lights may be judged by how well they work in practice, and that foreseeable misuse by a product's users can carry weight in the legal assessment.",
+      "If Meta does not comply, it faces a penalty of 100,000 euros for each day from Jan. 18, up to a total of 10 million euros. The decision arrives amid wider unease in Europe: on Tuesday, Germany's consumer protection association said it would take legal action against Meta and the maker of Ray-Ban glasses over privacy concerns linked to AI-powered smart glasses."
+    ],
+    "date": "2027-01-01T07:16:39.240498+00:00",
+    "date_label": "1 January 2027",
+    "source": "Courthouse News",
+    "source_url": "https://www.courthousenews.com/dutch-court-bans-sales-of-meta-smart-glasses/",
+    "tier": "yellow",
+    "image": "https://www.courthousenews.com/wp-content/uploads/2026/12/boxes-of-ray-ban-meta-ai-glasses.jpg",
+    "image_checked": true,
+    "cover": "images/news.jpg"
+  },
+  {
     "id": "2027-01-01-uk-generational-ban-on-tobacco-sales-to-those-born-from-2009-takes-eff",
     "title": "UK generational ban on tobacco sales to those born from 2009 takes effect",
     "dek": "Selling tobacco to anyone born on or after 1 January 2009 is now illegal across the UK, with fines of up to £2,500 for breaches.",
