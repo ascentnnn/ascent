@@ -1,5 +1,24 @@
 [
   {
+    "id": "2027-01-01-uk-generational-ban-on-tobacco-sales-to-those-born-from-2009-takes-eff",
+    "title": "UK generational ban on tobacco sales to those born from 2009 takes effect",
+    "dek": "Selling tobacco to anyone born on or after 1 January 2009 is now illegal across the UK, with fines of up to £2,500 for breaches.",
+    "paragraphs": [
+      "A permanent prohibition on selling or supplying tobacco to people born on or after 1 January 2009 came into force across the United Kingdom on Friday. The restriction covers cigarettes and other tobacco products, as well as herbal smoking products and cigarette papers, and applies both in physical shops and to online sales. Parliament approved the measure last April, and the UK is now only the second country to adopt a generational approach to tobacco sales, following the Maldives, where a similar ban began in 2025.",
+      "The legal design is what sets this law apart. Rather than fixing a minimum purchase age, it ties eligibility to date of birth. As a result, the effective age threshold for buying tobacco will climb year by year as the affected cohort grows older, so that those covered by the ban will never become lawful buyers. Retailers who breach the rule face fines of up to £2,500. The law extends to England, Scotland, Wales and Northern Ireland.",
+      "For lawyers and students, the measure offers a useful case study in how legislation can use a fixed birth date, rather than a moving age limit, to phase out a lawful product over time. It also raises practical compliance questions for sellers, particularly around verifying customers' dates of birth in person and online, and illustrates how public health objectives can be pursued through regulation of supply rather than of individual consumption.",
+      "Supporters, including senior health officials, the government and cancer charities, have framed the law as a way to prevent addiction before it starts. According to the government, the policy attracted support from across the political parties. Smoking currently accounts for roughly 75,000 deaths a year in the UK, where about 10% of adults still smoke."
+    ],
+    "date": "2027-01-01T05:03:45.199167+00:00",
+    "date_label": "1 January 2027",
+    "source": "The Guardian",
+    "source_url": "https://www.theguardian.com/society/2027/jan/01/uk-new-smoking-tobacco-ban-sales-anyone-born-after-2008",
+    "tier": "red",
+    "image": "https://i.guim.co.uk/img/media/c03d132e8ab9b1ec9f0165ccbcbc49fb9858ccf8/695_0_3542_2832/master/3542.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=dc9a0a7563fc92d9e86bfcb42963064a",
+    "image_checked": true,
+    "cover": "images/news.jpg"
+  },
+  {
     "id": "2026-12-31-new-federal-law-bars-vehicles-tied-to-china-and-three-other-nations-fo",
     "title": "New federal law bars vehicles tied to China and three other nations for 15 years",
     "dek": "The Connected Vehicle Security Act turns a Biden-era rule into statute, widening its reach to Iran, North Korea and in-car AI technology.",

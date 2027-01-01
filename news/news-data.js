@@ -1,6 +1,16 @@
 /* Generated automatically by automation/update_news.py — do not edit by hand */
 window.ASCENT_NEWS = [
   {
+    "id": "2027-01-01-uk-generational-ban-on-tobacco-sales-to-those-born-from-2009-takes-eff",
+    "title": "UK generational ban on tobacco sales to those born from 2009 takes effect",
+    "dek": "Selling tobacco to anyone born on or after 1 January 2009 is now illegal across the UK, with fines of up to £2,500 for breaches.",
+    "date_label": "1 January 2027",
+    "source": "The Guardian",
+    "cover": "images/news.jpg",
+    "image": "https://i.guim.co.uk/img/media/c03d132e8ab9b1ec9f0165ccbcbc49fb9858ccf8/695_0_3542_2832/master/3542.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=dc9a0a7563fc92d9e86bfcb42963064a",
+    "tier": "red"
+  },
+  {
     "id": "2026-12-31-new-federal-law-bars-vehicles-tied-to-china-and-three-other-nations-fo",
     "title": "New federal law bars vehicles tied to China and three other nations for 15 years",
     "dek": "The Connected Vehicle Security Act turns a Biden-era rule into statute, widening its reach to Iran, North Korea and in-car AI technology.",
