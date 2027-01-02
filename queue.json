@@ -1,29 +1,5 @@
 [
  {
-  "source": "Courthouse News",
-  "region": "USA",
-  "title": "A judge orders ICE to restore detainee locations after immigrants ‘disappeared’ from online tracker",
-  "url": "https://www.courthousenews.com/a-judge-orders-ice-to-restore-detainee-locations-after-immigrants-disappeared-from-online-tracker/",
-  "summary": "A federal judge ordered ICE to restore location information for thousands of detainees with final deportation orders while a legal challenge proceeds.",
-  "date": "2026-12-24T23:01:46+00:00",
-  "image": "",
-  "tier": "yellow",
-  "score": 7,
-  "found": "2026-12-24T23:44:24.120595+00:00"
- },
- {
-  "source": "Courthouse News",
-  "region": "USA",
-  "title": "California high court says dam owners must leave water for fish",
-  "url": "https://www.courthousenews.com/california-high-court-says-dam-owners-must-leave-water-for-fish/",
-  "summary": "The California Supreme Court upheld a trial court's order dealing with water flow in Kern River.",
-  "date": "2026-12-24T22:53:07+00:00",
-  "image": "",
-  "tier": "yellow",
-  "score": 6,
-  "found": "2026-12-24T23:44:24.120595+00:00"
- },
- {
   "source": "The Guardian",
   "region": "World",
   "title": "ICE must disclose location of detainees subject to final removal, judge rules",
